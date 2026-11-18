@@ -83,7 +83,7 @@ export default function Result({ dish, profiles, group, onPick }) {
 
       {group ? (
         <div className="why">
-          <h3>Who can eat it</h3>
+          <h2>Who can eat it</h2>
           <ul className="people">
             {g.people.map(({ profile, verdict }) => (
               <li key={profile.id} className={`person ${verdict.color}`}>
@@ -102,7 +102,7 @@ export default function Result({ dish, profiles, group, onPick }) {
         </div>
       ) : hasWhy && (
         <div className="why">
-          <h3>Why</h3>
+          <h2>Why</h2>
           <Reasons verdict={single} />
         </div>
       )}
