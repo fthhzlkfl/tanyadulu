@@ -276,7 +276,8 @@ p { margin: 0; }
   border-top: 10px solid #1e3a6e;
 }
 .vendor-more { align-self: flex-start; background: #fff; color: #1d140d; border-color: #d9cfbf; }
-.vendor-ms:focus { outline: 3px solid #1e3a6e; outline-offset: 4px; border-radius: 6px; }
+.vendor-ms:focus { outline: none; }
+.vendor-ms:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
 .vendor-close { align-self: flex-end; background: #fff; color: #1d140d; border-color: #d9cfbf; }
 .vendor-hint { color: #6b5a4c; font-weight: 500; }
 .vendor-hello { font-family: var(--display); font-size: 2.2rem; font-weight: 800; line-height: 1.1; }
