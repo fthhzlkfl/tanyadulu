@@ -71,8 +71,9 @@ export default function Result({ dish, profiles, group, onPick }) {
     : 'Not suitable for everyone';
 
   return (
-    <section className="result" aria-label={`Result for ${dish.name}`}>
+    <section className="result label-panel" aria-label={`Result for ${dish.name}`}>
       <Signboard color={g.color} dish={dish} sub={group ? groupSub : subline(single)} />
+      <div className="label-body">
 
       {g.asks.length > 0 && (
         <button type="button" className="btn primary big" onClick={() => setShowVendor(true)}>
@@ -141,6 +142,7 @@ export default function Result({ dish, profiles, group, onPick }) {
         </details>
       </div>
 
+      </div>
       {showVendor && <VendorScreen asks={g.asks} dishName={dish.name} onClose={() => setShowVendor(false)} />}
     </section>
   );
