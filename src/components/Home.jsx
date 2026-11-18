@@ -79,43 +79,18 @@ export default function Home({ state, update }) {
 
   return (
     <main className="page">
-      {profiles.length > 1 && (
-        <section className="who" aria-label="Who are you checking for?">
-          <div className="who-row">
-            <span className="muted">{groupMode ? 'At the table:' : 'Checking for:'}</span>
-            <label className="switch">
-              <input type="checkbox" checked={groupMode} onChange={(e) => update({ groupMode: e.target.checked })} />
-              <span>Group Table</span>
-            </label>
-          </div>
-          <div className="chips">
-            {profiles.map((p) => {
-              const on = groupMode ? tableIds.includes(p.id) : p.id === active.id;
-              return (
-                <button key={p.id} type="button" aria-pressed={on} className={`chip person-chip ${on ? 'on' : ''}`}
-                  onClick={() => (groupMode ? toggleTable(p.id) : update({ activeId: p.id }))}>
-                  {p.avatar} {p.name}
-                </button>
-              );
-            })}
-          </div>
-        </section>
-      )}
 
-      {!dish && (
-        <header className="ask-head">
-          <p className="kicker" lang="ms">Apa nak makan hari ni?</p>
-          <h1>What are you about to order?</h1>
-        </header>
-      )}
+      {/* The question IS the field's visible label (no placeholder-as-label). */}
+      <h1 className={`ask-head ${dish ? 'compact' : ''}`}>
+        <label htmlFor="q">What are you about to order?</label>
+      </h1>
 
       <div className="search" role="search">
-        <label htmlFor="q" className="sr-only">Dish name</label>
         <input
           id="q"
           type="search"
           autoComplete="off"
-          placeholder="Type a dish, e.g. Laksa"
+          placeholder="e.g. Laksa, Nasi Lemak"
           value={query}
           onChange={(e) => { setQuery(e.target.value); setDish(null); setAi({ status: 'idle' }); }}
         />
@@ -148,6 +123,29 @@ export default function Home({ state, update }) {
             <IconSearchAI size={20} /> {suggestions.length ? 'None of these? ' : ''}Check "{query.trim()}" with AI (less reliable)
           </button>
         </div>
+      )}
+
+      {profiles.length > 1 && (
+        <section className="who" aria-label="Who are you checking for?">
+          <div className="who-row">
+            <span className="muted">{groupMode ? 'At the table:' : 'Checking for:'}</span>
+            <label className="switch">
+              <input type="checkbox" checked={groupMode} onChange={(e) => update({ groupMode: e.target.checked })} />
+              <span>Group Table</span>
+            </label>
+          </div>
+          <div className="chips">
+            {profiles.map((p) => {
+              const on = groupMode ? tableIds.includes(p.id) : p.id === active.id;
+              return (
+                <button key={p.id} type="button" aria-pressed={on} className={`chip person-chip ${on ? 'on' : ''}`}
+                  onClick={() => (groupMode ? toggleTable(p.id) : update({ activeId: p.id }))}>
+                  {p.avatar} {p.name}
+                </button>
+              );
+            })}
+          </div>
+        </section>
       )}
 
       {ai.status === 'loading' && (
@@ -184,16 +182,13 @@ export default function Home({ state, update }) {
       {!query && !dish && (
         <>
           <div className="picks">
-            <p>Popular at the stalls</p>
+            <h2 className="section-label">Popular dishes</h2>
             <div className="chips">
               {POPULAR.map((id) => dishById(id)).filter(Boolean).map((d) => (
                 <button key={d.id} type="button" className="pick" onClick={() => pick(d)}>{d.name}</button>
               ))}
             </div>
           </div>
-          <p className="footnote">
-            We check the usual recipe for hidden sauces, pastes, oils and broths, then tell you what to ask the seller.
-          </p>
         </>
       )}
 
