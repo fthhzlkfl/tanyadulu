@@ -39,7 +39,7 @@ export default function Onboarding({ state, update }) {
     { title: 'Before you start', body: <DisclaimerText />, next: 'I understand' },
     { title: 'Who is this profile for?', body: <NameAvatar profile={profile} onChange={setProfile} />, next: 'Next' },
     { title: 'Any food allergies?', body: <AllergenPicker profile={profile} onChange={setProfile} />,
-      next: profile.allergens.length ? 'Next' : 'No allergies, next' },
+      next: profile.allergens.length + (profile.custom?.length ?? 0) ? 'Next' : 'No allergies, next' },
     { title: 'Diet and health', body: <DietHealthPicker profile={profile} onChange={setProfile} />, next: 'Done' },
   ];
   const s = steps[step];

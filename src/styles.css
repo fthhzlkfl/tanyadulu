@@ -268,3 +268,20 @@ p { margin: 0; }
   .ask-head { font-size: 2.05rem; }
   .signboard-verdict { font-size: 2.6rem; }
 }
+
+/* Typed (custom) allergies */
+.custom-allergy { display: flex; flex-direction: column; gap: 0.4rem; }
+.custom-allergy label { font-weight: 700; }
+.custom-row { display: flex; gap: 0.5rem; }
+.custom-row input {
+  flex: 1; min-width: 0; min-height: 52px; padding: 0.5rem 0.8rem; font-size: 1.05rem;
+  border: 2px solid var(--ink); border-radius: var(--r-ctl); background: var(--paper);
+}
+.custom-row .btn { min-width: 76px; }
+.custom-allergy .hint:empty { display: none; }
+.custom-list { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--ink); }
+.custom-list li {
+  display: flex; justify-content: space-between; align-items: center; gap: 0.5rem;
+  min-height: 56px; border-bottom: 1px solid var(--rule-soft); font-weight: 700;
+}
+.custom-list .btn { min-height: 44px; padding: 0.3rem 0.8rem; }

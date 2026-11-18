@@ -35,5 +35,5 @@ export function useStore() {
 
 export const newProfile = (name = 'Me', avatar = '🙂') => ({
   id: Math.random().toString(36).slice(2, 10),
-  name, avatar, allergens: [], diets: [], health: [],
+  name, avatar, allergens: [], custom: [], diets: [], health: [],
 });

@@ -23,10 +23,12 @@ A no-login web app that checks Malaysian and Singaporean dishes against saved di
 - Allergens are **severe by default**, and "Not sure" also counts as severe. Severe allergies get a cross-contact note on Green cards.
 - Health goals (sugar, sodium and cholesterol as `high/medium/low`) can only produce **Amber**. Only `high` triggers it.
 - AI-sourced dishes are **never Green** (capped at Amber, with a "not verified" reason).
+- **Typed allergies** are matched as whole words (plus common Malay names, e.g. coconut → santan/kerisik, MSG → ajinomoto) against the dish's ingredient lines, notes, name and description: in the usual recipe or description → **Red**; only among hidden ingredients → **Amber**; **not found → Amber "We can't check for X"** when severe/not sure, or a note when mild. The app never shows "No known conflicts" for something it can't check. Each typed allergy adds an allergy-priority vendor question.
 - **Halal has two layers:** the ingredient verdict (pork/lard/alcohol), plus a certification note on **every** card for halal profiles.
 
 ## Profiles
-- 10 fixed allergens, each mapped to ingredient tags: peanut, tree nuts, shellfish, molluscs, fish, egg, dairy, wheat/gluten, soy, sesame. No free-text allergens.
+- 10 fixed allergens, each mapped to ingredient tags: peanut, tree nuts, shellfish, molluscs, fish, egg, dairy, wheat/gluten, soy, sesame.
+- **Typed allergies (added 18 Nov):** up to 5 per profile, 2–30 characters, each with the same optional severity ("Not sure" counts as severe). Saved on the device in `profile.custom`, editable and removable in onboarding and Settings. A typed word that names a listed allergen (e.g. "prawns", "peanuts") ticks that box instead. Typed allergies are **never sent to the AI**.
 - Diets: halal, no beef, vegetarian, vegan. Health goals: low sugar, low sodium, low cholesterol.
 - Up to 5 profiles, each with a name and a neutral emoji avatar. No age field. Stored in the browser's `localStorage` only.
 - **Group Table Mode:** tick who's at the table. Shows a worst-color summary, one row per person, and merged, de-duplicated vendor questions.
@@ -135,7 +137,7 @@ Time horizons: **5 seconds** = the signboard word. **5 minutes** = a whole order
 - Manual test on a real phone over mobile data before submitting.
 
 ## Future work
-Camera/photo scanning, packaged-snack labels, Chinese and Tamil vendor questions, a Malay interface, custom allergens, usability testing with teenagers and seniors, and an **offline-installable PWA**, so the app opens in a food court with no signal (deferred on 18 Nov: no new service worker before the code freeze).
+Camera/photo scanning, packaged-snack labels, Chinese and Tamil vendor questions, a Malay interface, ingredient tags for common typed allergies, usability testing with teenagers and seniors, and an **offline-installable PWA**, so the app opens in a food court with no signal (deferred on 18 Nov: no new service worker before the code freeze).
 
 ## Design review: NOT in scope
 - **Offline PWA:** deferred to future work (D6): caching risk right before a frozen demo build.

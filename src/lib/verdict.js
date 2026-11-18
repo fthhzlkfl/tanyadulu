@@ -1,5 +1,5 @@
 // The ONLY place that decides colours. Curated and AI dishes both pass through here.
-import { ALLERGENS, DIETS, HEALTH, TAGS, isSevere, byId } from './taxonomy.js';
+import { ALLERGENS, DIETS, HEALTH, TAGS, isSevere, byId, termsFor, textMentions } from './taxonomy.js';
 
 export const RANK = { green: 0, amber: 1, red: 2 };
 export const VERDICT_UI = {
@@ -47,6 +47,32 @@ export function getVerdict(dish, profile) {
         text: `Hidden ${allergen.label.toLowerCase()}: ${hit.item}. ${hit.note ?? ''}`.trim() });
       asks.push(allergyAsk(hit.tag, severe));
     }
+  }
+
+  // 1b. Typed (custom) allergies: search the dish's own words, since there is no tag for them.
+  //     In the usual recipe -> red; hidden -> amber; not found -> we CAN'T check, so amber
+  //     (severe / not sure) or a note (mild). Never a silent "no known conflicts".
+  for (const c of profile.custom ?? []) {
+    const name = String(c.name ?? '').trim();
+    if (!name) continue;
+    const severe = isSevere(c.severity);
+    if (severe) hasSevereAllergy = true;
+    const terms = termsFor(name);
+    const inContains = contains.find((x) => textMentions(x.item, terms));
+    const inMay = mayContain.find((x) => textMentions(`${x.item} ${x.note ?? ''}`, terms));
+    const inText = textMentions(`${dish.name ?? ''} ${dish.description ?? ''}`, terms);
+    if (inContains || inText) {
+      reasons.push({ level: 'red', kind: 'custom', text: inContains
+        ? `Contains ${inContains.item}, which matches your ${name} allergy. It's part of the usual recipe.`
+        : `The usual recipe includes ${name}.` });
+    } else if (inMay) {
+      reasons.push({ level: 'amber', kind: 'custom', text: `May contain ${name}: ${inMay.item}. ${inMay.note ?? ''}`.trim() });
+    } else if (severe) {
+      reasons.push({ level: 'amber', kind: 'custom', text: `We can't check for ${name} in this dish. Our ingredient list doesn't cover it, so ask the vendor.` });
+    } else {
+      notes.push(`We can't check for ${name} in this dish. Ask the vendor if it matters.`);
+    }
+    if (inContains || inMay || inText || severe) asks.push(customAsk(name, severe));
   }
 
   // 2. Diets: same red/amber split.
@@ -107,6 +133,14 @@ function allergyAsk(tag, severe) {
   };
 }
 
+function customAsk(name, severe) {
+  return {
+    priority: ASK_PRIORITY.allergy,
+    ms: `${severe ? `Saya ada alahan teruk kepada ${name}` : `Saya tidak boleh makan ${name}`}. Adakah makanan ini ada ${name}?`,
+    en: `${severe ? 'I have a serious allergy to' : "I can't eat"} ${name}. Does this dish contain any?`,
+  };
+}
+
 function tagAsk(tag) {
   const ms = TAGS[tag]?.ms ?? tag;
   return ask(ASK_PRIORITY.diet, `Adakah makanan ini ada ${ms}?`, `Does this dish contain ${tagLabel(tag)}?`);
@@ -129,6 +163,7 @@ export function profileAsks(profiles) {
     for (const a of p.allergens ?? []) {
       for (const tag of byId(ALLERGENS, a.id)?.tags ?? []) asks.push(allergyAsk(tag, isSevere(a.severity)));
     }
+    for (const c of p.custom ?? []) if (c.name) asks.push(customAsk(c.name, isSevere(c.severity)));
     for (const id of p.diets ?? []) {
       if (id === 'halal') asks.push(HALAL_ASK());
       for (const tag of byId(DIETS, id)?.tags ?? []) asks.push(tagAsk(tag));

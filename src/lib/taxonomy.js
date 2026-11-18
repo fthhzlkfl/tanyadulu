@@ -68,3 +68,68 @@ export const AVATARS = ['🙂', '😎', '🧑', '🧓', '👧', '🧒', '🧑‍
 export const MAX_PROFILES = 5;
 
 export const byId = (list, id) => list.find((x) => x.id === id);
+
+// ---------- Custom (typed) allergies ----------
+export const MAX_CUSTOM_ALLERGIES = 5;
+
+// Typed words that mean one of the 10 listed allergens: tick that box instead.
+const FIXED_ALIASES = {
+  peanut: ['peanut', 'peanuts', 'groundnut', 'groundnuts', 'kacang tanah'],
+  tree_nut: ['tree nut', 'tree nuts', 'nut', 'nuts', 'cashew', 'cashews', 'almond', 'almonds', 'candlenut', 'buah keras', 'walnut', 'walnuts'],
+  shellfish: ['shellfish', 'prawn', 'prawns', 'shrimp', 'shrimps', 'crab', 'crabs', 'udang', 'ketam', 'belacan', 'crustacean'],
+  mollusc: ['mollusc', 'molluscs', 'mollusk', 'squid', 'sotong', 'cockle', 'cockles', 'kerang', 'oyster', 'oysters', 'clam', 'clams'],
+  fish: ['fish', 'ikan', 'anchovy', 'anchovies', 'ikan bilis'],
+  egg: ['egg', 'eggs', 'telur'],
+  dairy: ['dairy', 'milk', 'lactose', 'susu', 'ghee', 'butter', 'cheese'],
+  wheat: ['wheat', 'gluten', 'gandum'],
+  soy: ['soy', 'soya', 'soybean', 'soybeans', 'tofu', 'tauhu'],
+  sesame: ['sesame', 'bijan'],
+};
+
+/** Returns the listed allergen id a typed word stands for, or null. */
+export function fixedAllergenFor(text) {
+  const t = normalize(text);
+  for (const [id, words] of Object.entries(FIXED_ALIASES)) if (words.includes(t)) return id;
+  return null;
+}
+
+// Common Malay / alternative names, so a typed allergy also finds local ingredient words.
+const SYNONYMS = {
+  msg: ['msg', 'monosodium glutamate', 'ajinomoto', 'perasa'],
+  coconut: ['coconut', 'santan', 'kerisik', 'kelapa'],
+  chilli: ['chilli', 'chili', 'chillies', 'cili', 'sambal', 'cili padi'],
+  chili: ['chilli', 'chili', 'cili', 'sambal'],
+  garlic: ['garlic', 'bawang putih'],
+  onion: ['onion', 'onions', 'shallot', 'shallots', 'bawang'],
+  pineapple: ['pineapple', 'nanas'],
+  corn: ['corn', 'jagung', 'sweet corn'],
+  mushroom: ['mushroom', 'mushrooms', 'cendawan'],
+  tomato: ['tomato', 'tomatoes', 'ketchup', 'tomato sauce'],
+  sugar: ['sugar', 'gula', 'gula melaka', 'syrup'],
+  beans: ['bean', 'beans', 'kacang merah', 'red beans'],
+  lentil: ['lentil', 'lentils', 'dhal', 'dal'],
+  chicken: ['chicken', 'ayam'],
+  beef: ['beef', 'daging lembu'],
+  mutton: ['mutton', 'lamb', 'kambing'],
+  pork: ['pork', 'babi', 'lard', 'char siu'],
+  ginger: ['ginger', 'halia'],
+  turmeric: ['turmeric', 'kunyit'],
+  pandan: ['pandan'],
+  durian: ['durian'],
+};
+
+export const normalize = (s) => String(s ?? '').trim().toLowerCase().replace(/\s+/g, ' ');
+
+/** All words to look for when checking a typed allergy. */
+export function termsFor(name) {
+  const n = normalize(name);
+  const base = n.endsWith('s') ? n.slice(0, -1) : n;
+  return [...new Set([n, base, ...(SYNONYMS[n] ?? []), ...(SYNONYMS[base] ?? [])])].filter((t) => t.length >= 2);
+}
+
+const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+/** Whole-word, case-insensitive search for any of the terms. */
+export function textMentions(text, terms) {
+  const t = normalize(text);
+  return terms.some((term) => new RegExp(`(^|[^a-z])${escapeRe(term)}(s|es)?([^a-z]|$)`, 'i').test(t));
+}
