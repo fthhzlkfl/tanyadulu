@@ -36,30 +36,31 @@ A no-login web app that checks Malaysian and Singaporean dishes against saved di
 - Vendor-question screen: large text in Bahasa Melayu with English underneath, made to show to the seller.
 - Accessibility: Normal/Large text, color + icon + word on every verdict, tap targets of at least 48px, plain language, English interface.
 - **Icons:** interface and verdict icons (settings, info, mic, ask the vendor, close, and the three verdict marks: tick, exclamation, no-entry) are one small inline-SVG set drawn in `currentColor`, so they render identically on every phone and take the brand colors. Food, allergen, diet and avatar emoji (🥜 🦐 🧓) stay emoji, because there they are content, not chrome.
-- **Browser surfaces** use the palette: `::selection` in pale cobalt, `caret-color` and `accent-color` (checkboxes, radios) in cobalt, `scrollbar-color` in kopi-soft on enamel.
+- **Browser surfaces** use the palette: `::selection` in highlighter yellow, `caret-color` and `accent-color` in ink, `scrollbar-color` ink-2 on paper.
 - One-time disclaimer (always reachable from ⓘ), a privacy statement, and a settings screen (edit or delete profiles, text size, reset all data).
 
-## Visual system (kopitiam enamel + hawker signboard)
-Source of truth for `src/styles.css`. Concept: a white enamel kopitiam cup with a cobalt rim, and the painted signboard of a hawker stall. **The signboard is the only loud element; everything else stays quiet.**
+## Visual system (the allergen label)
+Source of truth for `src/styles.css`. Chosen from the **use scene, not the category**: outdoors at a stall, bright sun, one hand, a seller glancing at the screen. So the app looks like a printed food label: white paper, black ink, bold rules. **Light only, on purpose** (no dark mode). Replaced the earlier cream/kopitiam look on 18 Nov after a /design-review rated it AI slop D (the default "warm cream + chunky font + rounded boxes" template).
 
-| Token | Light | Dark | Use |
-|---|---|---|---|
-| `--enamel` | `#fbf8f1` | `#17130f` | Page background |
-| `--enamel-2` | `#f3eee3` | `#211c16` | Sunken surfaces (segmented control, severity box) |
-| `--card` | `#ffffff` | `#241e18` | Inputs, list rows |
-| `--kopi` | `#2b1d14` | `#f3ede2` | Text, search outline |
-| `--kopi-soft` | `#6b5a4c` | `#b5a796` | Secondary text |
-| `--rim` | `#e4dccd` | `#3a3128` | Hairlines, quiet borders |
-| `--cobalt` | `#1e3a6e` | `#9db8ee` | Brand wordmark, header rim, primary buttons, selected state, focus ring |
-| Signboard fills (fixed in both themes, white text) | green `#1c7c3a` · amber `#a35400` · red `#b42318` | same | Verdict only. **No other element may use these as a fill.** |
-| Soft verdict tints | `--ok-bg #e2f2e5`, `--warn-bg #fcefd8`, `--stop-bg #fbe3e0` | dark equivalents | Per-person verdict pills only |
+| Token | Value | Use |
+|---|---|---|
+| `--paper` | `#ffffff` | Page |
+| `--paper-2` | `#f1f1ee` | Pressed and sunken controls |
+| `--ink` | `#000000` | Text, rules, primary buttons, selected chips |
+| `--ink-2` | `#4a4a4a` | Secondary text (9:1) |
+| `--rule-soft` | `#c9c9c4` | Thin separators inside lists |
+| `--mark` | `#ffe14d` | Highlighter: text selection and focus halo only |
+| `--link` / `--link-visited` | `#0b57d0` / `#6a3ea1` | Source links (visited is distinct) |
+| `--ok` / `--warn` / `--stop` | `#00703c` / `#9a4a00` / `#b3261e` | **Verdict only**: the band fill and verdict marks. The only color in the app. White text on each is AA. |
 
-- **Type:** Bricolage Grotesque (600, 800) for headings, the wordmark, the signboard and vendor questions; Plus Jakarta Sans (400, 500, 700) for everything else. Scale (rem, 16px base, 19px in Large mode): signboard verdict 2.3 · home question 2.1 · h1 1.85 · vendor question 1.85 · h2 1.35 · signboard dish 1.3 · body 1 · hint 0.92. Body never below 16px.
-- **Radii:** 10px (small), 16px (inputs, tiles, rows), 22px (search, signboard, big buttons), 999px (chips and pills only).
-- **Borders:** 2px quiet (`--rim`), 2.5px search/mic (`--kopi`), 3px header rim (`--cobalt`), 4px signboard frame.
-- **Motion:** one moment only: the signboard "hangs" into place (420ms, slight rotate and drop). Turned off under `prefers-reduced-motion`. No hover animations.
-- **Components:** signboard (verdict, used once per result), primary button (cobalt fill), ghost button (rim outline), chip (profiles, safer dishes), dashed pick (popular dishes), fold (`<details>` with +/–), tile (onboarding choices).
-- **Never:** terracotta, gradients, purple, green or amber brand colors, colored left-border cards, decorative shadows (the signboard's offset shadow is the only one).
+- **Type:** **Archivo** at condensed width (75%), 800–900, for the wordmark (uppercase), headings, the verdict word (uppercase) and vendor numbers. **Atkinson Hyperlegible** (400/700, by the Braille Institute, designed for low-vision readers) for all other text. Scale: verdict 3.1rem · question/h1 2.45rem · h2 1.55rem · section 1.25rem · body 1rem (16px; 19px in Large mode).
+- **Rules, not boxes:** an 8px black bar under the header; one 3px black frame per result (the label); an 8px rule under the verdict band; 2px rules under section titles; 1px soft rules between list rows. Lists (popular dishes, reasons, people, settings) are ruled rows, never cards or pills.
+- **Radius:** 0 on structure; 4px on controls (inputs, buttons, chips) only.
+- **Verdict marks:** a circle for no-conflict and avoid, a square for check-first, so shape carries meaning beyond color.
+- **Checklist inputs:** onboarding choices are drawn checkboxes in a ruled two-column list, ticked in black.
+- **Motion:** one moment only: the verdict band prints in from left to right (380ms clip-path wipe, `cubic-bezier(0.65,0,0.35,1)`), off under `prefers-reduced-motion`. No bounce, no hover animation.
+- **Focus:** a 3px black outline plus a yellow highlighter halo on `:focus-visible`; programmatic focus (verdict, first vendor question) shows no box for touch users.
+- **Never:** cream or warm-tinted grounds, gradients, pills, dashed bubbles, colored left borders, drop shadows, emoji as interface icons, a second accent color.
 
 ## Screens (information hierarchy)
 The user is standing at a stall, often one-handed, in sunlight, with the seller waiting. Each screen has one obvious next step.
@@ -117,9 +118,9 @@ Time horizons: **5 seconds** = the signboard word. **5 minutes** = a whole order
 ## Responsive and accessibility
 - **Layout:** one centered column, max 540px, 16px side gutters, on every viewport. Phones get the full width; tablets and desktops show the same phone-shaped column, deliberately, because the app is used at a stall, not at a desk. No horizontal scrolling at 320px. Below 380px: allergen tiles go to one column, the avatar grid goes to 4 across, and the signboard verdict shrinks to 2rem.
 - **Touch:** every control is at least 48px tall (search and mic 60px); chips and pills at least 44px.
-- **Contrast:** body text at least 4.5:1 (kopi on enamel about 15:1, kopi-soft about 6:1); white on every signboard fill above 4.5:1; the verdict is never color alone (icon + word + color).
+- **Contrast:** body text at least 4.5:1 (ink on paper 21:1, ink-2 about 9:1); white on every verdict fill above 4.5:1; the verdict is never color alone (icon + word + color).
 - **Landmarks:** `header` (wordmark, ⓘ, settings), `main` per screen, `role="search"` on the search row, `role="dialog"` with `aria-modal` on the vendor screen and About modal.
-- **Focus:** a visible 3px cobalt focus ring on every control. **When a result appears, focus moves to the signboard** (`tabindex="-1"`, `role="status"`), so screen readers announce "<verdict>. <dish>. <one line>". **The vendor screen moves focus to its first question when it opens, keeps Tab inside itself, closes on Escape or ✕, and returns focus to "Ask the vendor"** (or to the card's button on the "couldn't check" card). The About modal behaves the same way.
+- **Focus:** a 3px black outline plus a yellow halo on every focused control. **When a result appears, focus moves to the signboard** (`tabindex="-1"`, `role="status"`), so screen readers announce "<verdict>. <dish>. <one line>". **The vendor screen moves focus to its first question when it opens, keeps Tab inside itself, closes on Escape or ✕, and returns focus to "Ask the vendor"** (or to the card's button on the "couldn't check" card). The About modal behaves the same way.
 - **Language:** the Malay greeting and vendor questions carry `lang="ms"`, so screen readers pronounce them correctly.
 - **Text size:** Normal (16px) / Large (19px) scales every rem value; layouts must hold at Large.
 - **Motion:** honors `prefers-reduced-motion`.
