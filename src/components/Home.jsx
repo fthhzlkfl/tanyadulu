@@ -199,7 +199,7 @@ export default function Home({ state, update }) {
 
       {dish && checking.length === 0 && <p className="hint">Tick at least one person at the table.</p>}
       {dish && checking.length > 0 && (
-        <div ref={resultRef} className="stack" style={{ gap: '1rem' }}>
+        <div ref={resultRef} className="stack result-anchor" style={{ gap: '1rem' }}>
           <Result dish={dish} profiles={checking} group={groupMode} onPick={pick} />
           <button type="button" className="btn ghost wide" onClick={clear}>Check another dish</button>
         </div>

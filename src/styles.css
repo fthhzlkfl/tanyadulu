@@ -304,3 +304,6 @@ p { margin: 0; }
   .ask-head h1 { font-size: 1.8rem; }
   .signboard-verdict { font-size: 2rem; }
 }
+
+/* F1: keep the verdict clear of the sticky header when it scrolls into view. */
+.result-anchor, .signboard { scroll-margin-top: 84px; }
