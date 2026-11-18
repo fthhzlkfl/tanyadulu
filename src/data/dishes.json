@@ -1,0 +1,1651 @@
+[
+  {
+    "id": "nasi-lemak",
+    "name": "Nasi Lemak",
+    "cuisine": "Malay",
+    "aliases": [
+      "nasi lemak bungkus",
+      "coconut rice",
+      "nasi lemak ayam"
+    ],
+    "description": "Coconut-milk rice with sambal, fried anchovies, peanuts, egg and cucumber.",
+    "contains": [
+      {
+        "tag": "fish",
+        "item": "fried anchovies (ikan bilis)"
+      },
+      {
+        "tag": "peanut",
+        "item": "fried peanuts"
+      },
+      {
+        "tag": "egg",
+        "item": "boiled or fried egg"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "shellfish",
+        "item": "belacan (shrimp paste)",
+        "note": "Most sambal is made with belacan."
+      },
+      {
+        "tag": "tree_nut",
+        "item": "candlenut (buah keras)",
+        "note": "Some sambal pastes are blended with candlenuts."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "medium",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask for the sambal on the side.",
+      "Ask for no peanuts or anchovies.",
+      "Choose a boiled egg instead of fried."
+    ],
+    "sources": [
+      {
+        "title": "SBS: Poh's Nasi Lemak",
+        "url": "https://www.sbs.com.au/food/recipe/pohs-nasi-lemak/oqzmlv0wb"
+      },
+      {
+        "title": "Nomadette: Sambal Nasi Lemak",
+        "url": "https://nomadette.com/sambal-nasi-lemak/"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "beef-rendang",
+    "name": "Beef Rendang",
+    "cuisine": "Malay",
+    "aliases": [
+      "rendang",
+      "rendang daging",
+      "rendang tok"
+    ],
+    "description": "Beef slow-cooked in coconut milk, toasted coconut (kerisik) and a spice paste.",
+    "contains": [
+      {
+        "tag": "beef",
+        "item": "beef"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "tree_nut",
+        "item": "candlenut (buah keras)",
+        "note": "Some spice pastes are thickened with candlenuts."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "medium",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask if they have chicken rendang (rendang ayam) instead.",
+      "Ask for less gravy."
+    ],
+    "sources": [
+      {
+        "title": "Rasa Malaysia: Beef Rendang",
+        "url": "https://rasamalaysia.com/beef-rendang-recipe-rendang-daging/"
+      },
+      {
+        "title": "Nyonya Cooking: Beef Rendang",
+        "url": "https://www.nyonyacooking.com/recipes/beef-rendang"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "satay",
+    "name": "Satay",
+    "cuisine": "Malay",
+    "aliases": [
+      "sate",
+      "satay ayam",
+      "chicken satay",
+      "beef satay"
+    ],
+    "description": "Grilled marinated meat skewers served with peanut sauce, onion, cucumber and ketupat.",
+    "contains": [
+      {
+        "tag": "peanut",
+        "item": "peanut sauce (kuah kacang)"
+      },
+      {
+        "tag": "chicken",
+        "item": "chicken skewers"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "beef",
+        "item": "beef or mutton skewers",
+        "note": "Many stalls sell beef and mutton satay too. Check which skewers you get."
+      },
+      {
+        "tag": "mutton",
+        "item": "mutton skewers",
+        "note": "Some stalls sell mutton satay."
+      },
+      {
+        "tag": "shellfish",
+        "item": "belacan (shrimp paste)",
+        "note": "Some peanut sauce recipes add belacan."
+      }
+    ],
+    "health": {
+      "sugar": "high",
+      "sodium": "medium",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask for the peanut sauce on the side.",
+      "Choose chicken skewers over beef or mutton."
+    ],
+    "sources": [
+      {
+        "title": "El Mundo Eats: Malaysian Satay Peanut Sauce",
+        "url": "https://www.elmundoeats.com/malaysian-satay-peanut-sauce/"
+      },
+      {
+        "title": "Taste Asian Food: Chicken Satay with Peanut Sauce",
+        "url": "https://tasteasianfood.com/chicken-satay-with-peanut-sauce/"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "mee-rebus",
+    "name": "Mee Rebus",
+    "cuisine": "Malay",
+    "aliases": [
+      "mee rebus johor",
+      "mi rebus"
+    ],
+    "description": "Yellow noodles in a thick sweet-potato gravy, topped with egg, tofu and lime.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "yellow noodles"
+      },
+      {
+        "tag": "egg",
+        "item": "boiled egg"
+      },
+      {
+        "tag": "shellfish",
+        "item": "dried shrimp in the gravy"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "soy",
+        "item": "taucu (fermented soybean) or fried tofu",
+        "note": "Often added to the gravy or as a topping."
+      },
+      {
+        "tag": "peanut",
+        "item": "ground peanuts",
+        "note": "Some versions thicken the gravy with peanuts."
+      },
+      {
+        "tag": "beef",
+        "item": "beef stock",
+        "note": "Some gravies are cooked with beef."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "high",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask for less gravy.",
+      "Ask for no egg."
+    ],
+    "sources": [
+      {
+        "title": "Singaporean Malaysian Recipes: Mee Rebus",
+        "url": "https://www.singaporeanmalaysianrecipes.com/mee-rebus-recipe/"
+      },
+      {
+        "title": "foodpanda: Hawker-Style Mee Rebus",
+        "url": "https://www.foodpanda.sg/contents/mee-rebus-recipe"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "asam-laksa",
+    "name": "Asam Laksa",
+    "cuisine": "Malay",
+    "aliases": [
+      "penang laksa",
+      "laksa penang",
+      "assam laksa",
+      "laksa"
+    ],
+    "description": "Rice noodles in a sour, spicy mackerel broth with herbs, pineapple and prawn paste.",
+    "contains": [
+      {
+        "tag": "fish",
+        "item": "mackerel broth"
+      },
+      {
+        "tag": "shellfish",
+        "item": "heh ko (thick prawn paste) on top"
+      }
+    ],
+    "mayContain": [],
+    "health": {
+      "sugar": "medium",
+      "sodium": "high",
+      "cholesterol": "low"
+    },
+    "customizations": [
+      "Ask for no heh ko (prawn paste), though the broth may still contain shrimp.",
+      "Don't drink all the broth."
+    ],
+    "sources": [
+      {
+        "title": "Rasa Malaysia: Asam Laksa",
+        "url": "https://rasamalaysia.com/assam-laksa-nyonya-noodles-with-fish-broth/"
+      },
+      {
+        "title": "My Cooking Hut: Penang Asam Laksa",
+        "url": "https://www.mycookinghut.com/recipes/asam-laksa-rice-noodles-in-hot-and-sour-fish-gravy"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "nasi-kerabu",
+    "name": "Nasi Kerabu",
+    "cuisine": "Malay",
+    "aliases": [
+      "blue rice",
+      "nasi kerabu kelantan"
+    ],
+    "description": "Blue butterfly-pea rice with fresh herbs, fish floss, salted egg and budu.",
+    "contains": [
+      {
+        "tag": "fish",
+        "item": "fish floss and budu (fermented fish sauce)"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "egg",
+        "item": "salted egg",
+        "note": "Commonly served on the side."
+      },
+      {
+        "tag": "shellfish",
+        "item": "sambal belacan or prawn crackers",
+        "note": "Often included on the plate."
+      },
+      {
+        "tag": "chicken",
+        "item": "fried or grilled chicken",
+        "note": "Usually served with chicken or beef."
+      },
+      {
+        "tag": "beef",
+        "item": "grilled beef",
+        "note": "Usually served with chicken or beef."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask for budu on the side.",
+      "Ask for no salted egg or crackers."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Nasi kerabu",
+        "url": "https://en.wikipedia.org/wiki/Nasi_kerabu"
+      },
+      {
+        "title": "El Mundo Eats: Nasi Kerabu",
+        "url": "https://www.elmundoeats.com/blue-rice-salad-nasi-kerabu/"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "ayam-masak-merah",
+    "name": "Ayam Masak Merah",
+    "cuisine": "Malay",
+    "aliases": [
+      "chicken in red sauce",
+      "ayam merah"
+    ],
+    "description": "Fried chicken simmered in a sweet and spicy tomato-chilli sauce.",
+    "contains": [
+      {
+        "tag": "chicken",
+        "item": "chicken"
+      }
+    ],
+    "mayContain": [],
+    "health": {
+      "sugar": "high",
+      "sodium": "medium",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask for less sauce. It's often sweetened with sugar and ketchup."
+    ],
+    "sources": [
+      {
+        "title": "What To Cook Today: Ayam Masak Merah",
+        "url": "https://whattocooktoday.com/ayam-masak-merah.html"
+      },
+      {
+        "title": "Nomadette: Ayam Masak Merah",
+        "url": "https://nomadette.com/ayam-masak-merah-20-min/"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "soto-ayam",
+    "name": "Soto Ayam",
+    "cuisine": "Malay",
+    "aliases": [
+      "soto",
+      "chicken soto"
+    ],
+    "description": "Spiced clear chicken soup with rice cakes or noodles, bergedil and sambal kicap.",
+    "contains": [
+      {
+        "tag": "chicken",
+        "item": "chicken and chicken broth"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "egg",
+        "item": "bergedil (potato patty) coated in egg",
+        "note": "Usually served on top."
+      },
+      {
+        "tag": "soy",
+        "item": "sambal kicap (soy sauce chilli)",
+        "note": "Served with most bowls."
+      },
+      {
+        "tag": "wheat",
+        "item": "sambal kicap (soy sauce chilli)",
+        "note": "Soy sauce usually contains wheat."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "low"
+    },
+    "customizations": [
+      "Don't drink all the broth.",
+      "Ask for sambal kicap on the side.",
+      "Ask for no bergedil."
+    ],
+    "sources": [
+      {
+        "title": "Rasa Malaysia: Soto Ayam",
+        "url": "https://rasamalaysia.com/soto-ayam-recipe/"
+      },
+      {
+        "title": "Nomadette: Sambal Cili Kicap for Soto",
+        "url": "https://nomadette.com/sambal-cili-kicap-soto/"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "nasi-goreng-kampung",
+    "name": "Nasi Goreng Kampung",
+    "cuisine": "Malay",
+    "aliases": [
+      "village fried rice",
+      "nasi goreng"
+    ],
+    "description": "Spicy village-style fried rice with anchovies, kangkung and belacan.",
+    "contains": [
+      {
+        "tag": "fish",
+        "item": "anchovies (ikan bilis)"
+      },
+      {
+        "tag": "shellfish",
+        "item": "belacan (shrimp paste)"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "egg",
+        "item": "fried egg",
+        "note": "Often served on top or stir-fried in."
+      },
+      {
+        "tag": "soy",
+        "item": "kicap (soy sauce)",
+        "note": "Some stalls season with soy sauce."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask for nasi goreng biasa without belacan or anchovies.",
+      "Ask for no egg."
+    ],
+    "sources": [
+      {
+        "title": "What To Cook Today: Nasi Goreng Kampung",
+        "url": "https://whattocooktoday.com/nasi-goreng-kampung.html"
+      },
+      {
+        "title": "Nomadette: Nasi Goreng Kampung",
+        "url": "https://nomadette.com/nasi-goreng-kampung/"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "rojak-buah",
+    "name": "Rojak Buah",
+    "cuisine": "Malay",
+    "aliases": [
+      "rojak",
+      "fruit rojak",
+      "rojak penang"
+    ],
+    "description": "Cut fruit and vegetables tossed in a thick, sweet prawn-paste sauce with crushed peanuts.",
+    "contains": [
+      {
+        "tag": "peanut",
+        "item": "crushed peanuts"
+      },
+      {
+        "tag": "shellfish",
+        "item": "heh ko (prawn paste) in the sauce"
+      }
+    ],
+    "mayContain": [],
+    "health": {
+      "sugar": "high",
+      "sodium": "medium",
+      "cholesterol": "low"
+    },
+    "customizations": [
+      "Ask for no peanuts on top, though the sauce still contains prawn paste.",
+      "Ask for less sauce."
+    ],
+    "sources": [
+      {
+        "title": "Makansutra: Singapore Rojak",
+        "url": "https://makansutra.com/singapore-rojak-recipe/"
+      },
+      {
+        "title": "What To Cook Today: Chinese Rojak",
+        "url": "https://whattocooktoday.com/chinese-rojak.html"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "char-kway-teow",
+    "name": "Char Kway Teow",
+    "cuisine": "Chinese",
+    "aliases": [
+      "ckt",
+      "char koay teow",
+      "fried kway teow",
+      "kuey teow goreng"
+    ],
+    "description": "Flat rice noodles stir-fried on high heat with prawns, cockles, egg, bean sprouts and soy sauce.",
+    "contains": [
+      {
+        "tag": "shellfish",
+        "item": "prawns"
+      },
+      {
+        "tag": "mollusc",
+        "item": "cockles (kerang)"
+      },
+      {
+        "tag": "egg",
+        "item": "egg"
+      },
+      {
+        "tag": "soy",
+        "item": "soy sauce"
+      },
+      {
+        "tag": "wheat",
+        "item": "soy sauce"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "lard",
+        "item": "lard and lard crisps",
+        "note": "Many Chinese stalls fry in lard. Muslim-run stalls don't."
+      },
+      {
+        "tag": "pork",
+        "item": "Chinese sausage (lap cheong)",
+        "note": "Common at Chinese stalls."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask for no cockles.",
+      "Ask if they use lard. Some stalls can use vegetable oil."
+    ],
+    "sources": [
+      {
+        "title": "Women's Weekly SG: Penang Char Kway Teow",
+        "url": "https://www.womensweekly.com.sg/parenting/penang-style-char-kway-teow"
+      },
+      {
+        "title": "Taste Asian Food: Char Kuey Teow",
+        "url": "https://tasteasianfood.com/char-kuey-teow/"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "chicken-rice",
+    "name": "Hainanese Chicken Rice",
+    "cuisine": "Chinese",
+    "aliases": [
+      "chicken rice",
+      "nasi ayam",
+      "hainan chicken rice"
+    ],
+    "description": "Poached or roasted chicken with rice cooked in chicken stock, chilli and ginger sauce.",
+    "contains": [
+      {
+        "tag": "chicken",
+        "item": "chicken"
+      },
+      {
+        "tag": "soy",
+        "item": "soy sauce dressing"
+      },
+      {
+        "tag": "wheat",
+        "item": "soy sauce dressing"
+      },
+      {
+        "tag": "sesame",
+        "item": "sesame oil dressing"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "mollusc",
+        "item": "oyster sauce",
+        "note": "Some stalls add oyster sauce to the dressing."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask for no sauce poured over the chicken.",
+      "Choose skinless or breast meat."
+    ],
+    "sources": [
+      {
+        "title": "Adam Liaw: Hainanese Chicken Rice",
+        "url": "https://adamliaw.com/recipe/hainanese-chicken-rice"
+      },
+      {
+        "title": "International Cuisine: Hainanese Chicken Rice",
+        "url": "https://www.internationalcuisine.com/hainanese-chicken-rice/"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "bak-kut-teh",
+    "name": "Bak Kut Teh",
+    "cuisine": "Chinese",
+    "aliases": [
+      "bkt",
+      "pork rib soup",
+      "herbal pork soup"
+    ],
+    "description": "Pork ribs simmered in a herbal or peppery broth, served with rice and you tiao.",
+    "contains": [
+      {
+        "tag": "pork",
+        "item": "pork ribs and pork broth"
+      },
+      {
+        "tag": "soy",
+        "item": "soy sauce"
+      },
+      {
+        "tag": "wheat",
+        "item": "soy sauce and you tiao (fried dough)"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "alcohol",
+        "item": "cooking wine",
+        "note": "Some versions add rice wine to the broth."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Don't drink all the broth.",
+      "Ask for leaner cuts."
+    ],
+    "sources": [
+      {
+        "title": "Adam Liaw: Bak Kut Teh",
+        "url": "https://www.adamliaw.com/recipe/bak-kut-teh"
+      },
+      {
+        "title": "Beyond Norm: Klang Bak Kut Teh",
+        "url": "https://beyondnorm.com/2017/10/23/klang-bak-kut-teh-recipe/"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "wonton-mee",
+    "name": "Wonton Mee",
+    "cuisine": "Chinese",
+    "aliases": [
+      "wantan mee",
+      "wan tan mee",
+      "wonton noodles"
+    ],
+    "description": "Egg noodles with char siu, greens and pork dumplings, dry or in soup.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "egg noodles"
+      },
+      {
+        "tag": "egg",
+        "item": "egg noodles"
+      },
+      {
+        "tag": "pork",
+        "item": "char siu and pork wontons"
+      },
+      {
+        "tag": "soy",
+        "item": "soy sauce"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "shellfish",
+        "item": "prawns in the wontons",
+        "note": "Many wontons mix prawn with pork."
+      },
+      {
+        "tag": "lard",
+        "item": "lard oil in the sauce",
+        "note": "Dry versions are often tossed in lard."
+      },
+      {
+        "tag": "sesame",
+        "item": "sesame oil",
+        "note": "Often added to the sauce."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "high",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Choose the soup version for less oil.",
+      "Ask for less sauce."
+    ],
+    "sources": [
+      {
+        "title": "Rasa Malaysia: Wonton Noodles",
+        "url": "https://rasamalaysia.com/wonton-noodles/"
+      },
+      {
+        "title": "Seasaltwithfood: Wonton Noodles",
+        "url": "https://seasaltwithfood.com/2014/09/wonton-noodles-kon-lo-meewantan-mee.html"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "hokkien-mee",
+    "name": "Hokkien Mee",
+    "cuisine": "Chinese",
+    "aliases": [
+      "hokkien mee kl",
+      "hokkien char mee",
+      "hokkien noodles"
+    ],
+    "description": "Thick noodles fried with prawns, squid and dark soy sauce. The recipe differs between KL, Penang and Singapore.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "yellow noodles"
+      },
+      {
+        "tag": "shellfish",
+        "item": "prawns or prawn stock"
+      },
+      {
+        "tag": "soy",
+        "item": "dark soy sauce"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "lard",
+        "item": "lard and lard crisps",
+        "note": "KL-style Hokkien mee is traditionally fried in lard."
+      },
+      {
+        "tag": "pork",
+        "item": "pork slices",
+        "note": "Common at Chinese stalls."
+      },
+      {
+        "tag": "mollusc",
+        "item": "squid",
+        "note": "Often added."
+      },
+      {
+        "tag": "egg",
+        "item": "egg",
+        "note": "Singapore style is fried with egg."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask if they use lard.",
+      "Ask for no squid."
+    ],
+    "sources": [
+      {
+        "title": "Nyonya Cooking: KL Hokkien Mee",
+        "url": "https://www.nyonyacooking.com/recipes/kl-hokkien-mee~jN1Kwp8gj"
+      },
+      {
+        "title": "House of Annie: KL Style Hokkien Mee",
+        "url": "https://houseofannie.com/kl-style-hokkien-mee-recipe"
+      },
+      {
+        "title": "FMT: Hokkien Mee goes halal",
+        "url": "https://fmtv5.freemalaysiatoday.com/category/leisure/2020/10/03/hokkien-mee-chinese-hawker-favourite-goes-halal"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "char-siu-rice",
+    "name": "Char Siu Rice",
+    "cuisine": "Chinese",
+    "aliases": [
+      "char siew rice",
+      "bbq pork rice",
+      "char siu fan"
+    ],
+    "description": "Sweet barbecued pork over rice with a sticky glaze sauce.",
+    "contains": [
+      {
+        "tag": "pork",
+        "item": "barbecued pork"
+      },
+      {
+        "tag": "soy",
+        "item": "soy sauce glaze"
+      },
+      {
+        "tag": "wheat",
+        "item": "soy sauce glaze"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "alcohol",
+        "item": "rose wine or Shaoxing wine",
+        "note": "Common in char siu marinade."
+      },
+      {
+        "tag": "sesame",
+        "item": "sesame oil",
+        "note": "Often added to the marinade."
+      }
+    ],
+    "health": {
+      "sugar": "high",
+      "sodium": "high",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask for the glaze sauce on the side."
+    ],
+    "sources": [
+      {
+        "title": "Omnivore's Cookbook: Char Siu",
+        "url": "https://omnivorescookbook.com/char-siu/"
+      },
+      {
+        "title": "No Recipes: Char Siu",
+        "url": "https://norecipes.com/chinese-barbecued-pork-char-siu/"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "yong-tau-foo",
+    "name": "Yong Tau Foo",
+    "cuisine": "Chinese",
+    "aliases": [
+      "yong tau fu",
+      "ytf",
+      "stuffed tofu"
+    ],
+    "description": "Tofu and vegetables stuffed with fish paste, served in broth or with sweet sauce.",
+    "contains": [
+      {
+        "tag": "soy",
+        "item": "tofu"
+      },
+      {
+        "tag": "fish",
+        "item": "fish paste stuffing"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "pork",
+        "item": "pork in the stuffing",
+        "note": "Some stalls mix minced pork into the fish paste."
+      },
+      {
+        "tag": "shellfish",
+        "item": "prawn-stuffed items",
+        "note": "Some pieces are stuffed with prawn."
+      },
+      {
+        "tag": "wheat",
+        "item": "hoisin sauce or noodles",
+        "note": "Sauces and noodles often contain wheat."
+      },
+      {
+        "tag": "sesame",
+        "item": "sesame sauce or seeds",
+        "note": "Often sprinkled on the dry version."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "medium",
+      "cholesterol": "low"
+    },
+    "customizations": [
+      "Pick plain vegetable pieces.",
+      "Choose the soup version with sauce on the side."
+    ],
+    "sources": [
+      {
+        "title": "Taste Asian Food: Yong Tau Foo",
+        "url": "https://tasteasianfood.com/yong-tau-foo/"
+      },
+      {
+        "title": "foodpanda: Yong Tau Fu",
+        "url": "https://magazine.foodpanda.my/recipe-yong-tau-fu/"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "popiah",
+    "name": "Popiah",
+    "cuisine": "Chinese",
+    "aliases": [
+      "spring roll",
+      "fresh spring roll",
+      "popiah basah"
+    ],
+    "description": "Thin wheat crepe rolled around braised turnip, egg, peanuts and sweet sauce.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "wheat wrapper"
+      },
+      {
+        "tag": "peanut",
+        "item": "crushed peanuts"
+      },
+      {
+        "tag": "egg",
+        "item": "shredded omelette"
+      },
+      {
+        "tag": "soy",
+        "item": "sweet sauce"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "shellfish",
+        "item": "prawns or dried shrimp",
+        "note": "Common in the filling."
+      },
+      {
+        "tag": "pork",
+        "item": "Chinese sausage or pork",
+        "note": "Some Chinese stalls add it."
+      },
+      {
+        "tag": "lard",
+        "item": "lard in the braised filling",
+        "note": "Some traditional recipes use lard."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "medium",
+      "cholesterol": "low"
+    },
+    "customizations": [
+      "Ask for no peanuts.",
+      "Ask for no egg."
+    ],
+    "sources": [
+      {
+        "title": "What To Cook Today: Popiah",
+        "url": "https://whattocooktoday.com/popiah.html"
+      },
+      {
+        "title": "Onolicious Hawaii: Popiah",
+        "url": "https://onolicioushawaii.com/popiah-fresh-spring-rolls/"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "prawn-mee",
+    "name": "Prawn Mee",
+    "cuisine": "Chinese",
+    "aliases": [
+      "hae mee",
+      "har mee",
+      "penang hokkien mee",
+      "prawn noodles"
+    ],
+    "description": "Noodles in a rich prawn-and-pork-bone broth with prawns, pork slices and egg.",
+    "contains": [
+      {
+        "tag": "shellfish",
+        "item": "prawns and prawn broth"
+      },
+      {
+        "tag": "pork",
+        "item": "pork slices and pork-bone broth"
+      },
+      {
+        "tag": "wheat",
+        "item": "yellow noodles"
+      },
+      {
+        "tag": "egg",
+        "item": "boiled egg"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "lard",
+        "item": "crispy lard bits",
+        "note": "Often sprinkled on top."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Don't drink all the broth."
+    ],
+    "sources": [
+      {
+        "title": "Rasa Malaysia: Penang Hokkien Mee (Prawn Noodle)",
+        "url": "https://rasamalaysia.com/recipe-penang-hokkien-mee-prawn-noodle/"
+      },
+      {
+        "title": "Nyonyalicious: Penang Hokkien Mee",
+        "url": "https://nyonyalicious.com.au/penang-hokkien-mee-har-mee/"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "chee-cheong-fun",
+    "name": "Chee Cheong Fun",
+    "cuisine": "Chinese",
+    "aliases": [
+      "ccf",
+      "rice noodle rolls",
+      "cheong fun"
+    ],
+    "description": "Steamed rice rolls with sweet sauce, sesame seeds and chilli, or filled with prawn or char siu.",
+    "contains": [
+      {
+        "tag": "soy",
+        "item": "soy or sweet sauce"
+      },
+      {
+        "tag": "wheat",
+        "item": "soy or sweet sauce"
+      },
+      {
+        "tag": "sesame",
+        "item": "sesame seeds or oil"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "shellfish",
+        "item": "prawn filling or heh ko (prawn paste)",
+        "note": "Penang-style uses prawn paste, and Hong Kong-style rolls are often prawn-filled."
+      },
+      {
+        "tag": "pork",
+        "item": "char siu filling",
+        "note": "Common in Hong Kong-style rolls."
+      },
+      {
+        "tag": "peanut",
+        "item": "peanut butter in the sweet sauce",
+        "note": "Some Penang-style sauces are thickened with peanut butter."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "medium",
+      "cholesterol": "low"
+    },
+    "customizations": [
+      "Ask for plain rolls with sauce on the side."
+    ],
+    "sources": [
+      {
+        "title": "SBS: Penang-style Chee Cheong Fun",
+        "url": "https://www.sbs.com.au/food/recipe/penang-style-chee-cheong-fun-steamed-rice-noodle-rolls/nr5pjadp2"
+      },
+      {
+        "title": "Malaysian Chinese Kitchen: KL Chee Cheong Fun",
+        "url": "https://www.malaysianchinesekitchen.com/kuala-lumpur-style-chee-cheong-fun/"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "roti-canai",
+    "name": "Roti Canai",
+    "cuisine": "Indian",
+    "aliases": [
+      "roti prata",
+      "prata",
+      "roti kosong"
+    ],
+    "description": "Flaky griddled flatbread served with dhal or curry.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "wheat dough"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "dairy",
+        "item": "ghee, margarine or condensed milk in the dough",
+        "note": "Most recipes use ghee and condensed milk, though some stalls switch to oil or margarine."
+      },
+      {
+        "tag": "egg",
+        "item": "egg in the dough",
+        "note": "Many doughs include egg. Roti telur always has egg."
+      },
+      {
+        "tag": "fish",
+        "item": "fish curry",
+        "note": "Often served with fish or mixed curry."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "medium",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask for dhal (lentil curry) instead of fish curry.",
+      "Ask for less oil on the griddle."
+    ],
+    "sources": [
+      {
+        "title": "Asian Inspirations: Roti Canai and Dhal",
+        "url": "https://asianinspirations.com.au/recipes/roti-canai-and-dhal-curry/"
+      },
+      {
+        "title": "Jackie M: How to make Roti Canai",
+        "url": "https://jackiem.com.au/2015/01/16/how-to-make-roti-canai/"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "thosai",
+    "name": "Thosai",
+    "cuisine": "Indian",
+    "aliases": [
+      "dosa",
+      "tosai",
+      "masala dosa"
+    ],
+    "description": "Fermented rice-and-lentil crepe served with coconut chutney and sambar.",
+    "contains": [],
+    "mayContain": [
+      {
+        "tag": "dairy",
+        "item": "ghee",
+        "note": "Ghee thosai, and some regular ones, are cooked with ghee."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "medium",
+      "cholesterol": "low"
+    },
+    "customizations": [
+      "Ask for a plain thosai cooked with oil instead of ghee."
+    ],
+    "sources": [
+      {
+        "title": "SBS: Thosai",
+        "url": "https://www.sbs.com.au/food/recipe/thosai-savoury-indian-pancakes/k254fj9f8"
+      },
+      {
+        "title": "Hebbar's Kitchen: Ghee Dosa",
+        "url": "https://hebbarskitchen.com/tuppa-dosa-recipe-ghee-dosa-recipe/"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "banana-leaf-rice",
+    "name": "Banana Leaf Rice",
+    "cuisine": "Indian",
+    "aliases": [
+      "banana leaf",
+      "nasi daun pisang"
+    ],
+    "description": "Rice on a banana leaf with vegetable sides, curries, papadum and pickles.",
+    "contains": [],
+    "mayContain": [
+      {
+        "tag": "fish",
+        "item": "fish curry",
+        "note": "Fish curry is often poured over the rice."
+      },
+      {
+        "tag": "chicken",
+        "item": "chicken curry or fried chicken",
+        "note": "Meat is a common side."
+      },
+      {
+        "tag": "mutton",
+        "item": "mutton curry",
+        "note": "Meat is a common side."
+      },
+      {
+        "tag": "dairy",
+        "item": "ghee, yoghurt or buttermilk",
+        "note": "Used in some sides and drinks."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "medium",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask for vegetarian sides and dhal only.",
+      "Ask for no curry poured over the rice."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Malaysian Indian cuisine",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_Indian_cuisine"
+      },
+      {
+        "title": "Nyonya Cooking: Banana Leaf Rice",
+        "url": "https://www.nyonyacooking.com/magazine/banana-leaf-rice"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "mee-goreng-mamak",
+    "name": "Mee Goreng Mamak",
+    "cuisine": "Indian",
+    "aliases": [
+      "mee goreng",
+      "mamak mee",
+      "mi goreng mamak"
+    ],
+    "description": "Yellow noodles fried with egg, tofu, potato, vegetables and a sweet-spicy sauce.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "yellow noodles"
+      },
+      {
+        "tag": "egg",
+        "item": "egg"
+      },
+      {
+        "tag": "soy",
+        "item": "tofu and soy sauce"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "shellfish",
+        "item": "prawns",
+        "note": "Often added."
+      },
+      {
+        "tag": "mollusc",
+        "item": "squid",
+        "note": "Often added."
+      },
+      {
+        "tag": "chicken",
+        "item": "chicken",
+        "note": "Some stalls add chicken."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "high",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask for no prawns or squid.",
+      "Ask for less sauce."
+    ],
+    "sources": [
+      {
+        "title": "Rasa Malaysia: Mee Goreng",
+        "url": "https://rasamalaysia.com/recipe-indian-mee-goreng/"
+      },
+      {
+        "title": "Asian Inspirations: Mamak Mee Goreng",
+        "url": "https://asianinspirations.com.au/recipes/mamak-mee-goreng/"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "nasi-briyani",
+    "name": "Nasi Briyani",
+    "cuisine": "Indian",
+    "aliases": [
+      "biryani",
+      "briyani",
+      "nasi beriani"
+    ],
+    "description": "Spiced basmati rice cooked with ghee and meat, topped with fried onions and nuts.",
+    "contains": [
+      {
+        "tag": "dairy",
+        "item": "ghee and yoghurt"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "chicken",
+        "item": "chicken",
+        "note": "Usually served with chicken or mutton."
+      },
+      {
+        "tag": "mutton",
+        "item": "mutton",
+        "note": "Usually served with chicken or mutton."
+      },
+      {
+        "tag": "tree_nut",
+        "item": "cashews or almonds",
+        "note": "Often fried and sprinkled on top."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "medium",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask for no nuts on top.",
+      "Ask for a smaller portion of rice."
+    ],
+    "sources": [
+      {
+        "title": "Nyonya Cooking: Nasi Briyani Ayam",
+        "url": "https://www.nyonyacooking.com/recipes/nasi-briyani-ayam"
+      },
+      {
+        "title": "Roti n Rice: Nasi Biryani",
+        "url": "https://www.rotinrice.com/nasi-biryani/"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "teh-tarik",
+    "name": "Teh Tarik",
+    "cuisine": "Indian",
+    "aliases": [
+      "pulled tea",
+      "teh",
+      "milk tea"
+    ],
+    "description": "Strong black tea pulled with sweetened condensed milk.",
+    "contains": [
+      {
+        "tag": "dairy",
+        "item": "condensed or evaporated milk"
+      }
+    ],
+    "mayContain": [],
+    "health": {
+      "sugar": "high",
+      "sodium": "low",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask for 'teh kurang manis' (less sweet) or 'teh O kosong' (no milk, no sugar)."
+    ],
+    "sources": [
+      {
+        "title": "Nyonya Cooking: Teh Tarik",
+        "url": "https://www.nyonyacooking.com/recipes/teh-tarik~BJSmOwiDMqZ7"
+      },
+      {
+        "title": "Honest Food Talks: Teh Tarik",
+        "url": "https://www.honestfoodtalks.com/teh-tarik-recipe-easy/"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "curry-laksa",
+    "name": "Curry Laksa",
+    "cuisine": "Peranakan",
+    "aliases": [
+      "curry mee",
+      "laksa lemak",
+      "nyonya laksa",
+      "laksa"
+    ],
+    "description": "Noodles in a rich coconut curry broth with tofu puffs, prawns and bean sprouts.",
+    "contains": [
+      {
+        "tag": "shellfish",
+        "item": "prawns, dried shrimp and belacan in the paste"
+      },
+      {
+        "tag": "soy",
+        "item": "tofu puffs"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "mollusc",
+        "item": "cockles",
+        "note": "Common in Malaysian curry laksa."
+      },
+      {
+        "tag": "fish",
+        "item": "fish cake",
+        "note": "Often added."
+      },
+      {
+        "tag": "chicken",
+        "item": "chicken",
+        "note": "Often added."
+      },
+      {
+        "tag": "egg",
+        "item": "boiled egg",
+        "note": "Sometimes added."
+      },
+      {
+        "tag": "wheat",
+        "item": "yellow noodles",
+        "note": "Often mixed with rice noodles."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask for no cockles.",
+      "Ask for rice noodles only (bihun).",
+      "Don't drink all the broth."
+    ],
+    "sources": [
+      {
+        "title": "SBS: Malay Curry Laksa",
+        "url": "https://www.sbs.com.au/food/recipes/malay-curry-laksa-laksa-lemak"
+      },
+      {
+        "title": "lovefood: Curry Laksa",
+        "url": "https://www.lovefood.com/recipes/120299/sambal-shiok-curry-laksa-recipe"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "otak-otak",
+    "name": "Otak-otak",
+    "cuisine": "Peranakan",
+    "aliases": [
+      "otah",
+      "otak otak"
+    ],
+    "description": "Spiced fish custard wrapped in banana or coconut leaf and grilled or steamed.",
+    "contains": [
+      {
+        "tag": "fish",
+        "item": "fish paste"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "egg",
+        "item": "egg",
+        "note": "Commonly used to bind the custard."
+      },
+      {
+        "tag": "shellfish",
+        "item": "prawns or belacan",
+        "note": "Some versions add prawn or shrimp paste."
+      },
+      {
+        "tag": "tree_nut",
+        "item": "candlenut (buah keras)",
+        "note": "Often in the spice paste."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "medium",
+      "cholesterol": "medium"
+    },
+    "customizations": [],
+    "sources": [
+      {
+        "title": "Nomadette: Otak Otak",
+        "url": "https://nomadette.com/otak-otak/"
+      },
+      {
+        "title": "The Meatmen: Otah Otah",
+        "url": "https://themeatmen.sg/recipes/otah-otah/"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "cendol",
+    "name": "Cendol",
+    "cuisine": "Dessert",
+    "aliases": [
+      "chendol",
+      "chendul"
+    ],
+    "description": "Shaved ice with green rice-flour jelly, coconut milk, palm sugar (gula melaka) and red beans.",
+    "contains": [],
+    "mayContain": [
+      {
+        "tag": "dairy",
+        "item": "evaporated milk or ice cream",
+        "note": "Some stalls add it on top."
+      }
+    ],
+    "health": {
+      "sugar": "high",
+      "sodium": "low",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask for less gula melaka (kurang manis)."
+    ],
+    "sources": [
+      {
+        "title": "SBS: Penang Cendol",
+        "url": "https://www.sbs.com.au/food/recipe/pengang-cendol-green-jelly-with-coconut-milk-and-syrup/bamg9kuol"
+      },
+      {
+        "title": "The Meatmen: Cendol",
+        "url": "https://themeatmen.sg/recipes/cendol/"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "ais-kacang",
+    "name": "Ais Kacang",
+    "cuisine": "Dessert",
+    "aliases": [
+      "abc",
+      "air batu campur",
+      "ice kacang"
+    ],
+    "description": "Shaved ice with syrup, condensed milk, red beans, corn and jelly.",
+    "contains": [
+      {
+        "tag": "dairy",
+        "item": "condensed milk"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "peanut",
+        "item": "crushed peanuts",
+        "note": "Often sprinkled on top."
+      }
+    ],
+    "health": {
+      "sugar": "high",
+      "sodium": "low",
+      "cholesterol": "low"
+    },
+    "customizations": [
+      "Ask for less syrup and no condensed milk.",
+      "Ask for no peanuts."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Ais kacang",
+        "url": "https://en.wikipedia.org/wiki/Ais_kacang"
+      },
+      {
+        "title": "Rasa Malaysia: Ice Kacang",
+        "url": "https://rasamalaysia.com/ice-kacang-abc-malaysian-shaved-ice/"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  }
+]
