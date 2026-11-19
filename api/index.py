@@ -35,7 +35,7 @@ Reply with ONLY one JSON object, no markdown, in exactly this shape:
 }}
 
 Rules:
-- Allowed tags ONLY: {tags}. Soy sauce counts as both "soy" and "wheat". Belacan, dried shrimp and prawn paste are "shellfish". Cockles, squid and oyster sauce are "mollusc". Anchovies and fish sauce are "fish". Ghee and condensed milk are "dairy". Candlenut is "tree_nut". Rice, rice flour and rice noodles (bihun, kway teow, laksa noodles) are NOT "wheat". Coconut is not a "tree_nut".
+- Allowed tags ONLY: {tags}. Soy sauce counts as both "soy" and "wheat". Belacan, dried shrimp and prawn paste are "shellfish". Cockles, squid and oyster sauce are "mollusc". Anchovies and fish sauce are "fish". Ghee and condensed milk are "dairy". Candlenut is "tree_nut". Rice, rice flour and rice noodles (bihun, kway teow, laksa noodles) are NOT "wheat". Coconut is not a "tree_nut". Cornstarch, cornflour and tapioca are NOT "wheat".
 - "contains" = in the standard recipe almost always. "mayContain" = common hidden ingredients that vary by stall.
 - When unsure, put it in "mayContain" rather than leaving it out.
 - If "{name}" is not a recognisable food or drink, reply {{"found": false}}.
