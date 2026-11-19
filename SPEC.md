@@ -47,17 +47,17 @@ A no-login web app that checks Malaysian and Singaporean dishes against saved di
 - One-time disclaimer (always reachable from ⓘ), a privacy statement, and a settings screen (edit or delete profiles, text size, reset all data).
 
 ## Visual system (the allergen label)
-Source of truth for `src/styles.css`. Chosen from the **use scene, not the category**: outdoors at a stall, bright sun, one hand, a seller glancing at the screen. So the app looks like a printed food label: neutral off-white paper, charcoal ink, bold rules (neutral palette since 20 Nov). **Light only, on purpose** (no dark mode). Replaced the earlier cream/kopitiam look on 18 Nov after a /design-review rated it AI slop D (the default "warm cream + chunky font + rounded boxes" template).
+Source of truth for `src/styles.css`. Chosen from the **use scene, not the category**: outdoors at a stall, bright sun, one hand, a seller glancing at the screen. So the app looks like a printed food label: light tan paper, coffee-brown ink, bold rules (light brown palette, chosen by the owner). **Light only, on purpose** (no dark mode). Replaced the earlier cream/kopitiam look on 18 Nov after a /design-review rated it AI slop D (the default "warm cream + chunky font + rounded boxes" template).
 
 | Token | Value | Use |
 |---|---|---|
-| `--paper` | `#fafaf9` | Page (neutral off-white, not cream) |
-| `--paper-2` | `#eeeeec` | Pressed and sunken controls |
-| `--ink` | `#262626` | Charcoal: text, rules, primary buttons, selected chips (15:1) |
-| `--ink-2` | `#5c5c5c` | Neutral gray: secondary text (6.4:1) |
-| `--rule-soft` | `#d6d6d3` | Thin separators inside lists |
-| `--mark` / `--hover` | `#d4d4d1` / `#efefed` | Neutral highlight: text selection, focus halo, row hover |
-| `--link` / `--link-visited` | `#0b57d0` / `#6a3ea1` | Source links (visited is distinct) |
+| `--paper` | `#f4ede4` | Page (light tan) |
+| `--paper-2` | `#e9dfd2` | Pressed and sunken controls |
+| `--ink` | `#3b2f26` | Coffee brown: text, rules, primary buttons, selected chips (11:1) |
+| `--ink-2` | `#6b5a4b` | Soft brown: secondary text and placeholders (5.7:1) |
+| `--rule-soft` | `#d6c8b6` | Thin separators inside lists |
+| `--mark` / `--hover` | `#dcc9b1` / `#ebe0d2` | Sand highlight: text selection, focus halo, row hover |
+| `--link` / `--link-visited` | `#1f4e9a` / `#6a3ea1` | Source links (visited is distinct) |
 | `--ok` / `--warn` / `--stop` | `#00703c` / `#9a4a00` / `#b3261e` | **Verdict only**: the band fill and verdict marks. The only color in the app. White text on each is AA. |
 
 - **Type:** **Archivo** at condensed width (75%), 800–900, for the wordmark (uppercase), headings, the verdict word (uppercase) and vendor numbers. **Atkinson Hyperlegible** (400/700, by the Braille Institute, designed for low-vision readers) for all other text. Scale: verdict 3.1rem · question/h1 2.45rem · h2 1.55rem · section 1.25rem · body 1rem (16px; 19px in Large mode).
@@ -127,7 +127,7 @@ Time horizons: **5 seconds** = the signboard word. **5 minutes** = a whole order
 - **Touch:** every control is at least 48px tall (search and mic 60px); chips and pills at least 44px.
 - **Contrast:** body text at least 4.5:1 (ink on paper 21:1, ink-2 about 9:1); white on every verdict fill above 4.5:1; the verdict is never color alone (icon + word + color).
 - **Landmarks:** `header` (wordmark, ⓘ, settings), `main` per screen, `role="search"` on the search row, `role="dialog"` with `aria-modal` on the vendor screen and About modal.
-- **Focus:** a 3px charcoal outline plus a light gray halo on every focused control. **When a result appears, focus moves to the signboard** (`tabindex="-1"`, `role="status"`), so screen readers announce "<verdict>. <dish>. <one line>". **The vendor screen moves focus to its first question when it opens, keeps Tab inside itself, closes on Escape or ✕, and returns focus to "Ask the vendor"** (or to the card's button on the "couldn't check" card). The About modal behaves the same way.
+- **Focus:** a 3px coffee-brown outline plus a sand halo on every focused control. **When a result appears, focus moves to the signboard** (`tabindex="-1"`, `role="status"`), so screen readers announce "<verdict>. <dish>. <one line>". **The vendor screen moves focus to its first question when it opens, keeps Tab inside itself, closes on Escape or ✕, and returns focus to "Ask the vendor"** (or to the card's button on the "couldn't check" card). The About modal behaves the same way.
 - **Language:** the Malay greeting and vendor questions carry `lang="ms"`, so screen readers pronounce them correctly.
 - **Text size:** Normal (16px) / Large (19px) scales every rem value; layouts must hold at Large.
 - **Motion:** honors `prefers-reduced-motion`.

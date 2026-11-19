@@ -1,16 +1,16 @@
-/* TanyaDulu: the allergen label, in a neutral palette.
+/* TanyaDulu: the allergen label, in a light brown palette.
    Use scene: outdoors at a stall, bright sun, one hand, a seller glancing at the screen.
-   So: off-white paper, charcoal ink, bold rules like a printed food label. Light only, on purpose.
-   One loud element per result: the verdict band. Everything else is neutral ink and rules. */
+   So: light tan paper, coffee-brown ink, bold rules like a printed food label. Light only, on purpose.
+   One loud element per result: the verdict band. Everything else is brown ink and rules. */
 :root {
-  --paper: #fafaf9;        /* neutral off-white (not cream) */
-  --paper-2: #eeeeec;      /* sunken / pressed controls */
-  --ink: #262626;          /* charcoal: text, rules, primary actions (15:1) */
-  --ink-2: #5c5c5c;        /* neutral gray: secondary text (6.4:1) */
-  --rule-soft: #d6d6d3;    /* thin separators inside lists */
-  --mark: #d4d4d1;         /* neutral highlight: selection and focus halo */
-  --hover: #efefed;        /* row hover */
-  --link: #0b57d0;
+  --paper: #f4ede4;        /* light tan */
+  --paper-2: #e9dfd2;      /* sunken / pressed controls */
+  --ink: #3b2f26;          /* coffee brown: text, rules, primary actions (11:1) */
+  --ink-2: #6b5a4b;        /* soft brown: secondary text (5.6:1) */
+  --rule-soft: #d6c8b6;    /* thin separators inside lists */
+  --mark: #dcc9b1;         /* sand highlight: selection and focus halo */
+  --hover: #ebe0d2;        /* row hover */
+  --link: #1f4e9a;
   --link-visited: #6a3ea1;
   /* Verdict fills: the only colour in the app. White text on each is AA or better. */
   --ok: #00703c;
@@ -125,7 +125,7 @@ p { margin: 0; }
   flex: 1; min-width: 0; min-height: 58px; padding: 0.5rem 0.9rem; font-size: 1.2rem;
   border: 3px solid var(--ink); border-radius: var(--r-ctl); background: var(--paper);
 }
-.search input::placeholder { color: #707070; }
+.search input::placeholder { color: var(--ink-2); }
 .search input:focus { outline: none; box-shadow: 0 0 0 4px var(--mark); }
 .mic {
   display: inline-grid; place-items: center; min-width: 58px; min-height: 58px; color: var(--ink);
