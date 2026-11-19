@@ -7,7 +7,7 @@ A no-login web app that checks Malaysian and Singaporean dishes against saved di
 **Deadline:** submit Saturday 21 Nov 2026. The owner is away 22–27 Nov, and the live URL must keep working for the presentation. Freeze the code after submitting.
 
 ## Data and AI
-- **Hybrid.** The curated database (`src/data/dishes.json`, 30 dishes) is the main source. Gemini is a lower-confidence fallback that runs only when the user taps "Check with AI".
+- **Hybrid.** The curated database (`src/data/dishes.json`, 108 dishes across 14 cuisines: Malay, Chinese, Indian, Peranakan, Indonesian, Thai, Japanese, Korean, Vietnamese, Middle Eastern, Western, American, Mexican, desserts) is the main source. The first 30 have 2–3 recipe sources each; the 78 added on 19 Nov have one Wikipedia article each (two recipe sources for Sup Tulang and Chicken Chop). Pork, bacon and wine are listed as hidden ingredients where Malaysian outlets commonly sell halal versions. Dishes built on meats the app cannot tag (e.g. duck, turkey) are left out so vegetarian checks stay correct. Gemini is a lower-confidence fallback that runs only when the user taps "Check with AI".
 - Curated entries were drafted, then sources were added with Gemini + Google Search grounding (`scripts/add_sources.py`). A person spot-checks every Red and Amber claim against the cited sources and sets `"verified": true`.
 - The AI returns **ingredient data in the dish format, never a verdict**. Only the dish name is sent to it, never the user's profile.
 - The core flow (curated dishes) has no external dependency. If the AI fails, the app shows a friendly "Ask the vendor" card.

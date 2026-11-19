@@ -1,7 +1,14 @@
 import { useEffect, useRef, useState } from 'react';
-import { searchDishes, dishById } from '../lib/search.js';
+import { searchDishes, dishById, allDishes } from '../lib/search.js';
 
-const POPULAR = ['nasi-lemak', 'char-kway-teow', 'curry-laksa', 'chicken-rice', 'roti-canai', 'satay'];
+const POPULAR = ['nasi-lemak', 'char-kway-teow', 'chicken-chop', 'roti-canai', 'cheeseburger', 'tom-yum'];
+
+// Order for the "All dishes" list: local food first, then the rest of Asia, then the West.
+const CUISINE_ORDER = ['Malay', 'Chinese', 'Indian', 'Peranakan', 'Indonesian', 'Thai', 'Japanese', 'Korean',
+  'Vietnamese', 'Middle Eastern', 'Western', 'American', 'Mexican', 'Dessert'];
+const BY_CUISINE = CUISINE_ORDER
+  .map((c) => [c, allDishes.filter((d) => d.cuisine === c).sort((a, b) => a.name.localeCompare(b.name))])
+  .filter(([, list]) => list.length);
 import { profileAsks } from '../lib/verdict.js';
 import Result from './Result.jsx';
 import VendorScreen from './VendorScreen.jsx';
@@ -189,6 +196,21 @@ export default function Home({ state, update }) {
               ))}
             </div>
           </div>
+          <details className="fold all-dishes">
+            <summary>All dishes ({allDishes.length})</summary>
+            <div className="fold-body">
+              {BY_CUISINE.map(([cuisine, list]) => (
+                <section key={cuisine} aria-label={`${cuisine} dishes`}>
+                  <h3 className="cuisine-label">{cuisine} <span className="muted">({list.length})</span></h3>
+                  <div className="chips">
+                    {list.map((d) => (
+                      <button key={d.id} type="button" className="pick" onClick={() => pick(d)}>{d.name}</button>
+                    ))}
+                  </div>
+                </section>
+              ))}
+            </div>
+          </details>
         </>
       )}
 

@@ -1647,5 +1647,3940 @@
     ],
     "verified": false,
     "source": "curated"
+  },
+  {
+    "id": "nasi-dagang",
+    "name": "Nasi Dagang",
+    "cuisine": "Malay",
+    "aliases": [
+      "nasi dagang terengganu",
+      "nasi dagang kelantan"
+    ],
+    "description": "Rice steamed with coconut milk and fenugreek, served with tuna or fish curry and pickles.",
+    "contains": [
+      {
+        "tag": "fish",
+        "item": "tuna or fish curry (gulai ikan)"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "shellfish",
+        "item": "dried shrimp or belacan in the curry paste",
+        "note": "Some curry pastes add it."
+      },
+      {
+        "tag": "egg",
+        "item": "hard-boiled egg",
+        "note": "Often served on the side."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "medium",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask for the curry on the side."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Nasi dagang",
+        "url": "https://en.wikipedia.org/wiki/Nasi_dagang"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "mee-siam",
+    "name": "Mee Siam",
+    "cuisine": "Malay",
+    "aliases": [
+      "mi siam",
+      "mee siam goreng"
+    ],
+    "description": "Rice vermicelli in a sweet, sour and spicy tamarind gravy with tofu, egg and chives.",
+    "contains": [
+      {
+        "tag": "shellfish",
+        "item": "dried shrimp in the gravy or chilli paste"
+      },
+      {
+        "tag": "soy",
+        "item": "taucu (fermented soybeans) and tofu"
+      },
+      {
+        "tag": "egg",
+        "item": "boiled egg"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "peanut",
+        "item": "ground peanuts",
+        "note": "Singapore-style gravy is often thickened with peanuts."
+      }
+    ],
+    "health": {
+      "sugar": "high",
+      "sodium": "high",
+      "cholesterol": "low"
+    },
+    "customizations": [
+      "Ask for no egg.",
+      "Ask for less gravy."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Mee siam",
+        "url": "https://en.wikipedia.org/wiki/Mee_siam"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "ayam-berempah",
+    "name": "Ayam Goreng Berempah",
+    "cuisine": "Malay",
+    "aliases": [
+      "ayam berempah",
+      "spiced fried chicken",
+      "ayam goreng rempah"
+    ],
+    "description": "Chicken marinated in lemongrass, turmeric and galangal, deep-fried with crispy spice bits.",
+    "contains": [
+      {
+        "tag": "chicken",
+        "item": "chicken"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "wheat",
+        "item": "flour coating",
+        "note": "Some stalls coat the chicken in wheat flour."
+      },
+      {
+        "tag": "egg",
+        "item": "egg in the batter",
+        "note": "Some batters use egg."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "medium",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask for a piece without the crispy spice bits, which soak up oil."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Ayam goreng",
+        "url": "https://en.wikipedia.org/wiki/Ayam_goreng"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "ikan-bakar",
+    "name": "Ikan Bakar",
+    "cuisine": "Malay",
+    "aliases": [
+      "grilled fish",
+      "ikan panggang",
+      "ikan pari bakar",
+      "stingray"
+    ],
+    "description": "Whole fish or stingray grilled in banana leaf with sambal.",
+    "contains": [
+      {
+        "tag": "fish",
+        "item": "fish or stingray"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "shellfish",
+        "item": "belacan in the sambal",
+        "note": "Most sambal is made with belacan."
+      },
+      {
+        "tag": "soy",
+        "item": "kicap (soy sauce) in the marinade or dip",
+        "note": "Often used."
+      },
+      {
+        "tag": "wheat",
+        "item": "kicap (soy sauce) in the marinade or dip",
+        "note": "Soy sauce usually contains wheat."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "medium",
+      "cholesterol": "low"
+    },
+    "customizations": [
+      "Ask for the sambal on the side."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Ikan bakar",
+        "url": "https://en.wikipedia.org/wiki/Ikan_bakar"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "lontong",
+    "name": "Lontong",
+    "cuisine": "Malay",
+    "aliases": [
+      "lontong sayur",
+      "nasi impit kuah lodeh"
+    ],
+    "description": "Pressed rice cakes in a coconut vegetable curry (sayur lodeh) with egg and sambal.",
+    "contains": [
+      {
+        "tag": "egg",
+        "item": "boiled egg"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "shellfish",
+        "item": "dried shrimp or belacan in the curry and sambal",
+        "note": "Common in the spice paste."
+      },
+      {
+        "tag": "soy",
+        "item": "tofu and tempeh",
+        "note": "Often added."
+      },
+      {
+        "tag": "peanut",
+        "item": "serunding or peanut sauce",
+        "note": "Some versions add it."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "medium",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask for the sambal on the side."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Lontong",
+        "url": "https://en.wikipedia.org/wiki/Lontong"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "roti-john",
+    "name": "Roti John",
+    "cuisine": "Malay",
+    "aliases": [
+      "roti jon"
+    ],
+    "description": "Baguette pan-fried with an egg and minced meat omelette, topped with mayonnaise and chilli sauce.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "baguette"
+      },
+      {
+        "tag": "egg",
+        "item": "egg omelette and mayonnaise"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "beef",
+        "item": "minced beef",
+        "note": "Many stalls use beef; others use chicken or sardines."
+      },
+      {
+        "tag": "chicken",
+        "item": "minced chicken",
+        "note": "Some stalls use chicken."
+      },
+      {
+        "tag": "fish",
+        "item": "sardines",
+        "note": "Some versions use sardines."
+      },
+      {
+        "tag": "dairy",
+        "item": "butter or cheese",
+        "note": "Some stalls add cheese or butter."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask for less mayonnaise."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Roti john",
+        "url": "https://en.wikipedia.org/wiki/Roti_john"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "pisang-goreng",
+    "name": "Pisang Goreng",
+    "cuisine": "Malay",
+    "aliases": [
+      "banana fritters",
+      "goreng pisang",
+      "cucur pisang"
+    ],
+    "description": "Banana slices deep-fried in a crispy batter.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "wheat flour batter"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "egg",
+        "item": "egg in the batter",
+        "note": "Some batters add egg."
+      }
+    ],
+    "health": {
+      "sugar": "high",
+      "sodium": "low",
+      "cholesterol": "medium"
+    },
+    "customizations": [],
+    "sources": [
+      {
+        "title": "Wikipedia: Banana fritter",
+        "url": "https://en.wikipedia.org/wiki/Banana_fritter"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "ayam-penyet",
+    "name": "Ayam Penyet",
+    "cuisine": "Indonesian",
+    "aliases": [
+      "smashed chicken",
+      "ayam penyek"
+    ],
+    "description": "Fried chicken smashed and served with very spicy sambal, tofu, tempeh and rice.",
+    "contains": [
+      {
+        "tag": "chicken",
+        "item": "chicken"
+      },
+      {
+        "tag": "soy",
+        "item": "tofu and tempeh"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "shellfish",
+        "item": "terasi (shrimp paste) in the sambal",
+        "note": "Indonesian sambal usually contains shrimp paste."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask for the sambal on the side."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Ayam penyet",
+        "url": "https://en.wikipedia.org/wiki/Ayam_penyet"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "gado-gado",
+    "name": "Gado-gado",
+    "cuisine": "Indonesian",
+    "aliases": [
+      "gado gado",
+      "pecel",
+      "pecal"
+    ],
+    "description": "Boiled vegetables, tofu, tempeh and egg with peanut sauce.",
+    "contains": [
+      {
+        "tag": "peanut",
+        "item": "peanut sauce"
+      },
+      {
+        "tag": "soy",
+        "item": "tofu and tempeh"
+      },
+      {
+        "tag": "egg",
+        "item": "boiled egg"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "shellfish",
+        "item": "shrimp paste or prawn crackers",
+        "note": "Some sauces add terasi; prawn crackers are often served on top."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "medium",
+      "cholesterol": "low"
+    },
+    "customizations": [
+      "Ask for no prawn crackers."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Gado-gado",
+        "url": "https://en.wikipedia.org/wiki/Gado-gado"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "sup-tulang",
+    "name": "Sup Tulang",
+    "cuisine": "Malay",
+    "aliases": [
+      "sup tulang merah",
+      "beef bone soup",
+      "sup tulang singapore"
+    ],
+    "description": "Beef or mutton bones stewed in a spicy red tomato-chilli gravy.",
+    "contains": [
+      {
+        "tag": "beef",
+        "item": "beef bones"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "mutton",
+        "item": "mutton bones",
+        "note": "Some stalls use mutton."
+      },
+      {
+        "tag": "dairy",
+        "item": "ghee",
+        "note": "The spices are often fried in ghee."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask for less gravy."
+    ],
+    "sources": [
+      {
+        "title": "Infopedia (National Library Board): Soup tulang",
+        "url": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_1822_2011-07-19.html"
+      },
+      {
+        "title": "Wen's Notes: Chef Wan Beef Bone Soup (Sup Tulang)",
+        "url": "https://wensnotes.blogspot.com/2016/03/chef-wan-beef-bone-soup-aka-sup-tulang.html"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "har-gow",
+    "name": "Har Gow",
+    "cuisine": "Chinese",
+    "aliases": [
+      "har kau",
+      "shrimp dumplings",
+      "ha gao",
+      "prawn dumplings"
+    ],
+    "description": "Steamed dim sum dumplings of prawns in a translucent wheat-starch wrapper.",
+    "contains": [
+      {
+        "tag": "shellfish",
+        "item": "prawns"
+      },
+      {
+        "tag": "wheat",
+        "item": "wheat starch wrapper"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "pork",
+        "item": "pork fat",
+        "note": "Some recipes mix pork fat into the filling."
+      },
+      {
+        "tag": "sesame",
+        "item": "sesame oil",
+        "note": "Often in the filling."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "medium",
+      "cholesterol": "low"
+    },
+    "customizations": [],
+    "sources": [
+      {
+        "title": "Wikipedia: Har gow",
+        "url": "https://en.wikipedia.org/wiki/Har_gow"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "siu-mai",
+    "name": "Siu Mai",
+    "cuisine": "Chinese",
+    "aliases": [
+      "siew mai",
+      "shumai",
+      "shao mai"
+    ],
+    "description": "Open-topped steamed dumplings of minced pork and prawn.",
+    "contains": [
+      {
+        "tag": "pork",
+        "item": "minced pork"
+      },
+      {
+        "tag": "shellfish",
+        "item": "prawns"
+      },
+      {
+        "tag": "wheat",
+        "item": "wheat wrapper"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "egg",
+        "item": "egg in the wrapper",
+        "note": "Wrappers often contain egg."
+      },
+      {
+        "tag": "mollusc",
+        "item": "oyster sauce",
+        "note": "A common seasoning."
+      },
+      {
+        "tag": "soy",
+        "item": "soy sauce",
+        "note": "A common seasoning."
+      },
+      {
+        "tag": "sesame",
+        "item": "sesame oil",
+        "note": "Often in the filling."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Halal dim sum shops make chicken siu mai."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Shumai",
+        "url": "https://en.wikipedia.org/wiki/Shumai"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "claypot-chicken-rice",
+    "name": "Claypot Chicken Rice",
+    "cuisine": "Chinese",
+    "aliases": [
+      "claypot rice",
+      "bo zai fan",
+      "claypot"
+    ],
+    "description": "Rice cooked in a claypot with chicken, Chinese sausage and salted fish, finished with dark soy sauce.",
+    "contains": [
+      {
+        "tag": "chicken",
+        "item": "chicken"
+      },
+      {
+        "tag": "soy",
+        "item": "dark soy sauce"
+      },
+      {
+        "tag": "wheat",
+        "item": "dark soy sauce"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "pork",
+        "item": "Chinese sausage (lap cheong)",
+        "note": "Usually added at Chinese stalls."
+      },
+      {
+        "tag": "fish",
+        "item": "salted fish",
+        "note": "Often added."
+      },
+      {
+        "tag": "alcohol",
+        "item": "Shaoxing wine",
+        "note": "Common in the marinade."
+      },
+      {
+        "tag": "mollusc",
+        "item": "oyster sauce",
+        "note": "A common seasoning."
+      },
+      {
+        "tag": "sesame",
+        "item": "sesame oil",
+        "note": "A common seasoning."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask for no sausage or salted fish."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Claypot rice",
+        "url": "https://en.wikipedia.org/wiki/Claypot_rice"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "pan-mee",
+    "name": "Pan Mee",
+    "cuisine": "Chinese",
+    "aliases": [
+      "ban mian",
+      "chilli pan mee",
+      "handmade noodles",
+      "mee hoon kueh"
+    ],
+    "description": "Hand-torn wheat noodles in anchovy broth with minced meat, mushrooms and fried anchovies.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "wheat noodles"
+      },
+      {
+        "tag": "fish",
+        "item": "anchovy broth and fried anchovies"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "pork",
+        "item": "minced pork",
+        "note": "Usually topped with minced pork at Chinese stalls."
+      },
+      {
+        "tag": "egg",
+        "item": "poached egg",
+        "note": "Common in chilli pan mee."
+      },
+      {
+        "tag": "soy",
+        "item": "soy sauce",
+        "note": "Used in the dry version."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask for the soup version with less sauce."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Banmian",
+        "url": "https://en.wikipedia.org/wiki/Banmian"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "yang-chow-fried-rice",
+    "name": "Yang Chow Fried Rice",
+    "cuisine": "Chinese",
+    "aliases": [
+      "fried rice",
+      "egg fried rice",
+      "yangzhou fried rice",
+      "nasi goreng cina"
+    ],
+    "description": "Rice stir-fried with egg, char siu, prawns and spring onion.",
+    "contains": [
+      {
+        "tag": "egg",
+        "item": "egg"
+      },
+      {
+        "tag": "shellfish",
+        "item": "prawns"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "pork",
+        "item": "char siu",
+        "note": "The classic recipe uses char siu; halal stalls use chicken."
+      },
+      {
+        "tag": "lard",
+        "item": "lard",
+        "note": "Some Chinese stalls fry in lard."
+      },
+      {
+        "tag": "soy",
+        "item": "soy sauce",
+        "note": "Often used."
+      },
+      {
+        "tag": "wheat",
+        "item": "soy sauce",
+        "note": "Soy sauce usually contains wheat."
+      },
+      {
+        "tag": "mollusc",
+        "item": "oyster sauce",
+        "note": "Often used."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask for no prawns, or egg fried rice only."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Yangzhou fried rice",
+        "url": "https://en.wikipedia.org/wiki/Yangzhou_fried_rice"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "kung-pao-chicken",
+    "name": "Kung Pao Chicken",
+    "cuisine": "Chinese",
+    "aliases": [
+      "gong bao chicken",
+      "kung po chicken",
+      "ayam kung pao"
+    ],
+    "description": "Diced chicken stir-fried with dried chillies and roasted peanuts in a sweet-sour sauce.",
+    "contains": [
+      {
+        "tag": "chicken",
+        "item": "chicken"
+      },
+      {
+        "tag": "peanut",
+        "item": "roasted peanuts"
+      },
+      {
+        "tag": "soy",
+        "item": "soy sauce"
+      },
+      {
+        "tag": "wheat",
+        "item": "soy sauce"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "alcohol",
+        "item": "Shaoxing wine",
+        "note": "Common in the sauce."
+      },
+      {
+        "tag": "sesame",
+        "item": "sesame oil",
+        "note": "Often added."
+      },
+      {
+        "tag": "tree_nut",
+        "item": "cashews",
+        "note": "Some versions use cashews instead of peanuts."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "high",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask for no peanuts (some kitchens can leave them out)."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Kung Pao chicken",
+        "url": "https://en.wikipedia.org/wiki/Kung_Pao_chicken"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "sweet-sour-pork",
+    "name": "Sweet and Sour Pork",
+    "cuisine": "Chinese",
+    "aliases": [
+      "gu lou yuk",
+      "koo lou yuk",
+      "sweet sour pork"
+    ],
+    "description": "Battered pork pieces fried and tossed in a sweet-sour sauce with pineapple and peppers.",
+    "contains": [
+      {
+        "tag": "pork",
+        "item": "pork"
+      },
+      {
+        "tag": "wheat",
+        "item": "flour batter"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "egg",
+        "item": "egg in the batter",
+        "note": "Often used."
+      }
+    ],
+    "health": {
+      "sugar": "high",
+      "sodium": "medium",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask for sweet and sour chicken if you avoid pork."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Sweet and sour pork",
+        "url": "https://en.wikipedia.org/wiki/Sweet_and_sour_pork"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "mapo-tofu",
+    "name": "Mapo Tofu",
+    "cuisine": "Chinese",
+    "aliases": [
+      "mapo doufu",
+      "mapo tauhu"
+    ],
+    "description": "Soft tofu in a spicy chilli-bean sauce with minced meat and Sichuan pepper.",
+    "contains": [
+      {
+        "tag": "soy",
+        "item": "tofu and fermented bean paste"
+      },
+      {
+        "tag": "pork",
+        "item": "minced pork"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "beef",
+        "item": "minced beef",
+        "note": "Some versions use beef."
+      },
+      {
+        "tag": "wheat",
+        "item": "doubanjiang (broad bean chilli paste)",
+        "note": "Most chilli bean pastes contain wheat flour."
+      },
+      {
+        "tag": "alcohol",
+        "item": "Shaoxing wine",
+        "note": "Sometimes added."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask if they can make it with chicken or without meat."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Mapo tofu",
+        "url": "https://en.wikipedia.org/wiki/Mapo_tofu"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "fish-ball-noodles",
+    "name": "Fish Ball Noodle Soup",
+    "cuisine": "Chinese",
+    "aliases": [
+      "fishball noodles",
+      "yu wan mee",
+      "fish ball mee",
+      "fishball soup"
+    ],
+    "description": "Noodles in clear broth with bouncy fish balls and fish cake.",
+    "contains": [
+      {
+        "tag": "fish",
+        "item": "fish balls and fish cake"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "wheat",
+        "item": "egg noodles or yellow noodles",
+        "note": "Rice noodles (bihun, kway teow) are wheat-free, so ask for those."
+      },
+      {
+        "tag": "egg",
+        "item": "egg noodles",
+        "note": "Egg noodles contain egg."
+      },
+      {
+        "tag": "pork",
+        "item": "pork-bone broth",
+        "note": "Chinese stalls often use pork stock."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "low"
+    },
+    "customizations": [
+      "Ask for bihun or kway teow instead of egg noodles."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Fish ball",
+        "url": "https://en.wikipedia.org/wiki/Fish_ball"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "char-siu-bao",
+    "name": "Char Siu Bao",
+    "cuisine": "Chinese",
+    "aliases": [
+      "barbecue pork bun",
+      "cha siu bao",
+      "pau char siu",
+      "bbq pork bun"
+    ],
+    "description": "Fluffy steamed wheat bun filled with sweet barbecued pork.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "wheat bun"
+      },
+      {
+        "tag": "pork",
+        "item": "barbecued pork"
+      },
+      {
+        "tag": "soy",
+        "item": "soy and hoisin in the filling"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "alcohol",
+        "item": "rose wine in the char siu marinade",
+        "note": "Common in char siu."
+      },
+      {
+        "tag": "mollusc",
+        "item": "oyster sauce",
+        "note": "Often in the filling."
+      },
+      {
+        "tag": "sesame",
+        "item": "sesame oil",
+        "note": "Often in the filling."
+      },
+      {
+        "tag": "dairy",
+        "item": "milk in the dough",
+        "note": "Some bakeries add milk."
+      }
+    ],
+    "health": {
+      "sugar": "high",
+      "sodium": "medium",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Halal bakeries sell chicken pau instead."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Cha siu bao",
+        "url": "https://en.wikipedia.org/wiki/Cha_siu_bao"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "butter-chicken",
+    "name": "Butter Chicken",
+    "cuisine": "Indian",
+    "aliases": [
+      "murgh makhani",
+      "chicken makhani"
+    ],
+    "description": "Tandoori chicken in a creamy tomato, butter and cashew sauce.",
+    "contains": [
+      {
+        "tag": "chicken",
+        "item": "chicken"
+      },
+      {
+        "tag": "dairy",
+        "item": "butter, cream and yoghurt"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "tree_nut",
+        "item": "cashew paste",
+        "note": "Many restaurants thicken the sauce with cashews."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "medium",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask if the sauce contains cashew."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Butter chicken",
+        "url": "https://en.wikipedia.org/wiki/Butter_chicken"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "chicken-tikka-masala",
+    "name": "Chicken Tikka Masala",
+    "cuisine": "Indian",
+    "aliases": [
+      "tikka masala",
+      "chicken tikka"
+    ],
+    "description": "Grilled marinated chicken pieces in a spiced tomato-cream sauce.",
+    "contains": [
+      {
+        "tag": "chicken",
+        "item": "chicken"
+      },
+      {
+        "tag": "dairy",
+        "item": "yoghurt marinade and cream"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "tree_nut",
+        "item": "cashew or almond paste",
+        "note": "Some sauces use nut paste."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "medium",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask if the sauce contains nuts."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Chicken tikka masala",
+        "url": "https://en.wikipedia.org/wiki/Chicken_tikka_masala"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "palak-paneer",
+    "name": "Palak Paneer",
+    "cuisine": "Indian",
+    "aliases": [
+      "saag paneer",
+      "spinach paneer"
+    ],
+    "description": "Indian cottage cheese cubes in a spiced spinach gravy.",
+    "contains": [
+      {
+        "tag": "dairy",
+        "item": "paneer, cream or ghee"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "tree_nut",
+        "item": "cashew paste",
+        "note": "Some restaurants add it."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "medium",
+      "cholesterol": "medium"
+    },
+    "customizations": [],
+    "sources": [
+      {
+        "title": "Wikipedia: Palak paneer",
+        "url": "https://en.wikipedia.org/wiki/Palak_paneer"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "chana-masala",
+    "name": "Chana Masala",
+    "cuisine": "Indian",
+    "aliases": [
+      "chole",
+      "chickpea curry",
+      "chana"
+    ],
+    "description": "Chickpeas simmered in a spiced tomato and onion gravy.",
+    "contains": [],
+    "mayContain": [
+      {
+        "tag": "dairy",
+        "item": "ghee or butter",
+        "note": "Some cooks finish the dish with ghee."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "medium",
+      "cholesterol": "low"
+    },
+    "customizations": [
+      "Ask for it cooked in oil instead of ghee."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Chana masala",
+        "url": "https://en.wikipedia.org/wiki/Chana_masala"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "tandoori-chicken",
+    "name": "Tandoori Chicken",
+    "cuisine": "Indian",
+    "aliases": [
+      "chicken tandoori",
+      "tandoori"
+    ],
+    "description": "Chicken marinated in yoghurt and spices, roasted in a clay oven.",
+    "contains": [
+      {
+        "tag": "chicken",
+        "item": "chicken"
+      },
+      {
+        "tag": "dairy",
+        "item": "yoghurt marinade"
+      }
+    ],
+    "mayContain": [],
+    "health": {
+      "sugar": "low",
+      "sodium": "medium",
+      "cholesterol": "medium"
+    },
+    "customizations": [],
+    "sources": [
+      {
+        "title": "Wikipedia: Tandoori chicken",
+        "url": "https://en.wikipedia.org/wiki/Tandoori_chicken"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "naan",
+    "name": "Naan",
+    "cuisine": "Indian",
+    "aliases": [
+      "garlic naan",
+      "cheese naan",
+      "butter naan",
+      "nan"
+    ],
+    "description": "Leavened wheat flatbread baked in a tandoor, often brushed with butter or ghee.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "wheat flour"
+      },
+      {
+        "tag": "dairy",
+        "item": "yoghurt or milk in the dough, butter or ghee on top"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "egg",
+        "item": "egg in the dough",
+        "note": "Some recipes add egg."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "medium",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask for plain naan without butter."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Naan",
+        "url": "https://en.wikipedia.org/wiki/Naan"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "samosa",
+    "name": "Samosa",
+    "cuisine": "Indian",
+    "aliases": [
+      "samoosa"
+    ],
+    "description": "Fried wheat pastry triangles filled with spiced potato and peas, or minced meat.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "wheat pastry"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "mutton",
+        "item": "minced mutton",
+        "note": "Meat samosas use mutton or chicken."
+      },
+      {
+        "tag": "chicken",
+        "item": "minced chicken",
+        "note": "Meat samosas use mutton or chicken."
+      },
+      {
+        "tag": "dairy",
+        "item": "ghee in the pastry",
+        "note": "Some pastry uses ghee."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "medium",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask for the potato (vegetable) filling."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Samosa",
+        "url": "https://en.wikipedia.org/wiki/Samosa"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "murtabak",
+    "name": "Murtabak",
+    "cuisine": "Indian",
+    "aliases": [
+      "martabak",
+      "murtabak ayam",
+      "murtabak daging",
+      "murtabak kambing"
+    ],
+    "description": "Pan-fried folded flatbread stuffed with minced meat, egg and onion, served with curry.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "wheat dough"
+      },
+      {
+        "tag": "egg",
+        "item": "egg"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "chicken",
+        "item": "minced chicken",
+        "note": "Chicken, beef and mutton versions exist."
+      },
+      {
+        "tag": "beef",
+        "item": "minced beef",
+        "note": "Chicken, beef and mutton versions exist."
+      },
+      {
+        "tag": "mutton",
+        "item": "minced mutton",
+        "note": "Chicken, beef and mutton versions exist."
+      },
+      {
+        "tag": "dairy",
+        "item": "ghee or condensed milk in the dough",
+        "note": "Like roti canai dough."
+      },
+      {
+        "tag": "fish",
+        "item": "fish curry",
+        "note": "Often served with fish curry."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask for dhal instead of fish curry."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Murtabak",
+        "url": "https://en.wikipedia.org/wiki/Murtabak"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "fish-head-curry",
+    "name": "Fish Head Curry",
+    "cuisine": "Indian",
+    "aliases": [
+      "kari kepala ikan",
+      "curry fish head"
+    ],
+    "description": "Red snapper head stewed in a tamarind curry with okra and eggplant.",
+    "contains": [
+      {
+        "tag": "fish",
+        "item": "fish head"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "dairy",
+        "item": "evaporated milk",
+        "note": "Chinese-style versions may add evaporated milk."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [],
+    "sources": [
+      {
+        "title": "Wikipedia: Fish head curry",
+        "url": "https://en.wikipedia.org/wiki/Fish_head_curry"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "vadai",
+    "name": "Vadai",
+    "cuisine": "Indian",
+    "aliases": [
+      "vada",
+      "medu vada",
+      "masala vadai",
+      "udang vadai"
+    ],
+    "description": "Deep-fried savoury fritters of ground lentils with onion and chilli.",
+    "contains": [],
+    "mayContain": [
+      {
+        "tag": "shellfish",
+        "item": "prawn on top",
+        "note": "Prawn vadai (udang) has a whole prawn pressed on top."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "medium",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Choose plain lentil vadai without prawn."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Vada (food)",
+        "url": "https://en.wikipedia.org/wiki/Vada_(food)"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "cheeseburger",
+    "name": "Cheeseburger",
+    "cuisine": "American",
+    "aliases": [
+      "burger",
+      "beef burger",
+      "hamburger"
+    ],
+    "description": "Grilled beef patty with cheese in a wheat bun, with sauces and pickles.",
+    "contains": [
+      {
+        "tag": "beef",
+        "item": "beef patty"
+      },
+      {
+        "tag": "wheat",
+        "item": "bun"
+      },
+      {
+        "tag": "dairy",
+        "item": "cheese"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "egg",
+        "item": "mayonnaise",
+        "note": "Many burger sauces contain egg."
+      },
+      {
+        "tag": "sesame",
+        "item": "sesame-seed bun",
+        "note": "Many buns are topped with sesame."
+      },
+      {
+        "tag": "pork",
+        "item": "bacon",
+        "note": "Bacon burgers add pork; halal outlets use beef bacon."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask for no mayonnaise, or a bun without sesame."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Cheeseburger",
+        "url": "https://en.wikipedia.org/wiki/Cheeseburger"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "fried-chicken",
+    "name": "Fried Chicken",
+    "cuisine": "American",
+    "aliases": [
+      "southern fried chicken",
+      "ayam goreng tepung",
+      "fried chicken drumstick"
+    ],
+    "description": "Chicken pieces coated in seasoned flour and deep-fried.",
+    "contains": [
+      {
+        "tag": "chicken",
+        "item": "chicken"
+      },
+      {
+        "tag": "wheat",
+        "item": "flour coating"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "egg",
+        "item": "egg wash",
+        "note": "Many batters use egg."
+      },
+      {
+        "tag": "dairy",
+        "item": "buttermilk marinade",
+        "note": "Southern-style recipes use buttermilk."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask for a grilled option if you avoid wheat."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Fried chicken",
+        "url": "https://en.wikipedia.org/wiki/Fried_chicken"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "hot-dog",
+    "name": "Hot Dog",
+    "cuisine": "American",
+    "aliases": [
+      "hotdog",
+      "sausage bun"
+    ],
+    "description": "Grilled sausage in a soft wheat bun with mustard, ketchup and onions.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "bun"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "pork",
+        "item": "pork sausage",
+        "note": "Classic hot dogs are pork or beef; halal outlets use chicken or beef."
+      },
+      {
+        "tag": "beef",
+        "item": "beef sausage",
+        "note": "Common at halal outlets."
+      },
+      {
+        "tag": "chicken",
+        "item": "chicken sausage",
+        "note": "Common at halal outlets."
+      },
+      {
+        "tag": "dairy",
+        "item": "cheese",
+        "note": "Some add cheese."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask what the sausage is made of."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Hot dog",
+        "url": "https://en.wikipedia.org/wiki/Hot_dog"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "mac-and-cheese",
+    "name": "Mac and Cheese",
+    "cuisine": "American",
+    "aliases": [
+      "macaroni and cheese",
+      "macaroni cheese",
+      "mac n cheese"
+    ],
+    "description": "Macaroni baked in a cheese sauce.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "macaroni"
+      },
+      {
+        "tag": "dairy",
+        "item": "cheese, milk and butter"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "egg",
+        "item": "egg in the sauce or pasta",
+        "note": "Some recipes use egg."
+      },
+      {
+        "tag": "pork",
+        "item": "bacon bits",
+        "note": "Some add bacon."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [],
+    "sources": [
+      {
+        "title": "Wikipedia: Macaroni and cheese",
+        "url": "https://en.wikipedia.org/wiki/Macaroni_and_cheese"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "caesar-salad",
+    "name": "Caesar Salad",
+    "cuisine": "Western",
+    "aliases": [
+      "chicken caesar salad",
+      "caesar"
+    ],
+    "description": "Romaine lettuce with croutons, parmesan and a creamy dressing.",
+    "contains": [
+      {
+        "tag": "dairy",
+        "item": "parmesan"
+      },
+      {
+        "tag": "wheat",
+        "item": "croutons"
+      },
+      {
+        "tag": "egg",
+        "item": "egg yolk in the dressing"
+      },
+      {
+        "tag": "fish",
+        "item": "anchovies in the dressing"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "chicken",
+        "item": "grilled chicken",
+        "note": "Often added."
+      },
+      {
+        "tag": "pork",
+        "item": "bacon",
+        "note": "Some add bacon."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask for the dressing on the side and no croutons."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Caesar salad",
+        "url": "https://en.wikipedia.org/wiki/Caesar_salad"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "club-sandwich",
+    "name": "Club Sandwich",
+    "cuisine": "Western",
+    "aliases": [
+      "clubhouse sandwich",
+      "chicken club sandwich"
+    ],
+    "description": "Triple-decker toast with chicken, egg, lettuce, tomato and mayonnaise.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "toast"
+      },
+      {
+        "tag": "egg",
+        "item": "fried egg and mayonnaise"
+      },
+      {
+        "tag": "chicken",
+        "item": "chicken"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "pork",
+        "item": "bacon or ham",
+        "note": "The classic uses bacon; halal outlets use beef or chicken ham."
+      },
+      {
+        "tag": "dairy",
+        "item": "butter or cheese",
+        "note": "Often added."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask for no mayonnaise."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Club sandwich",
+        "url": "https://en.wikipedia.org/wiki/Club_sandwich"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "fish-and-chips",
+    "name": "Fish and Chips",
+    "cuisine": "Western",
+    "aliases": [
+      "fish n chips",
+      "fish & chips",
+      "fried fish"
+    ],
+    "description": "Battered deep-fried fish fillet with chips and tartar sauce.",
+    "contains": [
+      {
+        "tag": "fish",
+        "item": "fish fillet"
+      },
+      {
+        "tag": "wheat",
+        "item": "batter"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "egg",
+        "item": "tartar sauce",
+        "note": "Tartar sauce is mayonnaise-based."
+      },
+      {
+        "tag": "alcohol",
+        "item": "beer batter",
+        "note": "Some batters use beer."
+      },
+      {
+        "tag": "dairy",
+        "item": "milk in the batter",
+        "note": "Some batters use milk."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask for the tartar sauce on the side."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Fish and chips",
+        "url": "https://en.wikipedia.org/wiki/Fish_and_chips"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "carbonara",
+    "name": "Spaghetti Carbonara",
+    "cuisine": "Western",
+    "aliases": [
+      "carbonara",
+      "pasta carbonara"
+    ],
+    "description": "Spaghetti in a sauce of egg, cheese and cured meat; Malaysian versions often add cream.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "spaghetti"
+      },
+      {
+        "tag": "egg",
+        "item": "egg yolks"
+      },
+      {
+        "tag": "dairy",
+        "item": "parmesan or cream"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "pork",
+        "item": "bacon or pancetta",
+        "note": "The classic uses pork; halal outlets use beef or chicken bacon."
+      },
+      {
+        "tag": "beef",
+        "item": "beef bacon",
+        "note": "Common at halal outlets."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask what the bacon is made of."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Carbonara",
+        "url": "https://en.wikipedia.org/wiki/Carbonara"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "bolognese",
+    "name": "Spaghetti Bolognese",
+    "cuisine": "Western",
+    "aliases": [
+      "spaghetti bolognaise",
+      "bolognese",
+      "spag bol"
+    ],
+    "description": "Spaghetti with a slow-cooked minced beef and tomato sauce.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "spaghetti"
+      },
+      {
+        "tag": "beef",
+        "item": "minced beef"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "pork",
+        "item": "minced pork",
+        "note": "Some recipes mix in pork."
+      },
+      {
+        "tag": "alcohol",
+        "item": "red wine",
+        "note": "Many recipes add wine."
+      },
+      {
+        "tag": "dairy",
+        "item": "parmesan or milk",
+        "note": "Often topped with cheese."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "medium",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask for no cheese on top."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Bolognese sauce",
+        "url": "https://en.wikipedia.org/wiki/Bolognese_sauce"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "aglio-olio",
+    "name": "Aglio Olio",
+    "cuisine": "Western",
+    "aliases": [
+      "spaghetti aglio olio",
+      "aglio e olio"
+    ],
+    "description": "Spaghetti tossed in olive oil, garlic and chilli.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "spaghetti"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "shellfish",
+        "item": "prawns",
+        "note": "Often served with prawns."
+      },
+      {
+        "tag": "chicken",
+        "item": "chicken",
+        "note": "Often served with chicken."
+      },
+      {
+        "tag": "dairy",
+        "item": "parmesan",
+        "note": "Sometimes added."
+      },
+      {
+        "tag": "fish",
+        "item": "anchovies",
+        "note": "Some recipes add anchovies."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "medium",
+      "cholesterol": "low"
+    },
+    "customizations": [
+      "Ask for it plain, without prawns."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Spaghetti aglio e olio",
+        "url": "https://en.wikipedia.org/wiki/Spaghetti_aglio_e_olio"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "margherita-pizza",
+    "name": "Margherita Pizza",
+    "cuisine": "Western",
+    "aliases": [
+      "pizza",
+      "cheese pizza",
+      "margarita pizza"
+    ],
+    "description": "Thin wheat crust with tomato sauce, mozzarella and basil.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "pizza crust"
+      },
+      {
+        "tag": "dairy",
+        "item": "mozzarella"
+      }
+    ],
+    "mayContain": [],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "medium"
+    },
+    "customizations": [],
+    "sources": [
+      {
+        "title": "Wikipedia: Pizza Margherita",
+        "url": "https://en.wikipedia.org/wiki/Pizza_Margherita"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "pepperoni-pizza",
+    "name": "Pepperoni Pizza",
+    "cuisine": "American",
+    "aliases": [
+      "pepperoni"
+    ],
+    "description": "Pizza with tomato sauce, mozzarella and spicy cured pepperoni.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "pizza crust"
+      },
+      {
+        "tag": "dairy",
+        "item": "mozzarella"
+      },
+      {
+        "tag": "beef",
+        "item": "pepperoni (beef at halal chains)"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "pork",
+        "item": "pork pepperoni",
+        "note": "Outside halal outlets, pepperoni is usually pork and beef."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask what the pepperoni is made of."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pepperoni",
+        "url": "https://en.wikipedia.org/wiki/Pepperoni"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "chicken-chop",
+    "name": "Chicken Chop",
+    "cuisine": "Western",
+    "aliases": [
+      "grilled chicken chop",
+      "fried chicken chop",
+      "western chicken chop"
+    ],
+    "description": "Malaysian-style chicken thigh, grilled or breaded and fried, with black pepper or mushroom sauce, fries and coleslaw.",
+    "contains": [
+      {
+        "tag": "chicken",
+        "item": "chicken thigh"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "wheat",
+        "item": "breadcrumbs, flour and the sauce",
+        "note": "Fried versions are breaded; sauces are thickened with flour."
+      },
+      {
+        "tag": "dairy",
+        "item": "butter or cream in the sauce",
+        "note": "Mushroom sauce is often creamy."
+      },
+      {
+        "tag": "egg",
+        "item": "coleslaw mayonnaise or egg wash",
+        "note": "Coleslaw dressing usually contains egg."
+      },
+      {
+        "tag": "fish",
+        "item": "Worcestershire sauce (anchovies)",
+        "note": "Often in black pepper sauce."
+      },
+      {
+        "tag": "soy",
+        "item": "soy sauce in the black pepper sauce",
+        "note": "Most black pepper sauces use soy sauce."
+      },
+      {
+        "tag": "mollusc",
+        "item": "oyster sauce in the black pepper sauce",
+        "note": "Many black pepper sauces use oyster sauce."
+      },
+      {
+        "tag": "sesame",
+        "item": "sesame oil in the marinade",
+        "note": "Some marinades use sesame oil."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask for the grilled version with sauce on the side."
+    ],
+    "sources": [
+      {
+        "title": "Wok & Skillet: Chicken Chop with Black Pepper Sauce",
+        "url": "https://www.wokandskillet.com/chicken-chop-with-black-pepper-sauce/"
+      },
+      {
+        "title": "Rasa Malaysia: Black Pepper Sauce",
+        "url": "https://rasamalaysia.com/black-pepper-sauce/"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "beef-steak",
+    "name": "Beef Steak",
+    "cuisine": "Western",
+    "aliases": [
+      "steak",
+      "sirloin",
+      "ribeye",
+      "steak and fries"
+    ],
+    "description": "Grilled beef steak with black pepper or mushroom sauce.",
+    "contains": [
+      {
+        "tag": "beef",
+        "item": "beef"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "dairy",
+        "item": "butter",
+        "note": "Often basted in butter."
+      },
+      {
+        "tag": "wheat",
+        "item": "flour in the sauce",
+        "note": "Sauces are often thickened with flour."
+      },
+      {
+        "tag": "alcohol",
+        "item": "red wine sauce",
+        "note": "Some sauces use wine."
+      },
+      {
+        "tag": "fish",
+        "item": "Worcestershire sauce (anchovies)",
+        "note": "Often in black pepper sauce."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "medium",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask for the sauce on the side."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Steak",
+        "url": "https://en.wikipedia.org/wiki/Steak"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "pancakes",
+    "name": "Pancakes",
+    "cuisine": "American",
+    "aliases": [
+      "pancake",
+      "hotcakes",
+      "flapjacks"
+    ],
+    "description": "Fluffy wheat pancakes with butter and syrup.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "wheat flour"
+      },
+      {
+        "tag": "egg",
+        "item": "egg"
+      },
+      {
+        "tag": "dairy",
+        "item": "milk and butter"
+      }
+    ],
+    "mayContain": [],
+    "health": {
+      "sugar": "high",
+      "sodium": "medium",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask for less syrup."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pancake",
+        "url": "https://en.wikipedia.org/wiki/Pancake"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "french-fries",
+    "name": "French Fries",
+    "cuisine": "Western",
+    "aliases": [
+      "fries",
+      "chips",
+      "kentang goreng",
+      "potato fries"
+    ],
+    "description": "Deep-fried potato strips.",
+    "contains": [],
+    "mayContain": [
+      {
+        "tag": "wheat",
+        "item": "batter coating",
+        "note": "Some coated fries contain wheat."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask if the fries share oil with fish, prawns or battered food."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: French fries",
+        "url": "https://en.wikipedia.org/wiki/French_fries"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "mushroom-soup",
+    "name": "Cream of Mushroom Soup",
+    "cuisine": "Western",
+    "aliases": [
+      "mushroom soup",
+      "cream soup"
+    ],
+    "description": "Creamy mushroom soup, often served with garlic bread.",
+    "contains": [
+      {
+        "tag": "dairy",
+        "item": "cream and butter"
+      },
+      {
+        "tag": "wheat",
+        "item": "flour thickener"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "chicken",
+        "item": "chicken stock",
+        "note": "Often made with chicken stock."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [],
+    "sources": [
+      {
+        "title": "Wikipedia: Cream of mushroom soup",
+        "url": "https://en.wikipedia.org/wiki/Cream_of_mushroom_soup"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "lasagna",
+    "name": "Lasagna",
+    "cuisine": "Western",
+    "aliases": [
+      "lasagne",
+      "beef lasagna"
+    ],
+    "description": "Layers of wheat pasta, minced meat sauce and cheese sauce, baked.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "pasta sheets"
+      },
+      {
+        "tag": "dairy",
+        "item": "cheese and bechamel sauce"
+      },
+      {
+        "tag": "beef",
+        "item": "minced beef"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "pork",
+        "item": "minced pork",
+        "note": "Some recipes mix in pork."
+      },
+      {
+        "tag": "egg",
+        "item": "egg pasta",
+        "note": "Fresh pasta often contains egg."
+      },
+      {
+        "tag": "alcohol",
+        "item": "wine in the sauce",
+        "note": "Some recipes add wine."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [],
+    "sources": [
+      {
+        "title": "Wikipedia: Lasagna",
+        "url": "https://en.wikipedia.org/wiki/Lasagna"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "chicken-nuggets",
+    "name": "Chicken Nuggets",
+    "cuisine": "American",
+    "aliases": [
+      "nuggets",
+      "chicken nugget"
+    ],
+    "description": "Breaded pieces of processed chicken, deep-fried.",
+    "contains": [
+      {
+        "tag": "chicken",
+        "item": "chicken"
+      },
+      {
+        "tag": "wheat",
+        "item": "breading"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "soy",
+        "item": "soy protein or soybean oil",
+        "note": "Many brands add soy."
+      },
+      {
+        "tag": "egg",
+        "item": "egg in the batter",
+        "note": "Some batters use egg."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "medium"
+    },
+    "customizations": [],
+    "sources": [
+      {
+        "title": "Wikipedia: Chicken nugget",
+        "url": "https://en.wikipedia.org/wiki/Chicken_nugget"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "cheesecake",
+    "name": "Cheesecake",
+    "cuisine": "Western",
+    "aliases": [
+      "new york cheesecake",
+      "burnt cheesecake",
+      "basque cheesecake"
+    ],
+    "description": "Rich cake of cream cheese, eggs and sugar on a biscuit base.",
+    "contains": [
+      {
+        "tag": "dairy",
+        "item": "cream cheese"
+      },
+      {
+        "tag": "egg",
+        "item": "eggs"
+      },
+      {
+        "tag": "wheat",
+        "item": "biscuit base"
+      }
+    ],
+    "mayContain": [],
+    "health": {
+      "sugar": "high",
+      "sodium": "medium",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Basque burnt cheesecake usually has no biscuit base (no wheat)."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Cheesecake",
+        "url": "https://en.wikipedia.org/wiki/Cheesecake"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "salmon-sushi",
+    "name": "Salmon Sushi",
+    "cuisine": "Japanese",
+    "aliases": [
+      "sushi",
+      "salmon nigiri",
+      "sashimi",
+      "salmon maki"
+    ],
+    "description": "Vinegared rice topped or rolled with raw salmon, served with soy sauce and wasabi.",
+    "contains": [
+      {
+        "tag": "fish",
+        "item": "raw salmon"
+      },
+      {
+        "tag": "soy",
+        "item": "soy sauce"
+      },
+      {
+        "tag": "wheat",
+        "item": "soy sauce"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "sesame",
+        "item": "sesame seeds",
+        "note": "Often on rolls."
+      },
+      {
+        "tag": "egg",
+        "item": "tamago or mayonnaise",
+        "note": "Many rolls add egg or mayonnaise."
+      },
+      {
+        "tag": "alcohol",
+        "item": "mirin in the rice seasoning",
+        "note": "Sushi rice is sometimes seasoned with mirin."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "high",
+      "cholesterol": "low"
+    },
+    "customizations": [
+      "Ask for tamari (wheat-free soy sauce) if you avoid wheat."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Sushi",
+        "url": "https://en.wikipedia.org/wiki/Sushi"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "california-roll",
+    "name": "California Roll",
+    "cuisine": "Japanese",
+    "aliases": [
+      "california maki"
+    ],
+    "description": "Inside-out sushi roll with crab stick, avocado, cucumber and fish roe.",
+    "contains": [
+      {
+        "tag": "fish",
+        "item": "crab stick (surimi) and fish roe"
+      },
+      {
+        "tag": "egg",
+        "item": "mayonnaise"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "shellfish",
+        "item": "real crab",
+        "note": "Some restaurants use real crab."
+      },
+      {
+        "tag": "sesame",
+        "item": "sesame seeds",
+        "note": "Usually rolled in sesame."
+      },
+      {
+        "tag": "wheat",
+        "item": "crab stick and soy sauce",
+        "note": "Surimi often contains wheat starch."
+      },
+      {
+        "tag": "soy",
+        "item": "soy sauce",
+        "note": "Served on the side."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "high",
+      "cholesterol": "low"
+    },
+    "customizations": [],
+    "sources": [
+      {
+        "title": "Wikipedia: California roll",
+        "url": "https://en.wikipedia.org/wiki/California_roll"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "ramen",
+    "name": "Ramen",
+    "cuisine": "Japanese",
+    "aliases": [
+      "tonkotsu ramen",
+      "shoyu ramen",
+      "miso ramen",
+      "ramen noodles"
+    ],
+    "description": "Wheat noodles in a rich broth with sliced meat, egg and spring onion.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "ramen noodles"
+      },
+      {
+        "tag": "egg",
+        "item": "marinated egg"
+      },
+      {
+        "tag": "soy",
+        "item": "soy sauce or miso"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "pork",
+        "item": "pork-bone broth and chashu",
+        "note": "Tonkotsu is pork-based; halal shops use chicken or beef."
+      },
+      {
+        "tag": "chicken",
+        "item": "chicken broth",
+        "note": "Common in shoyu ramen and at halal shops."
+      },
+      {
+        "tag": "alcohol",
+        "item": "mirin or sake",
+        "note": "Common in the seasoning and egg marinade."
+      },
+      {
+        "tag": "sesame",
+        "item": "sesame oil or seeds",
+        "note": "Often added."
+      },
+      {
+        "tag": "fish",
+        "item": "dashi or bonito flakes",
+        "note": "Dashi stock is made from fish."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask what the broth is made from."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Ramen",
+        "url": "https://en.wikipedia.org/wiki/Ramen"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "katsu-curry",
+    "name": "Chicken Katsu Curry",
+    "cuisine": "Japanese",
+    "aliases": [
+      "katsu curry",
+      "chicken katsu",
+      "japanese curry"
+    ],
+    "description": "Breaded fried chicken cutlet with Japanese curry sauce and rice.",
+    "contains": [
+      {
+        "tag": "chicken",
+        "item": "chicken"
+      },
+      {
+        "tag": "wheat",
+        "item": "breadcrumbs and curry roux"
+      },
+      {
+        "tag": "egg",
+        "item": "egg wash"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "dairy",
+        "item": "milk or butter in the curry roux",
+        "note": "Many curry roux blocks contain milk."
+      },
+      {
+        "tag": "soy",
+        "item": "soy in the curry roux",
+        "note": "Many roux blocks contain soy."
+      },
+      {
+        "tag": "pork",
+        "item": "pork cutlet (tonkatsu)",
+        "note": "Non-halal shops may use pork."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [],
+    "sources": [
+      {
+        "title": "Wikipedia: Japanese curry",
+        "url": "https://en.wikipedia.org/wiki/Japanese_curry"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "teriyaki-chicken",
+    "name": "Teriyaki Chicken Don",
+    "cuisine": "Japanese",
+    "aliases": [
+      "chicken teriyaki",
+      "teriyaki don",
+      "teriyaki"
+    ],
+    "description": "Grilled chicken glazed in sweet soy teriyaki sauce over rice.",
+    "contains": [
+      {
+        "tag": "chicken",
+        "item": "chicken"
+      },
+      {
+        "tag": "soy",
+        "item": "teriyaki sauce (soy sauce)"
+      },
+      {
+        "tag": "wheat",
+        "item": "teriyaki sauce (soy sauce)"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "alcohol",
+        "item": "mirin and sake",
+        "note": "Traditional teriyaki uses both; halal outlets substitute them."
+      },
+      {
+        "tag": "sesame",
+        "item": "sesame seeds",
+        "note": "Often sprinkled on top."
+      }
+    ],
+    "health": {
+      "sugar": "high",
+      "sodium": "high",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask for the sauce on the side."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Teriyaki",
+        "url": "https://en.wikipedia.org/wiki/Teriyaki"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "tempura",
+    "name": "Tempura",
+    "cuisine": "Japanese",
+    "aliases": [
+      "ebi tempura",
+      "prawn tempura",
+      "vegetable tempura"
+    ],
+    "description": "Prawns and vegetables in a light, crisp batter, with a soy dipping sauce.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "batter"
+      },
+      {
+        "tag": "shellfish",
+        "item": "prawns (ebi)"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "egg",
+        "item": "egg in the batter",
+        "note": "Most batters use egg."
+      },
+      {
+        "tag": "soy",
+        "item": "tentsuyu dipping sauce",
+        "note": "Made with soy sauce."
+      },
+      {
+        "tag": "fish",
+        "item": "dashi in the dipping sauce",
+        "note": "Made with bonito."
+      },
+      {
+        "tag": "alcohol",
+        "item": "mirin in the dipping sauce",
+        "note": "Usually added."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "medium",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask for vegetable-only tempura if you avoid prawns."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Tempura",
+        "url": "https://en.wikipedia.org/wiki/Tempura"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "takoyaki",
+    "name": "Takoyaki",
+    "cuisine": "Japanese",
+    "aliases": [
+      "octopus balls"
+    ],
+    "description": "Wheat batter balls filled with octopus, topped with sauce, mayonnaise and bonito flakes.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "batter"
+      },
+      {
+        "tag": "mollusc",
+        "item": "octopus"
+      },
+      {
+        "tag": "egg",
+        "item": "batter and mayonnaise"
+      },
+      {
+        "tag": "fish",
+        "item": "bonito flakes and dashi"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "soy",
+        "item": "takoyaki sauce",
+        "note": "Usually contains soy."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "high",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask for no bonito flakes on top."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Takoyaki",
+        "url": "https://en.wikipedia.org/wiki/Takoyaki"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "miso-soup",
+    "name": "Miso Soup",
+    "cuisine": "Japanese",
+    "aliases": [
+      "miso"
+    ],
+    "description": "Dashi broth with miso paste, tofu, seaweed and spring onion.",
+    "contains": [
+      {
+        "tag": "soy",
+        "item": "miso and tofu"
+      },
+      {
+        "tag": "fish",
+        "item": "dashi (bonito fish stock)"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "wheat",
+        "item": "barley or wheat miso",
+        "note": "Some miso is made with grains."
+      },
+      {
+        "tag": "mollusc",
+        "item": "clams",
+        "note": "Some versions add clams."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "low"
+    },
+    "customizations": [],
+    "sources": [
+      {
+        "title": "Wikipedia: Miso soup",
+        "url": "https://en.wikipedia.org/wiki/Miso_soup"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "bibimbap",
+    "name": "Bibimbap",
+    "cuisine": "Korean",
+    "aliases": [
+      "mixed rice",
+      "dolsot bibimbap"
+    ],
+    "description": "Rice topped with seasoned vegetables, beef, a fried egg and gochujang chilli paste.",
+    "contains": [
+      {
+        "tag": "egg",
+        "item": "fried egg"
+      },
+      {
+        "tag": "sesame",
+        "item": "sesame oil and seeds"
+      },
+      {
+        "tag": "soy",
+        "item": "soy sauce and gochujang"
+      },
+      {
+        "tag": "wheat",
+        "item": "gochujang and soy sauce"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "beef",
+        "item": "beef",
+        "note": "Usually topped with beef."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "high",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask for the gochujang on the side."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Bibimbap",
+        "url": "https://en.wikipedia.org/wiki/Bibimbap"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "kimchi-fried-rice",
+    "name": "Kimchi Fried Rice",
+    "cuisine": "Korean",
+    "aliases": [
+      "kimchi bokkeumbap"
+    ],
+    "description": "Rice stir-fried with kimchi, often topped with a fried egg.",
+    "contains": [
+      {
+        "tag": "egg",
+        "item": "fried egg"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "fish",
+        "item": "fish sauce or anchovy in the kimchi",
+        "note": "Most kimchi is made with fish sauce."
+      },
+      {
+        "tag": "shellfish",
+        "item": "salted shrimp in the kimchi",
+        "note": "Many kimchi recipes use salted shrimp."
+      },
+      {
+        "tag": "pork",
+        "item": "pork or luncheon meat",
+        "note": "Often added."
+      },
+      {
+        "tag": "sesame",
+        "item": "sesame oil",
+        "note": "Often added."
+      },
+      {
+        "tag": "soy",
+        "item": "soy sauce",
+        "note": "Often added."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask if the kimchi has fish or shrimp."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Kimchi fried rice",
+        "url": "https://en.wikipedia.org/wiki/Kimchi_fried_rice"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "korean-fried-chicken",
+    "name": "Korean Fried Chicken",
+    "cuisine": "Korean",
+    "aliases": [
+      "yangnyeom chicken",
+      "chimaek",
+      "korean chicken"
+    ],
+    "description": "Double-fried crispy chicken, plain or glazed in sweet-spicy gochujang sauce.",
+    "contains": [
+      {
+        "tag": "chicken",
+        "item": "chicken"
+      },
+      {
+        "tag": "wheat",
+        "item": "flour coating"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "soy",
+        "item": "soy garlic or gochujang glaze",
+        "note": "Most glazes contain soy."
+      },
+      {
+        "tag": "sesame",
+        "item": "sesame seeds",
+        "note": "Often sprinkled on top."
+      },
+      {
+        "tag": "peanut",
+        "item": "crushed peanuts",
+        "note": "Some glazes are topped with peanuts."
+      }
+    ],
+    "health": {
+      "sugar": "high",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask for the plain (original) version with sauce on the side."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Korean fried chicken",
+        "url": "https://en.wikipedia.org/wiki/Korean_fried_chicken"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "tteokbokki",
+    "name": "Tteokbokki",
+    "cuisine": "Korean",
+    "aliases": [
+      "topokki",
+      "ddeokbokki",
+      "korean rice cakes"
+    ],
+    "description": "Chewy rice cakes simmered in a sweet-spicy gochujang sauce, often with fish cakes and egg.",
+    "contains": [
+      {
+        "tag": "soy",
+        "item": "gochujang"
+      },
+      {
+        "tag": "wheat",
+        "item": "gochujang and some rice cakes"
+      },
+      {
+        "tag": "fish",
+        "item": "fish cakes"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "egg",
+        "item": "boiled egg",
+        "note": "Often added."
+      },
+      {
+        "tag": "dairy",
+        "item": "cheese",
+        "note": "Cheese tteokbokki adds mozzarella."
+      }
+    ],
+    "health": {
+      "sugar": "high",
+      "sodium": "high",
+      "cholesterol": "low"
+    },
+    "customizations": [],
+    "sources": [
+      {
+        "title": "Wikipedia: Tteokbokki",
+        "url": "https://en.wikipedia.org/wiki/Tteokbokki"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "japchae",
+    "name": "Japchae",
+    "cuisine": "Korean",
+    "aliases": [
+      "chapchae",
+      "glass noodles"
+    ],
+    "description": "Sweet potato glass noodles stir-fried with vegetables, beef and sesame oil.",
+    "contains": [
+      {
+        "tag": "sesame",
+        "item": "sesame oil and seeds"
+      },
+      {
+        "tag": "soy",
+        "item": "soy sauce"
+      },
+      {
+        "tag": "wheat",
+        "item": "soy sauce"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "beef",
+        "item": "beef",
+        "note": "Usually added."
+      },
+      {
+        "tag": "egg",
+        "item": "egg strips",
+        "note": "Often added."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "medium",
+      "cholesterol": "low"
+    },
+    "customizations": [],
+    "sources": [
+      {
+        "title": "Wikipedia: Japchae",
+        "url": "https://en.wikipedia.org/wiki/Japchae"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "pad-thai",
+    "name": "Pad Thai",
+    "cuisine": "Thai",
+    "aliases": [
+      "phad thai",
+      "kway teow thai"
+    ],
+    "description": "Rice noodles stir-fried with egg, tofu, bean sprouts and tamarind, topped with peanuts.",
+    "contains": [
+      {
+        "tag": "egg",
+        "item": "egg"
+      },
+      {
+        "tag": "fish",
+        "item": "fish sauce"
+      },
+      {
+        "tag": "peanut",
+        "item": "crushed peanuts"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "shellfish",
+        "item": "prawns or dried shrimp",
+        "note": "Usually added."
+      },
+      {
+        "tag": "soy",
+        "item": "tofu",
+        "note": "Usually added."
+      }
+    ],
+    "health": {
+      "sugar": "high",
+      "sodium": "high",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask for no peanuts on top."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pad thai",
+        "url": "https://en.wikipedia.org/wiki/Pad_thai"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "tom-yum",
+    "name": "Tom Yum Goong",
+    "cuisine": "Thai",
+    "aliases": [
+      "tom yam",
+      "tomyam",
+      "tom yum",
+      "tom yam kung",
+      "tom yum soup"
+    ],
+    "description": "Hot and sour soup with prawns, lemongrass, galangal and lime leaves.",
+    "contains": [
+      {
+        "tag": "shellfish",
+        "item": "prawns"
+      },
+      {
+        "tag": "fish",
+        "item": "fish sauce"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "dairy",
+        "item": "evaporated milk",
+        "note": "Creamy (nam khon) versions add milk."
+      },
+      {
+        "tag": "mollusc",
+        "item": "squid",
+        "note": "Seafood versions add squid."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "low"
+    },
+    "customizations": [
+      "Ask for the clear (nam sai) version."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Tom yum",
+        "url": "https://en.wikipedia.org/wiki/Tom_yum"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "green-curry",
+    "name": "Thai Green Curry",
+    "cuisine": "Thai",
+    "aliases": [
+      "green curry",
+      "gaeng keow wan",
+      "kaeng khiao wan"
+    ],
+    "description": "Coconut curry with green chilli paste, Thai basil and chicken or beef.",
+    "contains": [
+      {
+        "tag": "fish",
+        "item": "fish sauce"
+      },
+      {
+        "tag": "shellfish",
+        "item": "shrimp paste in the curry paste"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "chicken",
+        "item": "chicken",
+        "note": "The most common meat."
+      },
+      {
+        "tag": "beef",
+        "item": "beef",
+        "note": "Sometimes used."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [],
+    "sources": [
+      {
+        "title": "Wikipedia: Green curry",
+        "url": "https://en.wikipedia.org/wiki/Green_curry"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "mango-sticky-rice",
+    "name": "Mango Sticky Rice",
+    "cuisine": "Thai",
+    "aliases": [
+      "khao niao mamuang",
+      "pulut mangga"
+    ],
+    "description": "Glutinous rice in sweet coconut cream with fresh mango.",
+    "contains": [],
+    "mayContain": [
+      {
+        "tag": "sesame",
+        "item": "sesame seeds or mung beans on top",
+        "note": "Often sprinkled on top."
+      }
+    ],
+    "health": {
+      "sugar": "high",
+      "sodium": "low",
+      "cholesterol": "high"
+    },
+    "customizations": [],
+    "sources": [
+      {
+        "title": "Wikipedia: Mango sticky rice",
+        "url": "https://en.wikipedia.org/wiki/Mango_sticky_rice"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "som-tam",
+    "name": "Som Tam",
+    "cuisine": "Thai",
+    "aliases": [
+      "papaya salad",
+      "som tum",
+      "kerabu betik"
+    ],
+    "description": "Pounded green papaya salad with chilli, lime, fish sauce, peanuts and dried shrimp.",
+    "contains": [
+      {
+        "tag": "fish",
+        "item": "fish sauce"
+      },
+      {
+        "tag": "peanut",
+        "item": "roasted peanuts"
+      },
+      {
+        "tag": "shellfish",
+        "item": "dried shrimp"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "shellfish",
+        "item": "salted crab",
+        "note": "Som tam poo adds salted crab."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "high",
+      "cholesterol": "low"
+    },
+    "customizations": [
+      "Ask for no peanuts."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Green papaya salad",
+        "url": "https://en.wikipedia.org/wiki/Green_papaya_salad"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "pad-kra-pao",
+    "name": "Pad Kra Pao",
+    "cuisine": "Thai",
+    "aliases": [
+      "phad kra pao",
+      "basil chicken",
+      "kra pow",
+      "pad krapow"
+    ],
+    "description": "Minced meat stir-fried with holy basil and chilli, served with rice and a fried egg.",
+    "contains": [
+      {
+        "tag": "fish",
+        "item": "fish sauce"
+      },
+      {
+        "tag": "mollusc",
+        "item": "oyster sauce"
+      },
+      {
+        "tag": "egg",
+        "item": "fried egg on top"
+      },
+      {
+        "tag": "soy",
+        "item": "soy sauce"
+      },
+      {
+        "tag": "wheat",
+        "item": "soy sauce"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "chicken",
+        "item": "minced chicken",
+        "note": "The most common version in Malaysia."
+      },
+      {
+        "tag": "pork",
+        "item": "minced pork",
+        "note": "Common in Thailand; halal stalls use chicken or beef."
+      },
+      {
+        "tag": "beef",
+        "item": "minced beef",
+        "note": "Sometimes used."
+      }
+    ],
+    "health": {
+      "sugar": "medium",
+      "sodium": "high",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask for no egg on top."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Phat kaphrao",
+        "url": "https://en.wikipedia.org/wiki/Phat_kaphrao"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "pho",
+    "name": "Pho",
+    "cuisine": "Vietnamese",
+    "aliases": [
+      "pho bo",
+      "phở",
+      "beef noodle soup",
+      "pho ga"
+    ],
+    "description": "Rice noodles in a clear spiced beef broth with sliced beef and herbs.",
+    "contains": [
+      {
+        "tag": "beef",
+        "item": "beef and beef broth"
+      },
+      {
+        "tag": "fish",
+        "item": "fish sauce"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "soy",
+        "item": "hoisin sauce on the side",
+        "note": "Served at the table."
+      },
+      {
+        "tag": "wheat",
+        "item": "hoisin sauce on the side",
+        "note": "Hoisin often contains wheat."
+      },
+      {
+        "tag": "chicken",
+        "item": "chicken (pho ga)",
+        "note": "The chicken version replaces beef."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "low"
+    },
+    "customizations": [
+      "Ask for pho ga (chicken) if you avoid beef."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Pho",
+        "url": "https://en.wikipedia.org/wiki/Pho"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "banh-mi",
+    "name": "Banh Mi",
+    "cuisine": "Vietnamese",
+    "aliases": [
+      "bánh mì",
+      "vietnamese sandwich",
+      "banh mi sandwich"
+    ],
+    "description": "Crusty baguette with pâté, cold cuts, pickled vegetables, coriander and chilli.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "baguette"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "pork",
+        "item": "pâté and cold cuts",
+        "note": "Usually pork; halal shops use chicken."
+      },
+      {
+        "tag": "egg",
+        "item": "mayonnaise",
+        "note": "Usually spread inside."
+      },
+      {
+        "tag": "soy",
+        "item": "soy or Maggi seasoning",
+        "note": "Often splashed on."
+      },
+      {
+        "tag": "fish",
+        "item": "fish sauce",
+        "note": "Sometimes in the dressing."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask what the meat is."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Bánh mì",
+        "url": "https://en.wikipedia.org/wiki/Bánh_mì"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "goi-cuon",
+    "name": "Vietnamese Fresh Spring Rolls",
+    "cuisine": "Vietnamese",
+    "aliases": [
+      "goi cuon",
+      "summer rolls",
+      "vietnamese spring rolls"
+    ],
+    "description": "Rice paper rolls with prawns, pork, vermicelli and herbs, with a peanut-hoisin dip.",
+    "contains": [
+      {
+        "tag": "shellfish",
+        "item": "prawns"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "pork",
+        "item": "pork slices",
+        "note": "Often added."
+      },
+      {
+        "tag": "peanut",
+        "item": "peanut hoisin dip",
+        "note": "Usually served with it."
+      },
+      {
+        "tag": "soy",
+        "item": "hoisin dip",
+        "note": "Hoisin contains soy."
+      },
+      {
+        "tag": "wheat",
+        "item": "hoisin dip",
+        "note": "Hoisin often contains wheat."
+      },
+      {
+        "tag": "fish",
+        "item": "fish sauce dip (nuoc cham)",
+        "note": "Some places serve this dip instead."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "medium",
+      "cholesterol": "low"
+    },
+    "customizations": [
+      "Ask for the dip on the side."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Gỏi cuốn",
+        "url": "https://en.wikipedia.org/wiki/Gỏi_cuốn"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "shawarma",
+    "name": "Chicken Shawarma",
+    "cuisine": "Middle Eastern",
+    "aliases": [
+      "shawarma",
+      "shawarma wrap",
+      "doner",
+      "kebab wrap"
+    ],
+    "description": "Spit-roasted spiced chicken in a wheat wrap with garlic sauce and pickles.",
+    "contains": [
+      {
+        "tag": "chicken",
+        "item": "chicken"
+      },
+      {
+        "tag": "wheat",
+        "item": "pita or wrap"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "dairy",
+        "item": "yoghurt marinade or sauce",
+        "note": "Many sauces are yoghurt-based."
+      },
+      {
+        "tag": "sesame",
+        "item": "tahini sauce",
+        "note": "Often added."
+      },
+      {
+        "tag": "egg",
+        "item": "garlic mayonnaise",
+        "note": "Many stalls use mayonnaise in the garlic sauce."
+      },
+      {
+        "tag": "beef",
+        "item": "beef or lamb shawarma",
+        "note": "Beef and lamb versions exist."
+      },
+      {
+        "tag": "mutton",
+        "item": "lamb shawarma",
+        "note": "Beef and lamb versions exist."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask for the sauce on the side."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Shawarma",
+        "url": "https://en.wikipedia.org/wiki/Shawarma"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "falafel",
+    "name": "Falafel",
+    "cuisine": "Middle Eastern",
+    "aliases": [
+      "falafel wrap",
+      "felafel"
+    ],
+    "description": "Deep-fried balls of ground chickpeas and herbs, in pita with tahini sauce.",
+    "contains": [
+      {
+        "tag": "sesame",
+        "item": "tahini sauce"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "wheat",
+        "item": "pita bread or flour binder",
+        "note": "Usually served in pita."
+      },
+      {
+        "tag": "dairy",
+        "item": "yoghurt sauce",
+        "note": "Sometimes served with it."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "medium",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask for it in a bowl instead of pita."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Falafel",
+        "url": "https://en.wikipedia.org/wiki/Falafel"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "hummus",
+    "name": "Hummus",
+    "cuisine": "Middle Eastern",
+    "aliases": [
+      "houmous",
+      "hummus with pita"
+    ],
+    "description": "Chickpea and tahini dip with lemon, garlic and olive oil.",
+    "contains": [
+      {
+        "tag": "sesame",
+        "item": "tahini"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "wheat",
+        "item": "pita bread",
+        "note": "Usually served with pita."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "medium",
+      "cholesterol": "low"
+    },
+    "customizations": [
+      "Ask for vegetables instead of pita."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Hummus",
+        "url": "https://en.wikipedia.org/wiki/Hummus"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "tacos",
+    "name": "Tacos",
+    "cuisine": "Mexican",
+    "aliases": [
+      "taco",
+      "beef tacos",
+      "chicken tacos"
+    ],
+    "description": "Corn or wheat tortillas filled with seasoned meat, salsa, cheese and sour cream.",
+    "contains": [],
+    "mayContain": [
+      {
+        "tag": "beef",
+        "item": "beef",
+        "note": "A common filling."
+      },
+      {
+        "tag": "chicken",
+        "item": "chicken",
+        "note": "A common filling."
+      },
+      {
+        "tag": "wheat",
+        "item": "flour tortillas",
+        "note": "Hard shells are corn; soft ones are often wheat."
+      },
+      {
+        "tag": "dairy",
+        "item": "cheese and sour cream",
+        "note": "Usually added."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "medium"
+    },
+    "customizations": [
+      "Ask for corn tortillas if you avoid wheat."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Taco",
+        "url": "https://en.wikipedia.org/wiki/Taco"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "burrito",
+    "name": "Burrito",
+    "cuisine": "Mexican",
+    "aliases": [
+      "burrito bowl",
+      "beef burrito",
+      "chicken burrito"
+    ],
+    "description": "Large wheat tortilla wrapped around rice, beans, meat, cheese and salsa.",
+    "contains": [
+      {
+        "tag": "wheat",
+        "item": "flour tortilla"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "dairy",
+        "item": "cheese and sour cream",
+        "note": "Usually added."
+      },
+      {
+        "tag": "beef",
+        "item": "beef",
+        "note": "A common filling."
+      },
+      {
+        "tag": "chicken",
+        "item": "chicken",
+        "note": "A common filling."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [
+      "Ask for a burrito bowl if you avoid wheat."
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia: Burrito",
+        "url": "https://en.wikipedia.org/wiki/Burrito"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
+  },
+  {
+    "id": "nachos",
+    "name": "Nachos",
+    "cuisine": "Mexican",
+    "aliases": [
+      "nacho",
+      "loaded nachos"
+    ],
+    "description": "Corn tortilla chips topped with melted cheese, salsa, jalapeños and sour cream.",
+    "contains": [
+      {
+        "tag": "dairy",
+        "item": "cheese and sour cream"
+      }
+    ],
+    "mayContain": [
+      {
+        "tag": "beef",
+        "item": "minced beef",
+        "note": "Loaded nachos add beef."
+      }
+    ],
+    "health": {
+      "sugar": "low",
+      "sodium": "high",
+      "cholesterol": "high"
+    },
+    "customizations": [],
+    "sources": [
+      {
+        "title": "Wikipedia: Nachos",
+        "url": "https://en.wikipedia.org/wiki/Nachos"
+      }
+    ],
+    "verified": false,
+    "source": "curated"
   }
 ]

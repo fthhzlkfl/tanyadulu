@@ -32,7 +32,7 @@ Vite forwards `/api` requests to port 8000.
 
 ```bash
 npm test               # 18 verdict-rule tests + 7 full user-flow tests
-npm run check-data     # validates all 30 dishes (fields, tags, sources)
+npm run check-data     # validates all 108 dishes (fields, tags, sources)
 ```
 
 ## Deploy to Vercel (free)

@@ -310,3 +310,9 @@ p { margin: 0; }
 .ingredients li { padding: 0.45rem 0; border-bottom: 1px solid var(--rule-soft); }
 .ingredients li:last-child { border-bottom: 0; }
 .tagname { display: inline-block; margin-left: 0.35rem; padding: 0 0.4rem; border: 1px solid var(--ink); border-radius: 3px; font-size: 0.85rem; font-weight: 700; }
+
+/* All dishes, grouped by cuisine */
+.all-dishes { border-top: 8px solid var(--ink); }
+.all-dishes > summary { font-family: var(--display); font-stretch: 75%; font-weight: 800; font-size: 1.25rem; }
+.all-dishes .chips { display: block; }
+.cuisine-label { font-size: 1.1rem; padding: 0.7rem 0 0.3rem; border-bottom: 2px solid var(--ink); }
