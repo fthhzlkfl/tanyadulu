@@ -35,7 +35,7 @@ Reply with ONLY one JSON object, no markdown, in exactly this shape:
 }}
 
 Rules:
-- Allowed tags ONLY: {tags}. Soy sauce counts as both "soy" and "wheat". Belacan, dried shrimp and prawn paste are "shellfish". Cockles, squid and oyster sauce are "mollusc". Anchovies and fish sauce are "fish". Ghee and condensed milk are "dairy". Candlenut is "tree_nut".
+- Allowed tags ONLY: {tags}. Soy sauce counts as both "soy" and "wheat". Belacan, dried shrimp and prawn paste are "shellfish". Cockles, squid and oyster sauce are "mollusc". Anchovies and fish sauce are "fish". Ghee and condensed milk are "dairy". Candlenut is "tree_nut". Rice, rice flour and rice noodles (bihun, kway teow, laksa noodles) are NOT "wheat". Coconut is not a "tree_nut".
 - "contains" = in the standard recipe almost always. "mayContain" = common hidden ingredients that vary by stall.
 - When unsure, put it in "mayContain" rather than leaving it out.
 - If "{name}" is not a recognisable food or drink, reply {{"found": false}}.
@@ -78,30 +78,53 @@ async def check_dish(req: CheckRequest):
     return dish
 
 
+# Primary model, then a faster backup if the primary is slow, busy or over quota.
+# Both stay inside Vercel's 30-second function limit (see vercel.json).
+PRIMARY_TIMEOUT = 15
+FALLBACK_TIMEOUT = 12
+
+
 async def ask_gemini(name: str) -> dict:
     api_key = os.environ.get("GEMINI_API_KEY")
     if not api_key:
         raise HTTPException(503, "AI check is not configured.")
-    model = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
+    models = [
+        os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite"),
+        os.environ.get("GEMINI_FALLBACK_MODEL", "gemini-3.1-flash-lite"),
+    ]
+    grounded = os.environ.get("GEMINI_GROUNDING") == "1"
     body = {
         "contents": [{"parts": [{"text": PROMPT.format(name=name, tags=", ".join(TAGS))}]}],
         "generationConfig": {"temperature": 0.2},
     }
-    # Google Search grounding is not included in the Gemini free tier (returns 429),
-    # so it is opt-in. Set GEMINI_GROUNDING=1 on a key that has grounding quota.
-    if os.environ.get("GEMINI_GROUNDING") == "1":
+    # Google Search grounding is not in the Gemini free tier (returns 429), so it is opt-in.
+    # JSON mode cannot be combined with grounding, so it is used only when grounding is off.
+    if grounded:
         body["tools"] = [{"google_search": {}}]
-    try:
-        async with httpx.AsyncClient(timeout=25) as client:
-            r = await client.post(GEMINI_URL.format(model=model), json=body,
-                                  headers={"x-goog-api-key": api_key})
-    except httpx.HTTPError:
-        raise HTTPException(502, "AI service unreachable.")
-    if r.status_code == 429:
-        raise HTTPException(429, "AI free quota reached. Try again later.")
-    if r.status_code != 200:
-        raise HTTPException(502, f"AI service error ({r.status_code}).")
-    return parse_response(r.json(), name)
+    else:
+        body["generationConfig"]["responseMimeType"] = "application/json"
+
+    last_error = HTTPException(502, "AI service unreachable.")
+    async with httpx.AsyncClient() as client:
+        for model, timeout in zip(models, (PRIMARY_TIMEOUT, FALLBACK_TIMEOUT)):
+            try:
+                r = await client.post(GEMINI_URL.format(model=model), json=body,
+                                      headers={"x-goog-api-key": api_key}, timeout=timeout)
+            except httpx.TimeoutException:
+                last_error = HTTPException(504, "The AI took too long to answer. Try again.")
+                continue
+            except httpx.HTTPError:
+                last_error = HTTPException(502, "AI service unreachable.")
+                continue
+            if r.status_code == 200:
+                try:
+                    return parse_response(r.json(), name)
+                except HTTPException as e:
+                    last_error = e
+                    continue
+            last_error = (HTTPException(429, "AI free quota reached. Try again later.") if r.status_code == 429
+                          else HTTPException(502, f"AI service error ({r.status_code})."))
+    raise last_error
 
 
 def parse_response(data: dict, name: str) -> dict:

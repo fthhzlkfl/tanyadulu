@@ -11,7 +11,13 @@ npm install
 npm run dev            # http://localhost:5173
 ```
 
-The 30 curated dishes work without any backend. To also test "Check with AI":
+The 30 curated dishes work without any backend. **"Check with AI" needs the Python backend running too.** After the one-time setup below, start both together with:
+
+```bash
+npm run dev:full
+```
+
+One-time setup for the AI backend (and to run it on its own):
 
 ```bash
 py -3 -m venv .venv

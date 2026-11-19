@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { getGroupVerdict, VERDICT_UI } from '../lib/verdict.js';
 import { allDishes } from '../lib/search.js';
+import { TAGS } from '../lib/taxonomy.js';
 import VendorScreen from './VendorScreen.jsx';
 import { IconAsk, IconInfo, VerdictMark } from './Icons.jsx';
 
@@ -56,6 +57,34 @@ function alternatives(dish, profiles) {
     .filter((d) => d.id !== dish.id && getGroupVerdict(d, profiles).color === 'green')
     .sort((a, b) => (b.cuisine === dish.cuisine) - (a.cuisine === dish.cuisine))
     .slice(0, 3);
+}
+
+/** The dish's usual and possible ingredients, with the allergen / diet group each belongs to. */
+function Ingredients({ dish }) {
+  const tag = (t) => TAGS[t]?.label ?? t;
+  const contains = dish.contains ?? [];
+  const may = dish.mayContain ?? [];
+  if (!contains.length && !may.length) {
+    return <p className="muted">No allergens or diet-relevant ingredients were found in the usual recipe.</p>;
+  }
+  return (
+    <div className="ingredients">
+      {contains.length > 0 && (
+        <>
+          <h3>Usually in it</h3>
+          <ul>{contains.map((x, i) => <li key={i}><span>{x.item}</span> <span className="tagname">{tag(x.tag)}</span></li>)}</ul>
+        </>
+      )}
+      {may.length > 0 && (
+        <>
+          <h3>Sometimes hidden in it</h3>
+          <ul>{may.map((x, i) => (
+            <li key={i}><span>{x.item}</span> <span className="tagname">{tag(x.tag)}</span>{x.note && <p className="muted">{x.note}</p>}</li>
+          ))}</ul>
+        </>
+      )}
+    </div>
+  );
 }
 
 export default function Result({ dish, profiles, group, onPick }) {
@@ -126,6 +155,10 @@ export default function Result({ dish, profiles, group, onPick }) {
             </div>
           </details>
         )}
+        <details className="fold" open={dish.source === 'ai'}>
+          <summary>{dish.source === 'ai' ? "What's in it, according to AI" : "What's in it"}</summary>
+          <div className="fold-body"><Ingredients dish={dish} /></div>
+        </details>
         <details className="fold">
           <summary>About this dish</summary>
           <div className="fold-body">
