@@ -311,8 +311,17 @@ p { margin: 0; }
 .ingredients li:last-child { border-bottom: 0; }
 .tagname { display: inline-block; margin-left: 0.35rem; padding: 0 0.4rem; border: 1px solid var(--ink); border-radius: 3px; font-size: 0.85rem; font-weight: 700; }
 
-/* All dishes, grouped by cuisine */
-.all-dishes { border-top: 8px solid var(--ink); }
-.all-dishes > summary { font-family: var(--display); font-stretch: 75%; font-weight: 800; font-size: 1.25rem; }
-.all-dishes .chips { display: block; }
-.cuisine-label { font-size: 1.1rem; padding: 0.7rem 0 0.3rem; border-bottom: 2px solid var(--ink); }
+/* Browse by cuisine */
+.browse { display: flex; flex-direction: column; gap: 0.75rem; border-top: 8px solid var(--ink); }
+.cuisine-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
+.cuisine-btn {
+  display: flex; justify-content: space-between; align-items: center; gap: 0.5rem;
+  min-height: 52px; padding: 0.4rem 0.8rem; text-align: left; font-weight: 700;
+  border: 2px solid var(--ink); border-radius: var(--r-ctl); background: var(--paper);
+}
+.cuisine-btn .count { font-weight: 400; color: var(--ink-2); }
+.cuisine-btn.on { background: var(--ink); color: var(--paper); }
+.cuisine-btn.on .count { color: var(--paper); }
+.cuisine-btn:active { background: var(--paper-2); }
+.cuisine-list { display: flex; flex-direction: column; }
+.cuisine-label { font-size: 1.1rem; padding: 0.4rem 0 0.3rem; border-bottom: 2px solid var(--ink); }

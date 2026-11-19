@@ -39,6 +39,7 @@ function useVoice(onText) {
 export default function Home({ state, update }) {
   const [query, setQuery] = useState('');
   // A link like /#d=nasi-lemak opens that dish directly (handy for demos and sharing).
+  const [browse, setBrowse] = useState(null); // selected cuisine in "Browse by cuisine"
   const [dish, setDish] = useState(() => {
     const id = typeof location !== 'undefined' && new URLSearchParams(location.hash.slice(1)).get('d');
     return (id && dishById(id)) || null;
@@ -196,21 +197,26 @@ export default function Home({ state, update }) {
               ))}
             </div>
           </div>
-          <details className="fold all-dishes">
-            <summary>All dishes ({allDishes.length})</summary>
-            <div className="fold-body">
+          <section className="browse" aria-labelledby="browse-title">
+            <h2 id="browse-title" className="section-label">Browse by cuisine</h2>
+            <div className="cuisine-grid">
               {BY_CUISINE.map(([cuisine, list]) => (
-                <section key={cuisine} aria-label={`${cuisine} dishes`}>
-                  <h3 className="cuisine-label">{cuisine} <span className="muted">({list.length})</span></h3>
-                  <div className="chips">
-                    {list.map((d) => (
-                      <button key={d.id} type="button" className="pick" onClick={() => pick(d)}>{d.name}</button>
-                    ))}
-                  </div>
-                </section>
+                <button key={cuisine} type="button" aria-pressed={cuisine === browse}
+                  className={`cuisine-btn ${cuisine === browse ? 'on' : ''}`}
+                  onClick={() => setBrowse(cuisine === browse ? null : cuisine)}>
+                  <span>{cuisine}</span> <span className="count">{list.length}</span>
+                </button>
               ))}
             </div>
-          </details>
+            {browse && (
+              <div className="cuisine-list" aria-live="polite">
+                <h3 className="cuisine-label">{browse} dishes</h3>
+                {BY_CUISINE.find(([c]) => c === browse)[1].map((d) => (
+                  <button key={d.id} type="button" className="pick" onClick={() => pick(d)}>{d.name}</button>
+                ))}
+              </div>
+            )}
+          </section>
         </>
       )}
 

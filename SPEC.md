@@ -89,7 +89,7 @@ The user is standing at a stall, often one-handed, in sunlight, with the seller 
 
 | Screen | 1st (what the eye lands on) | 2nd | 3rd | Folded / secondary |
 |---|---|---|---|---|
-| **Home** | Question "What are you about to order?" + the search field | Popular-at-the-stalls picks | Who you're checking for (profile chips, Group Table toggle; only with 2+ profiles) | One-line explanation of what the app checks |
+| **Home** | Question "What are you about to order?" + the search field | Popular dishes, then Browse by cuisine (14 cuisine buttons with counts; tapping one lists its dishes, tapping again closes it) | Who you're checking for (profile chips, Group Table toggle; only with 2+ profiles) | One-line explanation of what the app checks |
 | **Home, typing** | Suggestion list (tap one, never auto-picked) | "Check with AI (less reliable)" button | — | — |
 | **Result** | The signboard: verdict word + icon, dish name, one plain line ("1 clash with the usual recipe") | Full-width **Ask the vendor** button | "Why" list, reds first, notes last and muted (group: "Who can eat it", one row per person) | "Order it another way" (tips + safer dishes), "About this dish" (description, sources) |
 | **Vendor screen** | "Maaf, boleh saya tanya?" | Numbered questions in large Malay | English under each, small | ✕ Close |
