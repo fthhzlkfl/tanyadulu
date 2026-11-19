@@ -1,14 +1,15 @@
-/* TanyaDulu: the allergen label.
+/* TanyaDulu: the allergen label, in a neutral palette.
    Use scene: outdoors at a stall, bright sun, one hand, a seller glancing at the screen.
-   So: white paper, black ink, bold rules like a printed food label. Light only, on purpose.
-   One loud element per result: the verdict band. Everything else is ink and rules. */
+   So: off-white paper, charcoal ink, bold rules like a printed food label. Light only, on purpose.
+   One loud element per result: the verdict band. Everything else is neutral ink and rules. */
 :root {
-  --paper: #ffffff;
-  --paper-2: #f1f1ee;      /* sunken controls */
-  --ink: #000000;          /* text, rules, primary actions */
-  --ink-2: #4a4a4a;        /* secondary text, 9:1 on paper */
-  --rule-soft: #c9c9c4;    /* thin separators inside lists */
-  --mark: #ffe14d;         /* highlighter: selection and focus halo only */
+  --paper: #fafaf9;        /* neutral off-white (not cream) */
+  --paper-2: #eeeeec;      /* sunken / pressed controls */
+  --ink: #262626;          /* charcoal: text, rules, primary actions (15:1) */
+  --ink-2: #5c5c5c;        /* neutral gray: secondary text (6.4:1) */
+  --rule-soft: #d6d6d3;    /* thin separators inside lists */
+  --mark: #d4d4d1;         /* neutral highlight: selection and focus halo */
+  --hover: #efefed;        /* row hover */
   --link: #0b57d0;
   --link-visited: #6a3ea1;
   /* Verdict fills: the only colour in the app. White text on each is AA or better. */
@@ -137,7 +138,7 @@ p { margin: 0; }
   width: 100%; display: flex; justify-content: space-between; align-items: baseline; gap: 0.75rem;
   min-height: 52px; padding: 0.5rem 0.9rem; border: 0; background: none; text-align: left;
 }
-.suggestions button:hover, .suggestions button:focus-visible { background: #fff6bf; }
+.suggestions button:hover, .suggestions button:focus-visible { background: var(--hover); }
 .ai-box { display: flex; flex-direction: column; gap: 0.5rem; }
 .who { display: flex; flex-direction: column; gap: 0.5rem; }
 .who-row { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
@@ -158,7 +159,7 @@ p { margin: 0; }
   border: 0; border-bottom: 1px solid var(--rule-soft); background: none; font-weight: 700; font-size: 1.1rem; text-align: left;
 }
 .pick::after { content: '→'; font-weight: 400; color: var(--ink-2); }
-.pick:hover { background: #fff6bf; }
+.pick:hover { background: var(--hover); }
 
 /* ---------- Result: one label per dish ---------- */
 .result { display: flex; flex-direction: column; }
@@ -176,7 +177,7 @@ p { margin: 0; }
 .signboard-sub { margin-top: 0.15rem; font-size: 1.05rem; }
 .ai-tag { display: inline-block; margin-top: 0.6rem; padding: 0.1rem 0.5rem; border: 2px solid #fff; font-weight: 700; font-size: 0.95rem; }
 .signboard:focus { outline: none; }
-.signboard:focus-visible { outline: 4px solid var(--mark); outline-offset: -4px; box-shadow: none; }
+.signboard:focus-visible { outline: 4px solid rgb(255 255 255 / 0.85); outline-offset: -4px; box-shadow: none; }
 /* The one motion moment: the band prints in, left to right. */
 @media (prefers-reduced-motion: no-preference) {
   .signboard:not(.pending) { animation: print 380ms cubic-bezier(0.65, 0, 0.35, 1) both; }
@@ -231,13 +232,13 @@ p { margin: 0; }
 
 /* ---------- Vendor screen: the label turned to face the seller ---------- */
 .vendor {
-  position: fixed; inset: 0; z-index: 20; overflow-y: auto; background: #fff; color: #000;
-  padding: 0.75rem 18px 3rem; display: flex; flex-direction: column; gap: 1rem; border-top: 12px solid #000;
+  position: fixed; inset: 0; z-index: 20; overflow-y: auto; background: var(--paper); color: var(--ink);
+  padding: 0.75rem 18px 3rem; display: flex; flex-direction: column; gap: 1rem; border-top: 12px solid var(--ink);
 }
 .vendor-close { align-self: flex-end; }
 .vendor-hint { color: var(--ink-2); }
 .vendor-hello { font-family: var(--display); font-stretch: 75%; font-size: 2.6rem; font-weight: 900; line-height: 1; }
-.vendor-list { margin: 0; padding: 0; list-style: none; counter-reset: q; border-top: 3px solid #000; }
+.vendor-list { margin: 0; padding: 0; list-style: none; counter-reset: q; border-top: 3px solid var(--ink); }
 .vendor-list li { counter-increment: q; display: grid; grid-template-columns: 2.2rem 1fr; padding: 0.9rem 0; border-bottom: 1px solid var(--rule-soft); }
 .vendor-list li::before { content: counter(q); grid-row: span 2; font-family: var(--display); font-weight: 900; font-size: 2rem; line-height: 1; }
 .vendor-ms { font-size: 1.75rem; font-weight: 700; line-height: 1.25; }
