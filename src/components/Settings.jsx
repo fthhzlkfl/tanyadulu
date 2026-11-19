@@ -4,7 +4,7 @@ import { newProfile } from '../lib/store.js';
 import { AllergenPicker, DietHealthPicker, NameAvatar, ProfileSummary } from './Pickers.jsx';
 import { DisclaimerText } from './Disclaimer.jsx';
 
-function ProfileEditor({ initial, onSave, onCancel, onDelete }) {
+export function ProfileEditor({ initial, onSave, onCancel, onDelete }) {
   const [p, setP] = useState(initial);
   return (
     <div className="stack panel">

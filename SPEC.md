@@ -29,6 +29,11 @@ A no-login web app that checks Malaysian and Singaporean dishes against saved di
 ## Profiles
 - 10 fixed allergens, each mapped to ingredient tags: peanut, tree nuts, shellfish, molluscs, fish, egg, dairy, wheat/gluten, soy, sesame.
 - **Typed allergies (added 18 Nov):** up to 5 per profile, 2–30 characters, each with the same optional severity ("Not sure" counts as severe). Saved on the device in `profile.custom`, editable and removable in onboarding and Settings. A typed word that names a listed allergen (e.g. "prawns", "peanuts") ticks that box instead. Typed allergies are **never sent to the AI**.
+- **My profile page (added 19 Nov):** opened from the avatar in the header. Shows the active person's allergies (severity, clarifications, note), typed allergies, diet and health goals as one label, with a person switcher, **Clarify** per listed allergy, and **Edit profile**.
+- **Clarifications per listed allergy:**
+  - *Which ones affect you?* Shellfish (prawns/shrimp, crab, shrimp paste), tree nuts (cashew, almond, candlenut), molluscs (cockles, squid, oyster sauce), fish (fish, anchovies, fish sauce), dairy (milk, ghee/butter). An ingredient is skipped **only when its text clearly names unticked kinds and none of the ticked ones** (longest phrase first, so "shrimp paste" is paste). Unclear text is still flagged. A skipped ingredient is shown as "Not counted: … You said only … affect you." At least one kind must stay ticked.
+  - *Small traces are OK:* **mild allergies only**. Hidden or possible ingredients become a note; ingredients in the usual recipe still give Red. Ignored if the severity is later changed to severe or not sure.
+  - *Note for yourself:* up to 120 characters, shown on the profile page only.
 - Diets: halal, no beef, vegetarian, vegan. Health goals: low sugar, low sodium, low cholesterol.
 - Up to 5 profiles, each with a name and a neutral emoji avatar. No age field. Stored in the browser's `localStorage` only.
 - **Group Table Mode:** tick who's at the table. Shows a worst-color summary, one row per person, and merged, de-duplicated vendor questions.

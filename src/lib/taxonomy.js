@@ -133,3 +133,49 @@ export function textMentions(text, terms) {
   const t = normalize(text);
   return terms.some((term) => new RegExp(`(^|[^a-z])${escapeRe(term)}(s|es)?([^a-z]|$)`, 'i').test(t));
 }
+
+// ---------- Clarifications for listed allergies ----------
+// "Which ones affect you?": a dish ingredient is only ignored when its text clearly names
+// a food the person unticked AND none they kept. Unclear text is still flagged.
+export const SUBTYPES = {
+  shellfish: [
+    { id: 'prawn', label: 'Prawns / shrimp', words: ['prawn', 'shrimp', 'udang'] },
+    { id: 'crab', label: 'Crab', words: ['crab', 'ketam'] },
+    { id: 'paste', label: 'Shrimp paste (belacan, heh ko)', words: ['belacan', 'shrimp paste', 'prawn paste', 'heh ko', 'hae ko', 'petis'] },
+  ],
+  tree_nut: [
+    { id: 'cashew', label: 'Cashew', words: ['cashew', 'gajus'] },
+    { id: 'almond', label: 'Almond', words: ['almond', 'badam'] },
+    { id: 'candlenut', label: 'Candlenut (buah keras)', words: ['candlenut', 'buah keras'] },
+  ],
+  mollusc: [
+    { id: 'cockle', label: 'Cockles', words: ['cockle', 'kerang'] },
+    { id: 'squid', label: 'Squid', words: ['squid', 'sotong'] },
+    { id: 'oyster', label: 'Oyster sauce', words: ['oyster'] },
+  ],
+  fish: [
+    { id: 'fish', label: 'Fish (flesh, fish cake, fish paste)', words: ['fish', 'mackerel', 'ikan'] },
+    { id: 'anchovy', label: 'Anchovies (ikan bilis)', words: ['anchovy', 'anchovies', 'ikan bilis'] },
+    { id: 'fishsauce', label: 'Fish sauce (budu)', words: ['fish sauce', 'budu'] },
+  ],
+  dairy: [
+    { id: 'milk', label: 'Milk (fresh, condensed, evaporated, yoghurt)', words: ['milk', 'condensed', 'evaporated', 'susu', 'yoghurt', 'yogurt', 'ice cream', 'buttermilk'] },
+    { id: 'ghee', label: 'Ghee / butter / margarine', words: ['ghee', 'butter', 'minyak sapi', 'margarine'] },
+  ],
+};
+export const NOTE_MAX = 120;
+
+/**
+ * Which subtypes a piece of ingredient text names. Longer phrases are matched first and
+ * removed, so "shrimp paste" counts as paste, not as shrimp.
+ */
+export function namedSubtypes(text, subs) {
+  let t = ` ${normalize(text)} `;
+  const pairs = subs.flatMap((st) => st.words.map((w) => ({ st, w }))).sort((a, b) => b.w.length - a.w.length);
+  const found = new Set();
+  for (const { st, w } of pairs) {
+    const re = new RegExp(`(^|[^a-z])${escapeRe(w)}(s|es)?(?=[^a-z]|$)`, 'gi');
+    if (re.test(t)) { found.add(st); t = t.replace(re, '$1 '); }
+  }
+  return subs.filter((st) => found.has(st));
+}

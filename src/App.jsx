@@ -3,6 +3,7 @@ import { useStore } from './lib/store.js';
 import Onboarding from './components/Onboarding.jsx';
 import Home from './components/Home.jsx';
 import Settings from './components/Settings.jsx';
+import ProfilePage from './components/ProfilePage.jsx';
 import { DisclaimerText } from './components/Disclaimer.jsx';
 import { IconInfo, IconSettings } from './components/Icons.jsx';
 import { useDialog } from './lib/useDialog.js';
@@ -23,7 +24,8 @@ function AboutModal({ onClose }) {
 
 export default function App() {
   const [state, update, reset] = useStore();
-  const [view, setView] = useState('home'); // home | settings
+  const [view, setView] = useState('home'); // home | profile | settings
+  const me = state.profiles.find((p) => p.id === state.activeId) ?? state.profiles[0];
   const [info, setInfo] = useState(false);
 
   useEffect(() => { document.documentElement.dataset.size = state.textSize; }, [state.textSize]);
@@ -37,6 +39,9 @@ export default function App() {
         </button>
         {state.onboarded && (
           <nav className="topbar-actions">
+            <button type="button" className="icon-btn avatar-btn-top" aria-label="My profile" onClick={() => setView('profile')}>
+              <span aria-hidden="true">{me?.avatar ?? '🙂'}</span>
+            </button>
             <button type="button" className="icon-btn" aria-label="About this app" onClick={() => setInfo(true)}><IconInfo size={24} /></button>
             <button type="button" className="icon-btn" aria-label="Settings" onClick={() => setView('settings')}><IconSettings size={24} /></button>
           </nav>
@@ -45,6 +50,8 @@ export default function App() {
 
       {!state.onboarded ? (
         <Onboarding state={state} update={update} />
+      ) : view === 'profile' ? (
+        <ProfilePage state={state} update={update} onBack={() => setView('home')} />
       ) : view === 'settings' ? (
         <Settings state={state} update={update} reset={() => { reset(); setView('home'); }} onBack={() => setView('home')} />
       ) : (

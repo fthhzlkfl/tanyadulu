@@ -1,5 +1,5 @@
 // The ONLY place that decides colours. Curated and AI dishes both pass through here.
-import { ALLERGENS, DIETS, HEALTH, TAGS, isSevere, byId, termsFor, textMentions } from './taxonomy.js';
+import { ALLERGENS, DIETS, HEALTH, TAGS, SUBTYPES, isSevere, byId, termsFor, textMentions, namedSubtypes } from './taxonomy.js';
 
 export const RANK = { green: 0, amber: 1, red: 2 };
 export const VERDICT_UI = {
@@ -37,12 +37,32 @@ export function getVerdict(dish, profile) {
     if (!allergen) continue;
     const severe = isSevere(a.severity);
     if (severe) hasSevereAllergy = true;
-    for (const hit of findIn(contains, allergen.tags)) {
+    // Clarification: "only some of these affect me". Skip a hit only when it clearly names
+    // unticked foods and none of the ticked ones; unclear text is kept (strict by default).
+    const keep = (hit) => {
+      const only = a.only;
+      const subs = SUBTYPES[a.id];
+      if (!subs || !Array.isArray(only) || only.length >= subs.length) return true;
+      const named = namedSubtypes(hit.item, subs);
+      if (named.length === 0) return true;
+      if (named.some((st) => only.includes(st.id))) return true;
+      const keptNames = subs.filter((st) => only.includes(st.id)).map((st) => st.label.split(' (')[0].toLowerCase());
+      notes.push(`Not counted: ${hit.item}. You said only ${keptNames.join(' and ') || 'other kinds'} affect you.`);
+      return false;
+    };
+    // Clarification: "small traces are OK" (mild allergies only). Hidden ingredients become a note.
+    const tracesOk = a.tracesOk === true && !severe;
+
+    for (const hit of findIn(contains, allergen.tags).filter(keep)) {
       reasons.push({ level: 'red', kind: 'allergen', tag: hit.tag,
         text: `Contains ${hit.item} (${allergen.label.toLowerCase()}). It's part of the usual recipe.` });
       asks.push(allergyAsk(hit.tag, severe));
     }
-    for (const hit of findIn(mayContain, allergen.tags)) {
+    for (const hit of findIn(mayContain, allergen.tags).filter(keep)) {
+      if (tracesOk) {
+        notes.push(`May contain a little ${allergen.label.toLowerCase()} (${hit.item}). You said small traces are OK.`);
+        continue;
+      }
       reasons.push({ level: 'amber', kind: 'allergen', tag: hit.tag,
         text: `Hidden ${allergen.label.toLowerCase()}: ${hit.item}. ${hit.note ?? ''}`.trim() });
       asks.push(allergyAsk(hit.tag, severe));

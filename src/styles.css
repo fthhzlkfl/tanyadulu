@@ -285,3 +285,21 @@ p { margin: 0; }
   min-height: 56px; border-bottom: 1px solid var(--rule-soft); font-weight: 700;
 }
 .custom-list .btn { min-height: 44px; padding: 0.3rem 0.8rem; }
+
+/* ---------- My profile ---------- */
+.avatar-btn-top { font-size: 1.45rem; }
+.profile-head { display: flex; align-items: center; gap: 0.8rem; }
+.profile-head .profile-avatar { font-size: 2.6rem; }
+.profile-label { display: flex; flex-direction: column; }
+.profile-section { padding: 0.8rem 14px; }
+.profile-section + .profile-section { border-top: 2px solid var(--ink); }
+.profile-section h2 { font-size: 1.25rem; padding-bottom: 0.35rem; border-bottom: 2px solid var(--ink); margin-bottom: 0.2rem; }
+.profile-list { list-style: none; margin: 0; padding: 0; }
+.profile-list > li { padding: 0.65rem 0; border-bottom: 1px solid var(--rule-soft); }
+.profile-list > li:last-child { border-bottom: 0; }
+.profile-row-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.75rem; }
+.profile-row-head .btn { min-height: 44px; padding: 0.3rem 0.8rem; flex: none; }
+.profile-note { color: var(--ink-2); font-style: italic; }
+.clarify { display: flex; flex-direction: column; gap: 0.75rem; margin-top: 0.75rem; padding-top: 0.75rem; border-top: 2px solid var(--ink); }
+.clarify .radio input[type='checkbox'] { width: 1.3rem; height: 1.3rem; }
+.traces.is-off { color: var(--ink-2); }
