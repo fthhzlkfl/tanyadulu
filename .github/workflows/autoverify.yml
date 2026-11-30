@@ -1,0 +1,76 @@
+# AutoVerify: checks the dish data against its sources with AI, every week and
+# whenever the data changes. It publishes the dashboard (public/verify.html, deployed
+# by Vercel) and keeps one GitHub issue with the review checklist up to date.
+name: AutoVerify
+
+on:
+  schedule:
+    - cron: "0 1 * * 1"          # every Monday, 09:00 Malaysia time
+  push:
+    branches: [main]
+    paths: ["src/data/dishes.json", "autoverify/**"]
+  workflow_dispatch: {}          # "Run workflow" button
+
+permissions:
+  contents: write                # commit the refreshed report
+  issues: write                  # update the review checklist
+
+concurrency:
+  group: autoverify
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install -r requirements.txt -r requirements-dev.txt
+
+      - name: Unit tests
+        run: python -m pytest tests -q
+
+      # Source pages and AI answers from earlier runs, so only changed dishes call the AI.
+      - uses: actions/cache@v4
+        with:
+          path: .autoverify-cache
+          key: autoverify-${{ github.run_id }}
+          restore-keys: autoverify-
+
+      - name: Check every dish
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -m autoverify.run
+
+      - name: Publish the report
+        if: always()
+        run: |
+          git config user.name "autoverify-bot"
+          git config user.email "autoverify-bot@users.noreply.github.com"
+          git add reports/verification.json reports/verification.md public/verify.html
+          if git diff --cached --quiet; then
+            echo "No changes in the report."
+          else
+            git commit -m "chore(autoverify): refresh data check report"
+            git push
+          fi
+
+      - name: Update the review checklist issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f reports/verification.md ] || exit 0
+          title="AutoVerify: dish data review checklist"
+          number=$(gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number')
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --body-file reports/verification.md
+          else
+            gh issue create --title "$title" --body-file reports/verification.md
+          fi

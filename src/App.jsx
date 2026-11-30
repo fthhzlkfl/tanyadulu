@@ -16,6 +16,10 @@ function AboutModal({ onClose }) {
         onClick={(e) => e.stopPropagation()}>
         <h2 id="about-title">About TanyaDulu</h2>
         <DisclaimerText />
+        <p className="muted">
+          The dish list is checked against its sources every week by AutoVerify.{' '}
+          <a href="/verify.html">See the latest data check</a>.
+        </p>
         <button type="button" className="btn primary wide" onClick={onClose}>OK</button>
       </div>
     </div>
