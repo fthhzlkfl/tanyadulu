@@ -1,0 +1,1081 @@
+{
+ "generated_at": "2026-11-30 06:48 UTC",
+ "seconds": 18,
+ "stats": {
+  "ai_calls": 0,
+  "cached": 53,
+  "errors": 0
+ },
+ "flagged_dishes": 53,
+ "accepted": [
+  {
+   "dish_id": "satay",
+   "dish": "Satay",
+   "action": "add",
+   "tag": "fish",
+   "item": "fish sauce",
+   "list": "mayContain",
+   "note": "Some hawkers add a splash of fish sauce to the marinade or peanut sauce.",
+   "reason": null,
+   "quote": "fish sauce",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "satay",
+   "dish": "Satay",
+   "action": "add",
+   "tag": "wheat",
+   "item": "soy sauce",
+   "list": "contains",
+   "note": "Soy sauce is a standard ingredient used to marinate the meat skewers.",
+   "reason": null,
+   "quote": "soy sauce",
+   "finding": "g2",
+   "applied": true
+  },
+  {
+   "dish_id": "satay",
+   "dish": "Satay",
+   "action": "add",
+   "tag": "soy",
+   "item": "soy sauce",
+   "list": "contains",
+   "note": "Soy sauce is a standard ingredient used to marinate the meat skewers.",
+   "reason": null,
+   "quote": "soy sauce",
+   "finding": "g3",
+   "applied": true
+  },
+  {
+   "dish_id": "nasi-goreng-kampung",
+   "dish": "Nasi Goreng Kampung",
+   "action": "add",
+   "tag": "chicken",
+   "item": "chicken meat",
+   "list": "mayContain",
+   "note": "Some village-style fried rice recipes include small pieces of chicken.",
+   "reason": null,
+   "quote": "chicken meat",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "nasi-goreng-kampung",
+   "dish": "Nasi Goreng Kampung",
+   "action": "add",
+   "tag": "meat",
+   "item": "chicken meat",
+   "list": "mayContain",
+   "note": "Some variations of this dish include shredded or diced chicken meat.",
+   "reason": null,
+   "quote": "chicken meat",
+   "finding": "g2",
+   "applied": false
+  },
+  {
+   "dish_id": "char-kway-teow",
+   "dish": "Char Kway Teow",
+   "action": "add",
+   "tag": "fish",
+   "item": "fish sauce",
+   "list": "contains",
+   "note": "Fish sauce is commonly used to season the noodles during stir-frying.",
+   "reason": null,
+   "quote": "2 tbsps fish sauce",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "chicken-rice",
+   "dish": "Hainanese Chicken Rice",
+   "action": "add",
+   "tag": "peanut",
+   "item": "peanut oil",
+   "list": "mayContain",
+   "note": "Some hawkers or home cooks use peanut oil for cooking or flavoring.",
+   "reason": null,
+   "quote": "¼ cup peanut oil",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "wonton-mee",
+   "dish": "Wonton Mee",
+   "action": "add",
+   "tag": "fish",
+   "item": "anchovy broth",
+   "list": "contains",
+   "note": "Anchovy broth is used as the base for the noodle soup version.",
+   "reason": null,
+   "quote": "Anchovy Broth",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "hokkien-mee",
+   "dish": "Hokkien Mee",
+   "action": "add",
+   "tag": "fish",
+   "item": "anchovies powder",
+   "list": "mayContain",
+   "note": "Some recipes use anchovies powder to enhance the umami broth flavor.",
+   "reason": "",
+   "quote": "1⁄4 tsp anchovies powder",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "char-siu-rice",
+   "dish": "Char Siu Rice",
+   "action": "add",
+   "tag": "mollusc",
+   "item": "oyster sauce",
+   "list": "contains",
+   "note": "Oyster sauce is commonly used in the marinade and glaze for char siu.",
+   "reason": null,
+   "quote": "oyster sauce",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "yong-tau-foo",
+   "dish": "Yong Tau Foo",
+   "action": "add",
+   "tag": "peanut",
+   "item": "peanut oil",
+   "list": "mayContain",
+   "note": "Some recipes use peanut oil for frying the tofu or vegetables.",
+   "reason": null,
+   "quote": "Heat some peanut oil in a pan to medium.",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "yong-tau-foo",
+   "dish": "Yong Tau Foo",
+   "action": "add",
+   "tag": "mollusc",
+   "item": "oyster sauce",
+   "list": "contains",
+   "note": "Oyster sauce is a standard ingredient used in the seasoning or broth.",
+   "reason": null,
+   "quote": "light soy sauce, oyster sauce, taucu",
+   "finding": "g2",
+   "applied": true
+  },
+  {
+   "dish_id": "prawn-mee",
+   "dish": "Prawn Mee",
+   "action": "add",
+   "tag": "chicken",
+   "item": "chicken",
+   "list": "contains",
+   "note": "Some variations include chicken pieces as a topping.",
+   "reason": null,
+   "quote": "Garnish with bean curd puff, chicken and prawns.",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "chee-cheong-fun",
+   "dish": "Chee Cheong Fun",
+   "action": "add",
+   "tag": "chicken",
+   "item": "chicken broth",
+   "list": "mayContain",
+   "note": "Some recipes use chicken broth in the preparation or sauce.",
+   "reason": null,
+   "quote": "8 cups chicken broth",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "curry-laksa",
+   "dish": "Curry Laksa",
+   "action": "add",
+   "tag": "tree_nut",
+   "item": "candlenuts",
+   "list": "contains",
+   "note": "Traditional rempah pastes often use ground candlenuts to thicken the broth.",
+   "reason": null,
+   "quote": "6 candlenuts (see Note), chopped",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "ayam-berempah",
+   "dish": "Ayam Goreng Berempah",
+   "action": "add",
+   "tag": "tree_nut",
+   "item": "candlenut",
+   "list": "contains",
+   "note": "Ground candlenut is a traditional ingredient used in the spice marinade.",
+   "reason": null,
+   "quote": "usually consists of a combination of ground shallot, garlic, Indian bay leaves, turmeric, lemongrass, tamarind juice, candlenut, galangal, salt, and sugar.",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "ikan-bakar",
+   "dish": "Ikan Bakar",
+   "action": "add",
+   "tag": "tree_nut",
+   "item": "candlenut",
+   "list": "contains",
+   "note": "Candlenuts are traditionally used to thicken the rempah paste.",
+   "reason": null,
+   "quote": "candlenut",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "roti-john",
+   "dish": "Roti John",
+   "action": "add",
+   "tag": "mutton",
+   "item": "minced lamb",
+   "list": "mayContain",
+   "note": "Some stalls offer minced lamb as a meat filling alternative.",
+   "reason": null,
+   "quote": "minced lamb, sardines or chicken",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "ayam-penyet",
+   "dish": "Ayam Penyet",
+   "action": "add",
+   "tag": "fish",
+   "item": "anchovies",
+   "list": "mayContain",
+   "note": "Some local sambal recipes include crispy fried anchovies or fish sauce.",
+   "reason": null,
+   "quote": "anchovies",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "siu-mai",
+   "dish": "Siu Mai",
+   "action": "add",
+   "tag": "alcohol",
+   "item": "Chinese rice wine",
+   "list": "mayContain",
+   "note": "Some recipes use Shaoxing rice wine in the pork and prawn marinade.",
+   "reason": null,
+   "quote": "seasonings of Chinese rice wine (e.g. Shaoxing rice wine)",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "siu-mai",
+   "dish": "Siu Mai",
+   "action": "add",
+   "tag": "chicken",
+   "item": "chicken stock",
+   "list": "contains",
+   "note": "Chicken stock is commonly used to season the meat filling.",
+   "reason": null,
+   "quote": "soy sauce, sesame oil and chicken stock",
+   "finding": "g2",
+   "applied": true
+  },
+  {
+   "dish_id": "yang-chow-fried-rice",
+   "dish": "Yang Chow Fried Rice",
+   "action": "add",
+   "tag": "alcohol",
+   "item": "Shaoxing wine",
+   "list": "mayContain",
+   "note": "Some recipes include Shaoxing wine for extra aroma.",
+   "reason": null,
+   "quote": "Some recipes include Shaoxing wine.",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "yang-chow-fried-rice",
+   "dish": "Yang Chow Fried Rice",
+   "action": "add",
+   "tag": "chicken",
+   "item": "chicken",
+   "list": "mayContain",
+   "note": "Some variations use roasted or boiled chicken.",
+   "reason": null,
+   "quote": "roasted or boiled chicken and duck are also found.",
+   "finding": "g2",
+   "applied": true
+  },
+  {
+   "dish_id": "sweet-sour-pork",
+   "dish": "Sweet and Sour Pork",
+   "action": "add",
+   "tag": "soy",
+   "item": "soy sauce",
+   "list": "contains",
+   "note": "Pork is often marinated in soy sauce before being battered and fried.",
+   "reason": null,
+   "quote": "often marinated in soy sauce, rice wine, or light seasoning before frying",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "char-siu-bao",
+   "dish": "Char Siu Bao",
+   "action": "add",
+   "tag": "egg",
+   "item": "egg wash",
+   "list": "mayContain",
+   "note": "Some variations use an egg wash on the bun before baking.",
+   "reason": null,
+   "quote": "It is often coated with an egg and sugar wash before baking",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "samosa",
+   "dish": "Samosa",
+   "action": "add",
+   "tag": "peanut",
+   "item": "peanuts",
+   "list": "mayContain",
+   "note": "Some variations include peanuts in the potato filling.",
+   "reason": null,
+   "quote": "with a filling of cooked diced potato, peanuts, and sometimes raisins.",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "samosa",
+   "dish": "Samosa",
+   "action": "add",
+   "tag": "tree_nut",
+   "item": "almonds, pistachios, and walnuts",
+   "list": "mayContain",
+   "note": "Certain sweet or rich meat fillings may contain tree nuts.",
+   "reason": null,
+   "quote": "a small pie stuffed with minced meat, almonds, pistachios, walnuts, and spices",
+   "finding": "g2",
+   "applied": true
+  },
+  {
+   "dish_id": "samosa",
+   "dish": "Samosa",
+   "action": "add",
+   "tag": "fish",
+   "item": "tuna",
+   "list": "mayContain",
+   "note": "Unconventional fillings can occasionally feature fish like tuna.",
+   "reason": null,
+   "quote": "They are filled with a mixture including fish like tuna and onions.",
+   "finding": "g3",
+   "applied": true
+  },
+  {
+   "dish_id": "samosa",
+   "dish": "Samosa",
+   "action": "add",
+   "tag": "beef",
+   "item": "beef",
+   "list": "mayContain",
+   "note": "Some meat-filled versions use beef alongside chicken or lamb.",
+   "reason": null,
+   "quote": "Fillings include beef, chicken, and lamb",
+   "finding": "g4",
+   "applied": true
+  },
+  {
+   "dish_id": "vadai",
+   "dish": "Vadai",
+   "action": "add",
+   "tag": "dairy",
+   "item": "yogurt",
+   "list": "mayContain",
+   "note": "Some variations are served garnished with yogurt.",
+   "reason": null,
+   "quote": "They are then garnished with dahi (yogurt)",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "vadai",
+   "dish": "Vadai",
+   "action": "add",
+   "tag": "wheat",
+   "item": "wheat flour",
+   "list": "mayContain",
+   "note": "Certain regional recipes incorporate wheat flour into the batter.",
+   "reason": null,
+   "quote": "a vada made from a flour made from bajri, jowar, wheat, rice",
+   "finding": "g2",
+   "applied": true
+  },
+  {
+   "dish_id": "vadai",
+   "dish": "Vadai",
+   "action": "add",
+   "tag": "meat",
+   "item": "minced meat",
+   "list": "mayContain",
+   "note": "Meat-based variants like keema vada include minced meat.",
+   "reason": null,
+   "quote": "Keema vada, a vada made from minced meat",
+   "finding": "g3",
+   "applied": true
+  },
+  {
+   "dish_id": "fried-chicken",
+   "dish": "Fried Chicken",
+   "action": "add",
+   "tag": "peanut",
+   "item": "peanut oil",
+   "list": "mayContain",
+   "note": "Peanut oil is sometimes used as the frying oil.",
+   "reason": null,
+   "quote": "corn oil, peanut oil, canola oil, soybean oil, or other vegetable oils are also frequently used.",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "fried-chicken",
+   "dish": "Fried Chicken",
+   "action": "add",
+   "tag": "soy",
+   "item": "soybean oil",
+   "list": "mayContain",
+   "note": "Soybean oil is frequently used for frying.",
+   "reason": null,
+   "quote": "corn oil, peanut oil, canola oil, soybean oil, or other vegetable oils are also frequently used.",
+   "finding": "g2",
+   "applied": true
+  },
+  {
+   "dish_id": "fried-chicken",
+   "dish": "Fried Chicken",
+   "action": "add",
+   "tag": "lard",
+   "item": "lard",
+   "list": "mayContain",
+   "note": "Traditional recipes may use lard for frying.",
+   "reason": null,
+   "quote": "Traditionally, lard is used to fry the chicken",
+   "finding": "g3",
+   "applied": true
+  },
+  {
+   "dish_id": "fish-and-chips",
+   "dish": "Fish and Chips",
+   "action": "add",
+   "tag": "peanut",
+   "item": "peanut oil",
+   "list": "mayContain",
+   "note": "Some cooks use peanut oil for deep-frying the fish.",
+   "reason": null,
+   "quote": "vegetable oils, such as palm oil, rapeseed or peanut oil (used because of its relatively high smoke point) now predominate",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "fish-and-chips",
+   "dish": "Fish and Chips",
+   "action": "add",
+   "tag": "lard",
+   "item": "lard",
+   "list": "mayContain",
+   "note": "Traditional recipes may use lard for frying the chips or fish.",
+   "reason": null,
+   "quote": "Traditional frying uses beef dripping or lard",
+   "finding": "g2",
+   "applied": true
+  },
+  {
+   "dish_id": "fish-and-chips",
+   "dish": "Fish and Chips",
+   "action": "add",
+   "tag": "beef",
+   "item": "beef dripping",
+   "list": "mayContain",
+   "note": "Traditional recipes may use beef dripping for deep-frying.",
+   "reason": null,
+   "quote": "Traditional frying uses beef dripping or lard",
+   "finding": "g3",
+   "applied": true
+  },
+  {
+   "dish_id": "chicken-nuggets",
+   "dish": "Chicken Nuggets",
+   "action": "add",
+   "tag": "dairy",
+   "item": "milk powder",
+   "list": "contains",
+   "note": "Some recipes include milk powder in the coating to help it hold together.",
+   "reason": null,
+   "quote": "milk powder to make it hold together",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "salmon-sushi",
+   "dish": "Salmon Sushi",
+   "action": "add",
+   "tag": "shellfish",
+   "item": "imitation crab meat",
+   "list": "mayContain",
+   "note": "Some sushi rolls include surimi, which contains shellfish extracts.",
+   "reason": null,
+   "quote": "imitation crab meat (surimi)",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "salmon-sushi",
+   "dish": "Salmon Sushi",
+   "action": "add",
+   "tag": "mollusc",
+   "item": "squid",
+   "list": "mayContain",
+   "note": "Assorted sushi platters sometimes feature squid toppings.",
+   "reason": null,
+   "quote": "seafood, such as squid, eel, yellowtail, salmon, tuna",
+   "finding": "g2",
+   "applied": true
+  },
+  {
+   "dish_id": "ramen",
+   "dish": "Ramen",
+   "action": "add",
+   "tag": "dairy",
+   "item": "butter",
+   "list": "mayContain",
+   "note": "Some variations, particularly corn and butter ramen, include butter.",
+   "reason": null,
+   "quote": "butter and corn",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "ramen",
+   "dish": "Ramen",
+   "action": "add",
+   "tag": "lard",
+   "item": "lard",
+   "list": "mayContain",
+   "note": "Some broths or toppings are prepared using lard for extra richness.",
+   "reason": null,
+   "quote": "sometimes with tonkotsu or lard",
+   "finding": "g2",
+   "applied": true
+  },
+  {
+   "dish_id": "ramen",
+   "dish": "Ramen",
+   "action": "add",
+   "tag": "beef",
+   "item": "sliced beef",
+   "list": "mayContain",
+   "note": "Some shops serve sliced beef instead of the usual pork chashu.",
+   "reason": null,
+   "quote": "some shops serve sliced beef instead of the usual chāshū",
+   "finding": "g3",
+   "applied": true
+  },
+  {
+   "dish_id": "tempura",
+   "dish": "Tempura",
+   "action": "add",
+   "tag": "mollusc",
+   "item": "squid",
+   "list": "mayContain",
+   "note": "Some variations of mixed vegetable tempura may include squid.",
+   "reason": null,
+   "quote": "Kakiage is a type of tempura made with mixed vegetable strips, such as onion, carrot, and burdock, and sometimes including shrimp or squid",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "tempura",
+   "dish": "Tempura",
+   "action": "add",
+   "tag": "sesame",
+   "item": "sesame oil",
+   "list": "mayContain",
+   "note": "Traditional specialty shops may cook tempura using sesame oil.",
+   "reason": null,
+   "quote": "tempura was traditionally cooked using sesame oil. Many specialty shops still use sesame oil",
+   "finding": "g2",
+   "applied": true
+  },
+  {
+   "dish_id": "miso-soup",
+   "dish": "Miso Soup",
+   "action": "add",
+   "tag": "shellfish",
+   "item": "shrimp",
+   "list": "mayContain",
+   "note": "Some regional variations of miso soup may include shrimp.",
+   "reason": null,
+   "quote": "Ingredients may include mushrooms (nameko or shiitake), potato, taro, seaweed, green laver, onion, nira, common bean, mitsuba, shrimp, fish, clams, and sliced daikon.",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "kimchi-fried-rice",
+   "dish": "Kimchi Fried Rice",
+   "action": "add",
+   "tag": "beef",
+   "item": "beef",
+   "list": "mayContain",
+   "note": "Some variations of this dish are cooked with beef instead of pork.",
+   "reason": null,
+   "quote": "however, beef, chicken, bacon, ham, canned tuna, or shrimp can be used.",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "kimchi-fried-rice",
+   "dish": "Kimchi Fried Rice",
+   "action": "add",
+   "tag": "chicken",
+   "item": "chicken",
+   "list": "mayContain",
+   "note": "Some variations of this dish are prepared with chicken.",
+   "reason": null,
+   "quote": "however, beef, chicken, bacon, ham, canned tuna, or shrimp can be used.",
+   "finding": "g2",
+   "applied": true
+  },
+  {
+   "dish_id": "japchae",
+   "dish": "Japchae",
+   "action": "add",
+   "tag": "pork",
+   "item": "pork",
+   "list": "mayContain",
+   "note": "Pork is commonly used as an alternative or addition to beef.",
+   "reason": null,
+   "quote": "Both beef and pork are commonly used for japchae.",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "tom-yum",
+   "dish": "Tom Yum Goong",
+   "action": "add",
+   "tag": "pork",
+   "item": "pork",
+   "list": "mayContain",
+   "note": "Some regional variations of this soup include pork as a main protein.",
+   "reason": null,
+   "quote": "Various meats are added next, commonly fish, shrimp, mixed seafood, pork, or chicken.",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "tom-yum",
+   "dish": "Tom Yum Goong",
+   "action": "add",
+   "tag": "chicken",
+   "item": "chicken",
+   "list": "mayContain",
+   "note": "Some regional variations of this soup include chicken as a main protein.",
+   "reason": null,
+   "quote": "Various meats are added next, commonly fish, shrimp, mixed seafood, pork, or chicken.",
+   "finding": "g2",
+   "applied": true
+  },
+  {
+   "dish_id": "tacos",
+   "dish": "Tacos",
+   "action": "add",
+   "tag": "fish",
+   "item": "small fish",
+   "list": "mayContain",
+   "note": "Traditional variations from the Valley of Mexico may feature small fish fillings.",
+   "reason": null,
+   "quote": "indigenous people living in the lake region of the Valley of Mexico traditionally ate tacos filled with small fish.",
+   "finding": "g1",
+   "applied": true
+  },
+  {
+   "dish_id": "tacos",
+   "dish": "Tacos",
+   "action": "add",
+   "tag": "pork",
+   "item": "pork",
+   "list": "mayContain",
+   "note": "Tacos are frequently prepared with pork fillings like carnitas or al pastor.",
+   "reason": null,
+   "quote": "A taco can be made with a variety of fillings, including beef, pork, chicken",
+   "finding": "g2",
+   "applied": true
+  },
+  {
+   "dish_id": "tacos",
+   "dish": "Tacos",
+   "action": "add",
+   "tag": "lard",
+   "item": "lard",
+   "list": "mayContain",
+   "note": "Some traditional styles use lard for deep-frying the fillings.",
+   "reason": null,
+   "quote": "Tacos de cazo (literally \"bucket tacos\") for which a metal bowl filled with lard is typically used as a deep-fryer.",
+   "finding": "g3",
+   "applied": true
+  },
+  {
+   "dish_id": "tacos",
+   "dish": "Tacos",
+   "action": "add",
+   "tag": "mutton",
+   "item": "goat",
+   "list": "mayContain",
+   "note": "Tacos de birria are often made with stewed goat meat.",
+   "reason": null,
+   "quote": "Tacos de birria (stewed meat tacos) are made with goat or beef roasted or stewed with spices",
+   "finding": "g4",
+   "applied": true
+  }
+ ],
+ "rejected": [
+  {
+   "dish_id": "asam-laksa",
+   "dish": "Asam Laksa",
+   "action": "add",
+   "tag": "fish",
+   "item": "wolf herring",
+   "list": "contains",
+   "note": "Standard recipe uses wolf herring as part of the fish broth.",
+   "reason": null,
+   "quote": "600g indian mackerel/wold herring",
+   "finding": "g1",
+   "rejected_because": "no AutoVerify evidence for 'fish' in this dish"
+  }
+ ],
+ "skipped": [
+  {
+   "dish_id": "sweet-sour-pork",
+   "dish": "Sweet and Sour Pork",
+   "action": "skip",
+   "tag": null,
+   "item": null,
+   "list": null,
+   "note": null,
+   "reason": "Rice wine is typically used in small amounts in the marinade and mostly evaporates during cooking.",
+   "quote": "often marinated in soy sauce, rice wine, or light seasoning before frying",
+   "finding": "g2"
+  },
+  {
+   "dish_id": "fish-and-chips",
+   "dish": "Fish and Chips",
+   "action": "skip",
+   "tag": null,
+   "item": null,
+   "list": null,
+   "note": null,
+   "reason": "Already captured under the specific beef dripping ingredient gap.",
+   "quote": "Traditional frying uses beef dripping or lard",
+   "finding": "g4"
+  },
+  {
+   "dish_id": "salmon-sushi",
+   "dish": "Salmon Sushi",
+   "action": "skip",
+   "tag": null,
+   "item": null,
+   "list": null,
+   "note": null,
+   "reason": "General mention of meat in the source does not mean it is a standard ingredient in salmon sushi.",
+   "quote": "combined with a variety of ingredients (ねた, neta), such as seafood, vegetables, or meat",
+   "finding": "g3"
+  },
+  {
+   "dish_id": "takoyaki",
+   "dish": "Takoyaki",
+   "action": "skip",
+   "tag": null,
+   "item": null,
+   "list": null,
+   "note": null,
+   "reason": "Octopus is already listed in the standard ingredients of the dish.",
+   "quote": "filled with minced or diced octopus (tako)",
+   "finding": "g1"
+  },
+  {
+   "dish_id": "miso-soup",
+   "dish": "Miso Soup",
+   "action": "skip",
+   "tag": null,
+   "item": null,
+   "list": null,
+   "note": null,
+   "reason": "Shrimp is already handled under the shellfish group for this dish.",
+   "quote": "Ingredients may include mushrooms (nameko or shiitake), potato, taro, seaweed, green laver, onion, nira, common bean, mitsuba, shrimp, fish, clams, and sliced daikon.",
+   "finding": "g2"
+  },
+  {
+   "dish_id": "tom-yum",
+   "dish": "Tom Yum Goong",
+   "action": "skip",
+   "tag": null,
+   "item": null,
+   "list": null,
+   "note": null,
+   "reason": "Covered by the specific pork and chicken findings and existing seafood entries.",
+   "quote": "This soup features a variety of main ingredients, including shrimp, pork, chicken, and seafood.",
+   "finding": "g3"
+  }
+ ],
+ "advice": [
+  {
+   "dish": "Soto Ayam",
+   "kind": "unsupported",
+   "item": "chicken and chicken broth",
+   "quote": "",
+   "advice": "Verify if chicken and chicken broth should be explicitly listed as standard ingredients in the source database, as they are fundamental to Soto Ayam and likely missing due to a documentation oversight."
+  },
+  {
+   "dish": "Char Kway Teow",
+   "kind": "unsupported",
+   "item": "soy sauce",
+   "quote": "",
+   "advice": "Verify whether soy sauce is a standard ingredient in authentic Char Kway Teow recipes. If supported by culinary standards in Malaysia and Singapore, keep it; otherwise, remove the unsupported claim."
+  },
+  {
+   "dish": "Wonton Mee",
+   "kind": "unsupported",
+   "item": "char siu and pork wontons",
+   "quote": "",
+   "advice": "Verify if the source explicitly mentions char siu and pork wontons, as these are defining core ingredients of Wonton Mee. If the source is just incomplete, keep them; otherwise, update the description to reflect the source text."
+  },
+  {
+   "dish": "Char Siu Rice",
+   "kind": "unsupported",
+   "item": "soy sauce glaze",
+   "quote": "",
+   "advice": "Check if the source text supports soy sauce glaze specifically, or if it should be generalized to soy sauce since char siu typically uses light and dark soy sauce."
+  },
+  {
+   "dish": "Nasi Briyani",
+   "kind": "unsupported",
+   "item": "ghee and yoghurt",
+   "quote": "",
+   "advice": "Verify local recipes in Malaysia and Singapore for standard use of ghee and yoghurt. If ghee and yoghurt are standard, update sources; otherwise, move them to 'may contain'."
+  },
+  {
+   "dish": "Mee Siam",
+   "kind": "unsupported",
+   "item": "dried shrimp in the gravy or chilli paste",
+   "quote": "",
+   "advice": "Verify if dried shrimp is a standard ingredient in local Mee Siam gravies or chilli pastes. If not universally used, consider moving it to 'mayContain' or adjusting the note to reflect regional variations."
+  },
+  {
+   "dish": "Pan Mee",
+   "kind": "unsupported",
+   "item": "anchovy broth and fried anchovies",
+   "quote": "",
+   "advice": "Verify whether anchovy broth is standard for Pan Mee or if alternative broths like pork bone are commonly used. Adjust the ingredient list or tag accordingly if anchovies are not always present."
+  },
+  {
+   "dish": "Kung Pao Chicken",
+   "kind": "unsupported",
+   "item": "soy sauce",
+   "quote": "",
+   "advice": "Verify traditional Kung Pao Chicken recipes for soy sauce usage and add it back with proper wheat and soy allergen tags if confirmed."
+  },
+  {
+   "dish": "Kung Pao Chicken",
+   "kind": "unsupported",
+   "item": "soy sauce",
+   "quote": "",
+   "advice": "Check standard preparation methods for soy sauce inclusion, as it is a fundamental component of the sauce and likely needs to be reinstated."
+  },
+  {
+   "dish": "Char Siu Bao",
+   "kind": "unsupported",
+   "item": "wheat bun",
+   "quote": "",
+   "advice": "Verify if the dough standardly contains wheat; since buns are made of wheat flour, this is standard and the claim should likely be retained."
+  },
+  {
+   "dish": "Butter Chicken",
+   "kind": "unsupported",
+   "item": "butter, cream and yoghurt",
+   "quote": "",
+   "advice": "Verify authentic recipes for butter chicken to confirm the use of butter, cream, and yoghurt, and update the source documentation or adjust the ingredients accordingly."
+  },
+  {
+   "dish": "Samosa",
+   "kind": "unsupported",
+   "item": "wheat pastry",
+   "quote": "",
+   "advice": "Verify if wheat pastry is standard for samosas in your database. Since samosas are defined by a wheat flour wrapper, this is likely correct and just needs explicit source backing or retention as standard."
+  },
+  {
+   "dish": "Murtabak",
+   "kind": "unsupported",
+   "item": "wheat dough",
+   "quote": "",
+   "advice": "Verify if the dough traditionally uses wheat flour. Since flatbread dough is almost universally wheat-based, we should likely keep wheat in the contains list while updating our internal source references."
+  },
+  {
+   "dish": "Cheeseburger",
+   "kind": "unsupported",
+   "item": "bun",
+   "quote": "",
+   "advice": "Verify whether the standard American cheeseburger recipe in our database includes a wheat bun. If buns are standard, retain it and document the source; otherwise, move it to 'may contain' or remove it."
+  },
+  {
+   "dish": "Spaghetti Carbonara",
+   "kind": "unsupported",
+   "item": "parmesan or cream",
+   "quote": "",
+   "advice": "Verify if parmesan and cream are standard in local recipes. If cream is common in Malaysia, update the description to reflect regional variations."
+  },
+  {
+   "dish": "Margherita Pizza",
+   "kind": "unsupported",
+   "item": "pizza crust",
+   "quote": "",
+   "advice": "Check the source data for the standard pizza crust ingredient. Since wheat is already mentioned in the description, update the structured data to correctly list wheat as a standard component."
+  },
+  {
+   "dish": "Pepperoni Pizza",
+   "kind": "unsupported",
+   "item": "pizza crust",
+   "quote": "",
+   "advice": "Verify the standard pizza crust recipe against regional supplier sources and confirm if wheat should be explicitly listed as a primary ingredient."
+  },
+  {
+   "dish": "Pepperoni Pizza",
+   "kind": "unsupported",
+   "item": "mozzarella",
+   "quote": "",
+   "advice": "Check standard recipe specifications to confirm mozzarella as a primary dairy component or if it varies by restaurant."
+  },
+  {
+   "dish": "Pepperoni Pizza",
+   "kind": "unsupported",
+   "item": "pepperoni (beef at halal chains)",
+   "quote": "",
+   "advice": "Review whether pepperoni type (beef vs pork) needs to be split into 'contains' and 'may contain' based on local halal certification standards."
+  },
+  {
+   "dish": "Cream of Mushroom Soup",
+   "kind": "unsupported",
+   "item": "flour thickener",
+   "quote": "",
+   "advice": "Verify if the standard recipe relies on flour as a thickener or uses alternatives like reduction or cornstarch. Adjust the 'contains' list or remove the flour claim based on authentic preparation methods."
+  },
+  {
+   "dish": "Salmon Sushi",
+   "kind": "unsupported",
+   "item": "soy sauce",
+   "quote": "",
+   "advice": "Verify whether soy sauce is considered a standard accompaniment for salmon sushi in this region. If the source lacks this mention, consider moving soy sauce to 'mayContain'."
+  },
+  {
+   "dish": "California Roll",
+   "kind": "unsupported",
+   "item": "crab stick (surimi) and fish roe",
+   "quote": "",
+   "advice": "Check regional Japanese restaurant recipes in Malaysia and Singapore to confirm if crab stick and fish roe are standard, and update the list or remove the claim accordingly."
+  },
+  {
+   "dish": "California Roll",
+   "kind": "unsupported",
+   "item": "mayonnaise",
+   "quote": "",
+   "advice": "Verify whether mayonnaise is typically used in California rolls locally; if not supported by sources, remove it from the usual ingredients list."
+  },
+  {
+   "dish": "Chicken Katsu Curry",
+   "kind": "unsupported",
+   "item": "egg wash",
+   "quote": "",
+   "advice": "Check the standard recipe sources to verify if an egg wash is consistently used in the breading process for chicken katsu. If egg is not reliably part of the standard preparation, remove it from the 'usually contains' list or move it to 'may contain'."
+  },
+  {
+   "dish": "Teriyaki Chicken Don",
+   "kind": "unsupported",
+   "item": "teriyaki sauce (soy sauce)",
+   "quote": "",
+   "advice": "Verify if the teriyaki sauce used in this standard recipe contains soy sauce. Since teriyaki sauce inherently contains soy sauce, the underlying tag and ingredient should be retained or corrected to specify soy sauce."
+  },
+  {
+   "dish": "Miso Soup",
+   "kind": "unsupported",
+   "item": "miso and tofu",
+   "quote": "",
+   "advice": "Verify if the claim 'usually contains miso and tofu' needs a source update, as miso and tofu are fundamental ingredients of traditional miso soup."
+  },
+  {
+   "dish": "Bibimbap",
+   "kind": "unsupported",
+   "item": "gochujang and soy sauce",
+   "quote": "",
+   "advice": "Check if the source supports soy sauce and gochujang as standard ingredients. If not, the mention of soy and wheat might need to be adjusted or removed since gochujang and soy sauce are typically required for authentic bibimbap."
+  },
+  {
+   "dish": "Japchae",
+   "kind": "unsupported",
+   "item": "sesame oil and seeds",
+   "quote": "",
+   "advice": "Check the recipe standards to confirm if sesame is a standard ingredient or if it should be moved to mayContain."
+  },
+  {
+   "dish": "Japchae",
+   "kind": "unsupported",
+   "item": "soy sauce",
+   "quote": "",
+   "advice": "Verify whether soy sauce is a standard base ingredient for seasoning japchae in local recipes."
+  },
+  {
+   "dish": "Pad Kra Pao",
+   "kind": "conflict",
+   "item": "fried egg on top",
+   "quote": "It is served with rice and optionally topped with fried eggs.",
+   "advice": "Check if the fried egg is standard or optional. If it is optional, change 'fried egg on top' to 'may contain: egg'."
+  },
+  {
+   "dish": "Pad Kra Pao",
+   "kind": "unsupported",
+   "item": "soy sauce",
+   "quote": "",
+   "advice": "Verify if soy sauce and wheat are used in the traditional stir-fry sauce. If not supported by reliable sources, remove soy sauce and wheat from the contains list."
+  },
+  {
+   "dish": "Pho",
+   "kind": "unsupported",
+   "item": "beef and beef broth",
+   "quote": "",
+   "advice": "Verify whether the standard recipe in Malaysia and Singapore typically uses beef and beef broth. If standard, document the local source or change the claim to reflect regional preparation."
+  },
+  {
+   "dish": "Chicken Shawarma",
+   "kind": "conflict",
+   "item": "yoghurt marinade or sauce",
+   "quote": "commonly served with tahina sauce instead of yogurt",
+   "advice": "Verify if yoghurt is used in the marinade or sauce for this recipe. If it is typically served with tahina sauce instead, consider moving dairy from 'may contain' to 'skip' or adjusting the note."
+  }
+ ],
+ "safety_problems": [],
+ "checks": {
+  "data check": {
+   "passed": true,
+   "tail": [
+    "  warn  burrito: has sources but not spot-checked yet (set \"verified\": true)",
+    "  warn  nachos: has sources but not spot-checked yet (set \"verified\": true)",
+    "0 errors, 108 warnings, 0/108 verified."
+   ]
+  },
+  "app tests": {
+   "passed": true,
+   "tail": [
+    "\u001b[2m      Tests \u001b[22m \u001b[1m\u001b[32m84 passed\u001b[39m\u001b[22m\u001b[90m (84)\u001b[39m",
+    "\u001b[2m   Start at \u001b[22m 14:48:29",
+    "\u001b[2m   Duration \u001b[22m 12.95s\u001b[2m (transform 426ms, setup 0ms, collect 5.85s, tests 13.53s, environment 10.84s, prepare 2.42s)\u001b[22m"
+   ]
+  }
+ }
+}
