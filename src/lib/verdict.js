@@ -1,5 +1,5 @@
 // The ONLY place that decides colours. Curated and AI dishes both pass through here.
-import { ALLERGENS, DIETS, HEALTH, TAGS, SUBTYPES, isSevere, byId, termsFor, textMentions, namedSubtypes } from './taxonomy.js';
+import { ALLERGENS, DIETS, MEAT, HEALTH, TAGS, SUBTYPES, isSevere, byId, termsFor, textMentions, namedSubtypes } from './taxonomy.js';
 
 export const RANK = { green: 0, amber: 1, red: 2 };
 export const VERDICT_UI = {
@@ -103,7 +103,10 @@ export function getVerdict(dish, profile) {
       reasons.push({ level: 'red', kind: 'diet', tag: hit.tag,
         text: `Not ${diet.label.toLowerCase()}: usually made with ${hit.item}.` });
     }
+    // Already red for "meat (type varies)": which meat it is adds nothing for this diet.
+    const meatRed = findIn(contains, diet.tags).some((h) => h.tag === 'meat');
     for (const hit of findIn(mayContain, diet.tags)) {
+      if (meatRed && MEAT.includes(hit.tag)) continue;
       reasons.push({ level: 'amber', kind: 'diet', tag: hit.tag,
         text: `May not be ${diet.label.toLowerCase()}: ${hit.item}. ${hit.note ?? ''}`.trim() });
       asks.push(tagAsk(hit.tag));

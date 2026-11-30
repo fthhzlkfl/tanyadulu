@@ -2,7 +2,7 @@
 
 *"Ask first."* Know what's in your food before you order.
 
-Check Malaysian and Singaporean dishes against your allergies, diet and health goals. You get a Green / Amber / Red card, the hidden ingredients to watch for, and a big-text question in Bahasa Melayu to show the vendor. See [SPEC.md](SPEC.md) for every design decision.
+Check Malaysian, Singaporean and international dishes against your allergies, diet and health goals. You get a Green / Amber / Red card, the hidden ingredients to watch for, and a big-text question in Bahasa Melayu to show the vendor. See [SPEC.md](SPEC.md) for every design decision.
 
 ## Run locally
 
@@ -11,7 +11,7 @@ npm install
 npm run dev            # http://localhost:5173
 ```
 
-The 30 curated dishes work without any backend. **"Check with AI" needs the Python backend running too.** After the one-time setup below, start both together with:
+The 108 curated dishes work without any backend. **"Check with AI" needs the Python backend running too.** After the one-time setup below, start both together with:
 
 ```bash
 npm run dev:full
@@ -31,7 +31,7 @@ Vite forwards `/api` requests to port 8000.
 ## Tests
 
 ```bash
-npm test               # 18 verdict-rule tests + 7 full user-flow tests
+npm test               # 82 tests: verdict rules, search, profiles and full user flows
 npm run check-data     # validates all 108 dishes (fields, tags, sources)
 ```
 
@@ -57,8 +57,8 @@ For each dish, the script prints Gemini's SUPPORTED / NOT SUPPORTED check of our
 ```
 src/lib/verdict.js      the only place colours are decided (getVerdict)
 src/lib/taxonomy.js     allergens, diets, health goals → ingredient tags, Malay phrases
-src/data/dishes.json    30 curated dishes
+src/data/dishes.json    108 curated dishes in 14 cuisines
 src/components/         Onboarding, Home (search/voice/AI), Result, VendorScreen, Settings
-api/index.py            FastAPI: POST /api/check-dish (Gemini + Google Search grounding)
+api/index.py            FastAPI: POST /api/check-dish (Gemini, JSON mode; no web sources on the free tier)
 scripts/                check-data.js, add_sources.py
 ```

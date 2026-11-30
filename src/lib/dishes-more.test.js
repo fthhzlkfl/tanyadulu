@@ -35,3 +35,35 @@ describe('expanded dish list', () => {
     expect(getVerdict(dish('mango-sticky-rice'), prof({ allergens: [{ id: 'wheat' }] })).color).toBe('green');
   });
 });
+
+describe('meat whose type varies', () => {
+  it.each(['hot-dog', 'tacos', 'burrito', 'nasi-briyani', 'murtabak', 'roti-john', 'ramen', 'banh-mi'])(
+    '%s is red for a vegetarian', (id) => {
+      expect(getVerdict(dish(id), prof({ diets: ['vegetarian'] })).color).toBe('red');
+    });
+
+  it('a hot dog is only amber for someone avoiding beef (it may be chicken)', () => {
+    expect(getVerdict(dish('hot-dog'), prof({ diets: ['no_beef'] })).color).toBe('amber');
+  });
+});
+
+describe('search drops weak matches', () => {
+  it.each([
+    ['kopi', []],
+    ['roti', ['Roti Canai', 'Roti John']],
+    ['nasi lmak', ['Nasi Lemak']],
+    ['briyani', ['Nasi Briyani']],
+  ])('"%s" suggests %j', (q, names) => {
+    expect(searchDishes(q).map((d) => d.name)).toEqual(names);
+  });
+
+  it('still forgives typos', () => {
+    expect(searchDishes('roti chanai')[0].name).toBe('Roti Canai');
+    expect(searchDishes('char kuey teow')[0].name).toBe('Char Kway Teow');
+  });
+});
+
+it('a vegetarian sees one meat reason for a hot dog, not one per sausage type', () => {
+  const reasons = getVerdict(dish('hot-dog'), prof({ diets: ['vegetarian'] })).reasons;
+  expect(reasons.filter((r) => r.kind === 'diet')).toHaveLength(1);
+});

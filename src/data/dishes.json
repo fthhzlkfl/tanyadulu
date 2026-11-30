@@ -1362,6 +1362,10 @@
     "description": "Spiced basmati rice cooked with ghee and meat, topped with fried onions and nuts.",
     "contains": [
       {
+        "tag": "meat",
+        "item": "chicken or mutton cooked with the rice"
+      },
+      {
         "tag": "dairy",
         "item": "ghee and yoghurt"
       }
@@ -1894,6 +1898,10 @@
     ],
     "description": "Baguette pan-fried with an egg and minced meat omelette, topped with mayonnaise and chilli sauce.",
     "contains": [
+      {
+        "tag": "meat",
+        "item": "minced meat or sardines in the omelette"
+      },
       {
         "tag": "wheat",
         "item": "baguette"
@@ -2992,6 +3000,10 @@
     "description": "Pan-fried folded flatbread stuffed with minced meat, egg and onion, served with curry.",
     "contains": [
       {
+        "tag": "meat",
+        "item": "minced meat filling (chicken, beef or mutton)"
+      },
+      {
         "tag": "wheat",
         "item": "wheat dough"
       },
@@ -3234,6 +3246,10 @@
     ],
     "description": "Grilled sausage in a soft wheat bun with mustard, ketchup and onions.",
     "contains": [
+      {
+        "tag": "meat",
+        "item": "sausage (pork, beef or chicken, depending on the stall)"
+      },
       {
         "tag": "wheat",
         "item": "bun"
@@ -4248,6 +4264,10 @@
     "description": "Wheat noodles in a rich broth with sliced meat, egg and spring onion.",
     "contains": [
       {
+        "tag": "meat",
+        "item": "meat or fish broth and sliced meat"
+      },
+      {
         "tag": "wheat",
         "item": "ramen noodles"
       },
@@ -5195,6 +5215,10 @@
     "description": "Crusty baguette with pâté, cold cuts, pickled vegetables, coriander and chilli.",
     "contains": [
       {
+        "tag": "meat",
+        "item": "pâté and cold cuts"
+      },
+      {
         "tag": "wheat",
         "item": "baguette"
       }
@@ -5456,7 +5480,12 @@
       "chicken tacos"
     ],
     "description": "Corn or wheat tortillas filled with seasoned meat, salsa, cheese and sour cream.",
-    "contains": [],
+    "contains": [
+      {
+        "tag": "meat",
+        "item": "meat filling (usually beef or chicken)"
+      }
+    ],
     "mayContain": [
       {
         "tag": "beef",
@@ -5507,6 +5536,10 @@
     ],
     "description": "Large wheat tortilla wrapped around rice, beans, meat, cheese and salsa.",
     "contains": [
+      {
+        "tag": "meat",
+        "item": "meat filling (usually beef or chicken)"
+      },
       {
         "tag": "wheat",
         "item": "flour tortilla"

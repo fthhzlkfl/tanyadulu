@@ -18,6 +18,7 @@ export const TAGS = {
   beef:      { label: 'beef',              ms: 'daging lembu' },
   chicken:   { label: 'chicken',           ms: 'ayam' },
   mutton:    { label: 'mutton / lamb',     ms: 'daging kambing' },
+  meat:      { label: 'meat (type varies)', ms: 'daging' },
 };
 export const TAG_IDS = Object.keys(TAGS);
 
@@ -42,7 +43,7 @@ export const SEVERITIES = [
 // "Not sure" (or not answered) is treated as severe.
 export const isSevere = (severity) => severity !== 'mild';
 
-const MEAT = ['pork', 'lard', 'beef', 'chicken', 'mutton', 'fish', 'shellfish', 'mollusc'];
+export const MEAT = ['meat', 'pork', 'lard', 'beef', 'chicken', 'mutton', 'fish', 'shellfish', 'mollusc'];
 export const DIETS = [
   { id: 'halal',      emoji: '☪️', label: 'Halal',       tags: ['pork', 'lard', 'alcohol'] },
   { id: 'no_beef',    emoji: '🐄', label: 'No beef',     tags: ['beef'] },

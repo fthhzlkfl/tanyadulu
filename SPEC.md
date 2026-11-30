@@ -8,7 +8,8 @@ A no-login web app that checks Malaysian and Singaporean dishes against saved di
 
 ## Data and AI
 - **Hybrid.** The curated database (`src/data/dishes.json`, 108 dishes across 14 cuisines: Malay, Chinese, Indian, Peranakan, Indonesian, Thai, Japanese, Korean, Vietnamese, Middle Eastern, Western, American, Mexican, desserts) is the main source. The first 30 have 2–3 recipe sources each; the 78 added on 19 Nov have one Wikipedia article each (two recipe sources for Sup Tulang and Chicken Chop). Pork, bacon and wine are listed as hidden ingredients where Malaysian outlets commonly sell halal versions. Dishes built on meats the app cannot tag (e.g. duck, turkey) are left out so vegetarian checks stay correct. Gemini is a lower-confidence fallback that runs only when the user taps "Check with AI".
-- Curated entries were drafted, then sources were added with Gemini + Google Search grounding (`scripts/add_sources.py`). A person spot-checks every Red and Amber claim against the cited sources and sets `"verified": true`.
+- Curated entries were drafted, then a person found sources for each dish (recipe sites and Wikipedia, listed in `SOURCES-CHECKLIST.md`). A person spot-checks every Red and Amber claim against the cited sources and sets `"verified": true`. Google Search grounding (`scripts/add_sources.py`) is not on Gemini's free tier, so the live AI check gives no web sources.
+- Some dishes always contain meat but the type varies by stall (hot dog, tacos, burrito, briyani, murtabak, roti john, ramen, banh mi). They carry a `meat` tag so vegetarians get Red, while the specific meats stay as may-contain (someone avoiding beef gets Amber).
 - The AI returns **ingredient data in the dish format, never a verdict**. Only the dish name is sent to it, never the user's profile.
 - The core flow (curated dishes) has no external dependency. If the AI fails, the app shows a friendly "Ask the vendor" card.
 
@@ -137,7 +138,7 @@ Time horizons: **5 seconds** = the signboard word. **5 minutes** = a whole order
 - `GEMINI_API_KEY` (and an optional `GEMINI_MODEL`) are stored in Vercel's environment variables.
 
 ## Testing
-- Vitest: 19 rule tests in `src/lib/verdict.test.js` and 10 user-flow tests in `src/App.test.jsx` (focus, vendor question order, AI loading).
+- Vitest: 82 tests in 9 files: verdict rules (`verdict.test.js`), typed allergies and clarifications, the expanded dish list and search cut-off (`dishes-more.test.js`), and user-flow tests (`App.test.jsx`, `Profile.test.jsx`, `Browse.test.jsx` and others) covering focus, vendor question order and AI loading.
 - `npm run check-data`: validates every dish (fields, tags, health levels, sources).
 - Manual test on a real phone over mobile data before submitting.
 
