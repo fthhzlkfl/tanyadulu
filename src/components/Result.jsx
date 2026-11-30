@@ -62,6 +62,9 @@ function alternatives(dish, profiles) {
 /** The dish's usual and possible ingredients, with the allergen / diet group each belongs to. */
 function Ingredients({ dish }) {
   const tag = (t) => TAGS[t]?.label ?? t;
+  // Skip the group label when it only repeats the item ("chicken  chicken").
+  const tagName = (x) => (tag(x.tag).toLowerCase() === x.item.trim().toLowerCase()
+    ? null : <span className="tagname">{tag(x.tag)}</span>);
   const contains = dish.contains ?? [];
   const may = dish.mayContain ?? [];
   if (!contains.length && !may.length) {
@@ -72,14 +75,14 @@ function Ingredients({ dish }) {
       {contains.length > 0 && (
         <>
           <h3>Usually in it</h3>
-          <ul>{contains.map((x, i) => <li key={i}><span>{x.item}</span> <span className="tagname">{tag(x.tag)}</span></li>)}</ul>
+          <ul>{contains.map((x, i) => <li key={i}><span>{x.item}</span> {tagName(x)}</li>)}</ul>
         </>
       )}
       {may.length > 0 && (
         <>
           <h3>Sometimes hidden in it</h3>
           <ul>{may.map((x, i) => (
-            <li key={i}><span>{x.item}</span> <span className="tagname">{tag(x.tag)}</span>{x.note && <p className="muted">{x.note}</p>}</li>
+            <li key={i}><span>{x.item}</span> {tagName(x)}{x.note && <p className="muted">{x.note}</p>}</li>
           ))}</ul>
         </>
       )}

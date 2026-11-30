@@ -103,8 +103,8 @@ export function getVerdict(dish, profile) {
       reasons.push({ level: 'red', kind: 'diet', tag: hit.tag,
         text: `Not ${diet.label.toLowerCase()}: usually made with ${hit.item}.` });
     }
-    // Already red for "meat (type varies)": which meat it is adds nothing for this diet.
-    const meatRed = findIn(contains, diet.tags).some((h) => h.tag === 'meat');
+    // Already red for one meat: listing the other meats it might be adds nothing.
+    const meatRed = findIn(contains, diet.tags).some((h) => MEAT.includes(h.tag));
     for (const hit of findIn(mayContain, diet.tags)) {
       if (meatRed && MEAT.includes(hit.tag)) continue;
       reasons.push({ level: 'amber', kind: 'diet', tag: hit.tag,

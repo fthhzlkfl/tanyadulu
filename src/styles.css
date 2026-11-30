@@ -62,7 +62,8 @@ p { margin: 0; }
   font-family: var(--display); font-stretch: 75%; font-weight: 900; font-size: 1.75rem; text-transform: uppercase;
   display: flex; align-items: baseline; gap: 0.55rem;
 }
-.tagline { font-family: var(--body); font-weight: 400; font-size: 0.95rem; text-transform: none; color: var(--ink-2); }
+.tagline { font-family: var(--body); font-weight: 400; font-size: 0.95rem; text-transform: none; color: var(--ink-2); white-space: nowrap; }
+@media (max-width: 380px) { .tagline { display: none; } }
 .topbar-actions { display: flex; }
 .icon-btn { display: inline-grid; place-items: center; min-width: var(--tap); min-height: var(--tap); border: 0; background: none; color: var(--ink); }
 

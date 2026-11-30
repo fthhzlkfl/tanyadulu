@@ -67,3 +67,8 @@ it('a vegetarian sees one meat reason for a hot dog, not one per sausage type', 
   const reasons = getVerdict(dish('hot-dog'), prof({ diets: ['vegetarian'] })).reasons;
   expect(reasons.filter((r) => r.kind === 'diet')).toHaveLength(1);
 });
+
+it('a vegetarian sees one reason for satay, not chicken plus beef plus mutton', () => {
+  const reasons = getVerdict(dish('satay'), prof({ diets: ['vegetarian'] })).reasons;
+  expect(reasons.filter((r) => r.kind === 'diet').map((r) => r.level)).toEqual(['red']);
+});
