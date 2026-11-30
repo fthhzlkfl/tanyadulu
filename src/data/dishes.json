@@ -122,6 +122,14 @@
       {
         "tag": "chicken",
         "item": "chicken skewers"
+      },
+      {
+        "tag": "wheat",
+        "item": "soy sauce"
+      },
+      {
+        "tag": "soy",
+        "item": "soy sauce"
       }
     ],
     "mayContain": [
@@ -139,6 +147,11 @@
         "tag": "shellfish",
         "item": "belacan (shrimp paste)",
         "note": "Some peanut sauce recipes add belacan."
+      },
+      {
+        "tag": "fish",
+        "item": "fish sauce",
+        "note": "Some cooks use fish sauce in the marinade."
       }
     ],
     "health": {
@@ -449,6 +462,11 @@
         "tag": "soy",
         "item": "kicap (soy sauce)",
         "note": "Some stalls season with soy sauce."
+      },
+      {
+        "tag": "chicken",
+        "item": "chicken",
+        "note": "Some variations of this dish include pieces of chicken."
       }
     ],
     "health": {
@@ -491,6 +509,14 @@
       {
         "tag": "shellfish",
         "item": "heh ko (prawn paste) in the sauce"
+      },
+      {
+        "tag": "wheat",
+        "item": "you tiao"
+      },
+      {
+        "tag": "soy",
+        "item": "beancurd puffs"
       }
     ],
     "mayContain": [],
@@ -547,6 +573,10 @@
       {
         "tag": "wheat",
         "item": "soy sauce"
+      },
+      {
+        "tag": "fish",
+        "item": "fish sauce"
       }
     ],
     "mayContain": [
@@ -719,6 +749,10 @@
       {
         "tag": "soy",
         "item": "soy sauce"
+      },
+      {
+        "tag": "fish",
+        "item": "anchovy broth"
       }
     ],
     "mayContain": [
@@ -804,6 +838,11 @@
         "tag": "egg",
         "item": "egg",
         "note": "Singapore style is fried with egg."
+      },
+      {
+        "tag": "fish",
+        "item": "anchovies powder",
+        "note": "Some hawkers use anchovies powder to enhance the umami broth flavor."
       }
     ],
     "health": {
@@ -854,6 +893,14 @@
       {
         "tag": "wheat",
         "item": "soy sauce glaze"
+      },
+      {
+        "tag": "shellfish",
+        "item": "oyster sauce"
+      },
+      {
+        "tag": "mollusc",
+        "item": "oyster sauce"
       }
     ],
     "mayContain": [
@@ -907,6 +954,10 @@
       {
         "tag": "fish",
         "item": "fish paste stuffing"
+      },
+      {
+        "tag": "mollusc",
+        "item": "oyster sauce"
       }
     ],
     "mayContain": [
@@ -929,6 +980,11 @@
         "tag": "sesame",
         "item": "sesame sauce or seeds",
         "note": "Often sprinkled on the dry version."
+      },
+      {
+        "tag": "peanut",
+        "item": "peanut oil",
+        "note": "Some recipes use peanut oil for frying the tofu or vegetables."
       }
     ],
     "health": {
@@ -996,6 +1052,11 @@
         "tag": "lard",
         "item": "lard in the braised filling",
         "note": "Some traditional recipes use lard."
+      },
+      {
+        "tag": "mollusc",
+        "item": "crab meat",
+        "note": "Some hawkers add crab meat to enrich the filling of the popiah."
       }
     ],
     "health": {
@@ -1116,6 +1177,11 @@
         "tag": "peanut",
         "item": "peanut butter in the sweet sauce",
         "note": "Some Penang-style sauces are thickened with peanut butter."
+      },
+      {
+        "tag": "fish",
+        "item": "fish cakes and fish balls",
+        "note": "Kuala Lumpur style versions often include sliced fish cakes and fish balls."
       }
     ],
     "health": {
@@ -1466,6 +1532,10 @@
       {
         "tag": "soy",
         "item": "tofu puffs"
+      },
+      {
+        "tag": "tree_nut",
+        "item": "candlenuts"
       }
     ],
     "mayContain": [
@@ -1758,6 +1828,10 @@
       {
         "tag": "chicken",
         "item": "chicken"
+      },
+      {
+        "tag": "tree_nut",
+        "item": "candlenut"
       }
     ],
     "mayContain": [
@@ -1804,6 +1878,10 @@
       {
         "tag": "fish",
         "item": "fish or stingray"
+      },
+      {
+        "tag": "tree_nut",
+        "item": "candlenut"
       }
     ],
     "mayContain": [
@@ -1821,6 +1899,11 @@
         "tag": "wheat",
         "item": "kicap (soy sauce) in the marinade or dip",
         "note": "Soy sauce usually contains wheat."
+      },
+      {
+        "tag": "dairy",
+        "item": "margarine",
+        "note": "Some hawkers brush margarine on the fish for extra richness."
       }
     ],
     "health": {
@@ -1853,6 +1936,10 @@
       {
         "tag": "egg",
         "item": "boiled egg"
+      },
+      {
+        "tag": "fish",
+        "item": "anchovies"
       }
     ],
     "mayContain": [
@@ -1870,6 +1957,21 @@
         "tag": "peanut",
         "item": "serunding or peanut sauce",
         "note": "Some versions add it."
+      },
+      {
+        "tag": "mollusc",
+        "item": "dried cuttlefish",
+        "note": "Some versions feature a spicy dried cuttlefish sambal topping."
+      },
+      {
+        "tag": "beef",
+        "item": "beef liver",
+        "note": "Some local stalls serve lontong with sambal goreng containing beef liver."
+      },
+      {
+        "tag": "chicken",
+        "item": "chicken",
+        "note": "Lontong dry or opor variations may be served with chicken."
       }
     ],
     "health": {
@@ -1931,6 +2033,11 @@
         "tag": "dairy",
         "item": "butter or cheese",
         "note": "Some stalls add cheese or butter."
+      },
+      {
+        "tag": "mutton",
+        "item": "minced lamb",
+        "note": "Some vendors use minced lamb as the meat filling instead of beef or chicken."
       }
     ],
     "health": {
@@ -2012,6 +2119,11 @@
         "tag": "shellfish",
         "item": "terasi (shrimp paste) in the sambal",
         "note": "Indonesian sambal usually contains shrimp paste."
+      },
+      {
+        "tag": "fish",
+        "item": "anchovies",
+        "note": "Some sambal recipes include anchovies or anchovy paste."
       }
     ],
     "health": {
@@ -2198,6 +2310,10 @@
       {
         "tag": "wheat",
         "item": "wheat wrapper"
+      },
+      {
+        "tag": "chicken",
+        "item": "chicken stock"
       }
     ],
     "mayContain": [
@@ -2220,6 +2336,11 @@
         "tag": "sesame",
         "item": "sesame oil",
         "note": "Often in the filling."
+      },
+      {
+        "tag": "alcohol",
+        "item": "Chinese rice wine",
+        "note": "Some recipes use Shaoxing rice wine in the pork marinade."
       }
     ],
     "health": {
@@ -2507,6 +2628,10 @@
       {
         "tag": "wheat",
         "item": "flour batter"
+      },
+      {
+        "tag": "soy",
+        "item": "soy sauce"
       }
     ],
     "mayContain": [
@@ -2514,6 +2639,11 @@
         "tag": "egg",
         "item": "egg in the batter",
         "note": "Often used."
+      },
+      {
+        "tag": "alcohol",
+        "item": "rice wine",
+        "note": "Some recipes include rice wine in the meat marinade."
       }
     ],
     "health": {
@@ -2682,6 +2812,11 @@
         "tag": "dairy",
         "item": "milk in the dough",
         "note": "Some bakeries add milk."
+      },
+      {
+        "tag": "egg",
+        "item": "egg",
+        "note": "Some variations are brushed with an egg wash before cooking."
       }
     ],
     "health": {
@@ -2968,6 +3103,31 @@
         "tag": "dairy",
         "item": "ghee in the pastry",
         "note": "Some pastry uses ghee."
+      },
+      {
+        "tag": "peanut",
+        "item": "peanuts",
+        "note": "Some traditional recipes include diced peanuts in the spiced potato filling."
+      },
+      {
+        "tag": "tree_nut",
+        "item": "nuts",
+        "note": "Certain rich or festive fillings may contain almonds, pistachios, and walnuts."
+      },
+      {
+        "tag": "fish",
+        "item": "fish",
+        "note": "Unconventional variants exist that use fish fillings like tuna."
+      },
+      {
+        "tag": "pork",
+        "item": "pork",
+        "note": "Non-halal variants may occasionally use minced pork in the meat filling."
+      },
+      {
+        "tag": "beef",
+        "item": "beef",
+        "note": "Some meat samosas are prepared using minced beef instead of mutton or chicken."
       }
     ],
     "health": {
@@ -3110,6 +3270,21 @@
         "tag": "shellfish",
         "item": "prawn on top",
         "note": "Prawn vadai (udang) has a whole prawn pressed on top."
+      },
+      {
+        "tag": "dairy",
+        "item": "yogurt",
+        "note": "Some variations are served garnished with yogurt."
+      },
+      {
+        "tag": "wheat",
+        "item": "wheat",
+        "note": "Certain regional recipes incorporate wheat flour in the batter."
+      },
+      {
+        "tag": "meat",
+        "item": "minced meat",
+        "note": "Keema vada variants are prepared using minced meat."
       }
     ],
     "health": {
@@ -3217,6 +3392,21 @@
         "tag": "dairy",
         "item": "buttermilk marinade",
         "note": "Southern-style recipes use buttermilk."
+      },
+      {
+        "tag": "peanut",
+        "item": "peanut oil",
+        "note": "Peanut oil is sometimes used as the frying oil."
+      },
+      {
+        "tag": "soy",
+        "item": "soybean oil",
+        "note": "Soybean oil is frequently used for deep-frying."
+      },
+      {
+        "tag": "lard",
+        "item": "lard",
+        "note": "Traditional recipes may use lard for frying."
       }
     ],
     "health": {
@@ -3484,6 +3674,21 @@
         "tag": "dairy",
         "item": "milk in the batter",
         "note": "Some batters use milk."
+      },
+      {
+        "tag": "peanut",
+        "item": "peanut oil",
+        "note": "Some food stalls or restaurants may use peanut oil for deep-frying."
+      },
+      {
+        "tag": "lard",
+        "item": "lard",
+        "note": "Traditional recipes in some regions may use lard for frying."
+      },
+      {
+        "tag": "beef",
+        "item": "beef dripping",
+        "note": "Traditional British recipes sometimes use beef dripping for frying."
       }
     ],
     "health": {
@@ -3590,6 +3795,11 @@
         "tag": "dairy",
         "item": "parmesan or milk",
         "note": "Often topped with cheese."
+      },
+      {
+        "tag": "egg",
+        "item": "eggs",
+        "note": "Some traditional pasta variants or fresh pasta may use eggs."
       }
     ],
     "health": {
@@ -4066,6 +4276,10 @@
       {
         "tag": "wheat",
         "item": "breading"
+      },
+      {
+        "tag": "dairy",
+        "item": "milk powder"
       }
     ],
     "mayContain": [
@@ -4177,6 +4391,16 @@
         "tag": "alcohol",
         "item": "mirin in the rice seasoning",
         "note": "Sushi rice is sometimes seasoned with mirin."
+      },
+      {
+        "tag": "shellfish",
+        "item": "imitation crab meat",
+        "note": "Some sushi rolls include imitation crab meat made from fish and shellfish."
+      },
+      {
+        "tag": "mollusc",
+        "item": "squid",
+        "note": "Assorted sushi platters may occasionally feature squid alongside salmon."
       }
     ],
     "health": {
@@ -4305,6 +4529,21 @@
         "tag": "fish",
         "item": "dashi or bonito flakes",
         "note": "Dashi stock is made from fish."
+      },
+      {
+        "tag": "dairy",
+        "item": "butter",
+        "note": "Some shops add butter, often paired with corn, to enrich the broth."
+      },
+      {
+        "tag": "lard",
+        "item": "lard",
+        "note": "Some preparations use lard or tonkotsu-based fats for richer flavor."
+      },
+      {
+        "tag": "beef",
+        "item": "beef",
+        "note": "Some shops serve sliced beef as an alternative to the usual pork chashu."
       }
     ],
     "health": {
@@ -4473,6 +4712,16 @@
         "tag": "alcohol",
         "item": "mirin in the dipping sauce",
         "note": "Usually added."
+      },
+      {
+        "tag": "mollusc",
+        "item": "squid",
+        "note": "Some variations of tempura may include squid alongside other ingredients."
+      },
+      {
+        "tag": "sesame",
+        "item": "sesame oil",
+        "note": "Traditional specialty shops may cook tempura using sesame oil."
       }
     ],
     "health": {
@@ -4677,6 +4926,16 @@
         "tag": "soy",
         "item": "soy sauce",
         "note": "Often added."
+      },
+      {
+        "tag": "beef",
+        "item": "beef",
+        "note": "Some variations of this dish are cooked with beef instead of pork."
+      },
+      {
+        "tag": "chicken",
+        "item": "chicken",
+        "note": "Some variations of this dish are prepared with chicken."
       }
     ],
     "health": {
@@ -4834,6 +5093,11 @@
         "tag": "egg",
         "item": "egg strips",
         "note": "Often added."
+      },
+      {
+        "tag": "pork",
+        "item": "pork",
+        "note": "Some traditional recipes use pork instead of or alongside beef."
       }
     ],
     "health": {
@@ -4884,6 +5148,16 @@
         "tag": "soy",
         "item": "tofu",
         "note": "Usually added."
+      },
+      {
+        "tag": "mollusc",
+        "item": "squid",
+        "note": "Pad Thai is sometimes prepared with added squid."
+      },
+      {
+        "tag": "meat",
+        "item": "meat",
+        "note": "Variations of Pad Thai may include meat like chicken or pork."
       }
     ],
     "health": {
@@ -4935,6 +5209,16 @@
         "tag": "mollusc",
         "item": "squid",
         "note": "Seafood versions add squid."
+      },
+      {
+        "tag": "pork",
+        "item": "pork",
+        "note": "Some local variations may include minced pork in the broth."
+      },
+      {
+        "tag": "chicken",
+        "item": "chicken",
+        "note": "Some recipe variants use chicken stock or meat as an addition."
       }
     ],
     "health": {
@@ -5184,6 +5468,11 @@
         "tag": "chicken",
         "item": "chicken (pho ga)",
         "note": "The chicken version replaces beef."
+      },
+      {
+        "tag": "egg",
+        "item": "poached chicken egg",
+        "note": "Poached chicken egg is sometimes served in a separate bowl."
       }
     ],
     "health": {
@@ -5506,6 +5795,31 @@
         "tag": "dairy",
         "item": "cheese and sour cream",
         "note": "Usually added."
+      },
+      {
+        "tag": "shellfish",
+        "item": "shrimp",
+        "note": "Some variations use grilled or fried shrimp as a filling."
+      },
+      {
+        "tag": "fish",
+        "item": "fish",
+        "note": "Traditional or coastal varieties may be filled with fish."
+      },
+      {
+        "tag": "egg",
+        "item": "eggs",
+        "note": "Breakfast tacos or certain fillings may include eggs."
+      },
+      {
+        "tag": "pork",
+        "item": "pork",
+        "note": "Pork is commonly used as a meat filling in authentic tacos."
+      },
+      {
+        "tag": "mutton",
+        "item": "goat",
+        "note": "Certain traditional recipes use goat meat as a filling."
       }
     ],
     "health": {
@@ -5560,6 +5874,11 @@
         "tag": "chicken",
         "item": "chicken",
         "note": "A common filling."
+      },
+      {
+        "tag": "pork",
+        "item": "pork",
+        "note": "Some variations of this dish use pork as the meat filling."
       }
     ],
     "health": {
@@ -5599,6 +5918,11 @@
         "tag": "beef",
         "item": "minced beef",
         "note": "Loaded nachos add beef."
+      },
+      {
+        "tag": "chicken",
+        "item": "chicken",
+        "note": "Some variations of this dish are prepared with grilled chicken."
       }
     ],
     "health": {
