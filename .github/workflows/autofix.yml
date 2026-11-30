@@ -1,0 +1,80 @@
+# AutoFix: after each AutoVerify run, drafts fixes for the flagged dishes with AI, checks them
+# against the safety rules, the data validator and the app's tests, and opens a pull request.
+# A person reviews the evidence and merges; Vercel then redeploys the app.
+name: AutoFix
+
+on:
+  workflow_run:
+    workflows: [AutoVerify]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: autofix
+  cancel-in-progress: false
+
+jobs:
+  fix:
+    # Only after a successful AutoVerify run (or a manual start).
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install
+        run: |
+          pip install -r requirements.txt -r requirements-dev.txt
+          npm ci
+
+      - name: Unit tests
+        run: python -m pytest tests -q
+
+      - uses: actions/cache@v4
+        with:
+          path: .autoverify-cache
+          key: autoverify-${{ github.run_id }}
+          restore-keys: autoverify-
+
+      - name: Draft and check fixes
+        id: fix
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python -m autofix.run --apply
+          if git diff --quiet -- src/data/dishes.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Open the pull request
+        if: steps.fix.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          branch="autofix/$(date -u +%Y-%m-%d)-${{ github.run_number }}"
+          git config user.name "autofix-bot"
+          git config user.email "autofix-bot@users.noreply.github.com"
+          git switch -c "$branch"
+          git add src/data/dishes.json reports/autofix.json reports/autofix-pr.md
+          git commit -m "fix(data): AutoFix additions from the latest AutoVerify run"
+          git push -u origin "$branch"
+          gh pr create --base main --head "$branch" \
+            --title "AutoFix: data fixes from AutoVerify ($(date -u +%Y-%m-%d))" \
+            --body-file reports/autofix-pr.md

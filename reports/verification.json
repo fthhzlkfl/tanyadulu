@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30 04:03 UTC",
- "seconds": 693,
+ "generated_at": "2026-11-30 06:39 UTC",
+ "seconds": 669,
  "stats": {
-  "ai_calls": 108,
-  "cached": 0,
+  "ai_calls": 105,
+  "cached": 3,
   "errors": 0
  },
  "results": [
@@ -96,7 +96,7 @@
      "tag": "beef",
      "item": "beef",
      "verdict": "supported",
-     "quote": "1 kg Beef chunks"
+     "quote": "1 kg  Beef chunks"
     },
     {
      "id": 2,
@@ -136,7 +136,7 @@
      "tag": "peanut",
      "item": "peanut sauce (kuah kacang)",
      "verdict": "supported",
-     "quote": "Malaysian peanut sauce has more herbs like coriander, ginger, galangal, and lemongrass"
+     "quote": "peanut sauce"
     },
     {
      "id": 2,
@@ -144,7 +144,7 @@
      "tag": "chicken",
      "item": "chicken skewers",
      "verdict": "supported",
-     "quote": "Cut the chicken breast into small bite-sized pieces"
+     "quote": "chicken satay"
     },
     {
      "id": 3,
@@ -152,7 +152,7 @@
      "tag": "beef",
      "item": "beef or mutton skewers",
      "verdict": "supported",
-     "quote": "satay or sate refers to grilled skewers of meat, which can be beef, chicken, pork, or seafood."
+     "quote": "beef, chicken, pork, or seafood"
     },
     {
      "id": 4,
@@ -175,7 +175,17 @@
     {
      "tag": "fish",
      "item": "fish sauce",
-     "quote": "1 tablespoon fish sauce"
+     "quote": "fish sauce"
+    },
+    {
+     "tag": "wheat",
+     "item": "soy sauce",
+     "quote": "soy sauce"
+    },
+    {
+     "tag": "soy",
+     "item": "soy sauce",
+     "quote": "soy sauce"
     }
    ],
    "invented_quotes": 0,
@@ -206,7 +216,7 @@
      "tag": "wheat",
      "item": "yellow noodles",
      "verdict": "supported",
-     "quote": "500 g fresh egg noodles (mee kuning)"
+     "quote": "The noodles used in mee rebus are fresh yellow wheat noodles."
     },
     {
      "id": 2,
@@ -238,7 +248,7 @@
      "tag": "peanut",
      "item": "ground peanuts",
      "verdict": "supported",
-     "quote": "60 g raw peanuts (kacang tanah)"
+     "quote": "60 g raw peanuts (kacang tanah) or 2 flat tablespoons smooth peanut butter"
     },
     {
      "id": 6,
@@ -278,7 +288,7 @@
      "tag": "fish",
      "item": "mackerel broth",
      "verdict": "supported",
-     "quote": "Asam Laksa is a hot and sour fish-based gravy"
+     "quote": "indian mackerel/wold herring"
     },
     {
      "id": 2,
@@ -286,12 +296,18 @@
      "tag": "shellfish",
      "item": "heh ko (thick prawn paste) on top",
      "verdict": "supported",
-     "quote": "It is very often that Asam Lasak is topped off with ‘petis udang’ or ‘he-ko’ (蝦粟), which is a very thick sweet prawn/ shrimp paste"
+     "quote": "5 tbsp thick prawn paste"
     }
    ],
-   "missing": [],
+   "missing": [
+    {
+     "tag": "meat",
+     "item": "indian mackerel/wold herring",
+     "quote": "600g indian mackerel/wold herring"
+    }
+   ],
    "invented_quotes": 0,
-   "status": "supported"
+   "status": "possible_gap"
   },
   {
    "id": "nasi-kerabu",
@@ -318,7 +334,7 @@
      "tag": "fish",
      "item": "fish floss and budu (fermented fish sauce)",
      "verdict": "supported",
-     "quote": "Budu is used in the sweet and spicy coconut sauce for Nasi Kerabu. It's a fermented fish sauce made with anchovies."
+     "quote": "Budu is used in the sweet and spicy coconut sauce for Nasi Kerabu. It's a fermented fish sauce"
     },
     {
      "id": 2,
@@ -382,7 +398,7 @@
      "tag": "chicken",
      "item": "chicken",
      "verdict": "supported",
-     "quote": "Pieces of chicken are braised in aromatic spices, herbs, and tomato-based spicy sauce."
+     "quote": "Pieces of chicken are braised in aromatic spices"
     }
    ],
    "missing": [],
@@ -501,7 +517,12 @@
     {
      "tag": "chicken",
      "item": "chicken",
-     "quote": "chicken"
+     "quote": "chicken meat"
+    },
+    {
+     "tag": "meat",
+     "item": "chicken meat",
+     "quote": "chicken meat"
     }
    ],
    "invented_quotes": 0,
@@ -540,7 +561,7 @@
      "tag": "shellfish",
      "item": "heh ko (prawn paste) in the sauce",
      "verdict": "supported",
-     "quote": "3 tbsp prawn paste (hae kor)"
+     "quote": "prawn paste (hae kor)"
     }
    ],
    "missing": [],
@@ -744,7 +765,7 @@
      "tag": "wheat",
      "item": "soy sauce and you tiao (fried dough)",
      "verdict": "supported",
-     "quote": "5 sticks youtiao (fried Chinese bread sticks), to serve"
+     "quote": "5 sticks youtiao (fried Chinese bread sticks)"
     },
     {
      "id": 4,
@@ -755,15 +776,9 @@
      "quote": ""
     }
    ],
-   "missing": [
-    {
-     "tag": "sesame",
-     "item": "sesame oil",
-     "quote": "sesame oil"
-    }
-   ],
+   "missing": [],
    "invented_quotes": 0,
-   "status": "possible_gap"
+   "status": "supported"
   },
   {
    "id": "wonton-mee",
@@ -805,8 +820,8 @@
      "kind": "contains",
      "tag": "pork",
      "item": "char siu and pork wontons",
-     "verdict": "supported",
-     "quote": "Pork & Shrimp Wonton"
+     "verdict": "not_mentioned",
+     "quote": ""
     },
     {
      "id": 4,
@@ -830,7 +845,7 @@
      "tag": "lard",
      "item": "lard oil in the sauce",
      "verdict": "supported",
-     "quote": "pork lard oil"
+     "quote": "Pork Lard Oil"
     },
     {
      "id": 7,
@@ -844,11 +859,11 @@
    "missing": [
     {
      "tag": "fish",
-     "item": "anchovy broth",
+     "item": "Anchovy Broth",
      "quote": "Anchovy Broth"
     }
    ],
-   "invented_quotes": 0,
+   "invented_quotes": 1,
    "status": "possible_gap"
   },
   {
@@ -928,7 +943,7 @@
      "kind": "may contain",
      "tag": "egg",
      "item": "egg",
-     "verdict": "contradicted",
+     "verdict": "supported",
      "quote": "since they don't contain eggs"
     }
    ],
@@ -940,7 +955,7 @@
     }
    ],
    "invented_quotes": 0,
-   "status": "conflict"
+   "status": "possible_gap"
   },
   {
    "id": "char-siu-rice",
@@ -967,7 +982,7 @@
      "tag": "pork",
      "item": "barbecued pork",
      "verdict": "supported",
-     "quote": "pork shoulder"
+     "quote": "pork shoulder (or pork loin)"
     },
     {
      "id": 2,
@@ -982,8 +997,8 @@
      "kind": "contains",
      "tag": "wheat",
      "item": "soy sauce glaze",
-     "verdict": "supported",
-     "quote": "soy sauce"
+     "verdict": "not_mentioned",
+     "quote": ""
     },
     {
      "id": 4,
@@ -1037,7 +1052,7 @@
      "tag": "soy",
      "item": "tofu",
      "verdict": "supported",
-     "quote": "Yong tau foo is a Chinese cuisine that has become one of Malaysia’s most famous street foods. It is a Hakka Chinese food, and the word in Chinese 酿豆腐 means stuffed tofu."
+     "quote": "酿豆腐 means stuffed tofu"
     },
     {
      "id": 2,
@@ -1045,7 +1060,7 @@
      "tag": "fish",
      "item": "fish paste stuffing",
      "verdict": "supported",
-     "quote": "Most of the stuffings for yong tau foo (also spelled as yong tau fu) are made with minced pork, fish paste, or a combination."
+     "quote": "fish paste"
     },
     {
      "id": 3,
@@ -1053,7 +1068,7 @@
      "tag": "pork",
      "item": "pork in the stuffing",
      "verdict": "supported",
-     "quote": "Most of the stuffings for yong tau foo (also spelled as yong tau fu) are made with minced pork, fish paste, or a combination."
+     "quote": "minced pork"
     },
     {
      "id": 4,
@@ -1069,7 +1084,7 @@
      "tag": "wheat",
      "item": "hoisin sauce or noodles",
      "verdict": "supported",
-     "quote": "You can explore adding Vietnamese fish sauce , Hoisin sauce , and sesame oil to change the taste."
+     "quote": "Hoisin sauce"
     },
     {
      "id": 6,
@@ -1077,7 +1092,7 @@
      "tag": "sesame",
      "item": "sesame sauce or seeds",
      "verdict": "supported",
-     "quote": "You can explore adding Vietnamese fish sauce , Hoisin sauce , and sesame oil to change the taste."
+     "quote": "sesame oil"
     }
    ],
    "missing": [
@@ -1089,7 +1104,7 @@
     {
      "tag": "mollusc",
      "item": "oyster sauce",
-     "quote": "Add half a cup of water, followed by light soy sauce, oyster sauce, taucu, sugar, and ground white pepper."
+     "quote": "light soy sauce, oyster sauce, taucu"
     }
    ],
    "invented_quotes": 0,
@@ -1120,7 +1135,7 @@
      "tag": "wheat",
      "item": "wheat wrapper",
      "verdict": "supported",
-     "quote": "wheat flour skin, similar to a crepe or pancake, which is used to wrap the fillings"
+     "quote": "soft, thin wheat flour skin"
     },
     {
      "id": 2,
@@ -1128,23 +1143,23 @@
      "tag": "peanut",
      "item": "crushed peanuts",
      "verdict": "supported",
-     "quote": "sprinkle with some crush peanuts"
+     "quote": "chopped peanuts"
     },
     {
      "id": 3,
      "kind": "contains",
      "tag": "egg",
      "item": "shredded omelette",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "scrambled eggs"
     },
     {
      "id": 4,
      "kind": "contains",
      "tag": "soy",
      "item": "sweet sauce",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "Hoisin sauce"
     },
     {
      "id": 5,
@@ -1152,7 +1167,7 @@
      "tag": "shellfish",
      "item": "prawns or dried shrimp",
      "verdict": "supported",
-     "quote": "shrimp"
+     "quote": "you can also use shrimp"
     },
     {
      "id": 6,
@@ -1160,7 +1175,7 @@
      "tag": "pork",
      "item": "Chinese sausage or pork",
      "verdict": "supported",
-     "quote": "pork"
+     "quote": "commonly pork"
     },
     {
      "id": 7,
@@ -1172,8 +1187,8 @@
     }
    ],
    "missing": [],
-   "invented_quotes": 2,
-   "status": "unsupported"
+   "invented_quotes": 0,
+   "status": "supported"
   },
   {
    "id": "prawn-mee",
@@ -1200,7 +1215,7 @@
      "tag": "shellfish",
      "item": "prawns and prawn broth",
      "verdict": "supported",
-     "quote": "made from prawn"
+     "quote": "soup which is mainly made from prawn"
     },
     {
      "id": 2,
@@ -1216,7 +1231,7 @@
      "tag": "wheat",
      "item": "yellow noodles",
      "verdict": "supported",
-     "quote": "yellow mee"
+     "quote": "yellow mee and rice noodles"
     },
     {
      "id": 4,
@@ -1224,7 +1239,7 @@
      "tag": "egg",
      "item": "boiled egg",
      "verdict": "supported",
-     "quote": "hard-boiled egg"
+     "quote": "garnished with hard-boiled egg"
     },
     {
      "id": 5,
@@ -1269,16 +1284,16 @@
      "kind": "contains",
      "tag": "soy",
      "item": "soy or sweet sauce",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "1 tbsp hoisin sauce"
     },
     {
      "id": 2,
      "kind": "contains",
      "tag": "wheat",
      "item": "soy or sweet sauce",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "1 tbsp hoisin sauce"
     },
     {
      "id": 3,
@@ -1294,7 +1309,7 @@
      "tag": "shellfish",
      "item": "prawn filling or heh ko (prawn paste)",
      "verdict": "supported",
-     "quote": "hae kor (shrimp paste)"
+     "quote": "1 tbsp hae kor (shrimp paste)"
     },
     {
      "id": 5,
@@ -1302,7 +1317,7 @@
      "tag": "pork",
      "item": "char siu filling",
      "verdict": "supported",
-     "quote": "Char Siu or shrimp filling"
+     "quote": "choice of Char Siu or shrimp filling"
     },
     {
      "id": 6,
@@ -1310,12 +1325,18 @@
      "tag": "peanut",
      "item": "peanut butter in the sweet sauce",
      "verdict": "supported",
-     "quote": "smooth peanut butter"
+     "quote": "1 tbsp smooth peanut butter"
     }
    ],
-   "missing": [],
+   "missing": [
+    {
+     "tag": "chicken",
+     "item": "chicken broth",
+     "quote": "8 cups chicken broth"
+    }
+   ],
    "invented_quotes": 0,
-   "status": "unsupported"
+   "status": "possible_gap"
   },
   {
    "id": "roti-canai",
@@ -1365,8 +1386,8 @@
      "kind": "may contain",
      "tag": "fish",
      "item": "fish curry",
-     "verdict": "supported",
-     "quote": "Serve crispy to your perfection with dahl curry."
+     "verdict": "not_mentioned",
+     "quote": ""
     }
    ],
    "missing": [],
@@ -1430,7 +1451,7 @@
      "tag": "fish",
      "item": "fish curry",
      "verdict": "supported",
-     "quote": "curried meat or fish"
+     "quote": "fish curry"
     },
     {
      "id": 2,
@@ -1438,7 +1459,7 @@
      "tag": "chicken",
      "item": "chicken curry or fried chicken",
      "verdict": "supported",
-     "quote": "Chicken Curry"
+     "quote": "chicken curry"
     },
     {
      "id": 3,
@@ -1454,7 +1475,7 @@
      "tag": "dairy",
      "item": "ghee, yoghurt or buttermilk",
      "verdict": "supported",
-     "quote": "Cucumber raita - Chopped cucumber in yogurt"
+     "quote": "yogurt"
     }
    ],
    "missing": [],
@@ -1557,16 +1578,16 @@
      "kind": "contains",
      "tag": "meat",
      "item": "chicken or mutton cooked with the rice",
-     "verdict": "contradicted",
-     "quote": "rice is cooked separately without any meat"
+     "verdict": "supported",
+     "quote": "Serve rice with chicken curry"
     },
     {
      "id": 2,
      "kind": "contains",
      "tag": "dairy",
      "item": "ghee and yoghurt",
-     "verdict": "supported",
-     "quote": "Marinate chicken with yoghurt"
+     "verdict": "not_mentioned",
+     "quote": ""
     },
     {
      "id": 3,
@@ -1574,7 +1595,7 @@
      "tag": "chicken",
      "item": "chicken",
      "verdict": "supported",
-     "quote": "chicken meat"
+     "quote": "prepare a video on nasi briyani with a special chicken curry"
     },
     {
      "id": 4,
@@ -1582,7 +1603,7 @@
      "tag": "mutton",
      "item": "mutton",
      "verdict": "supported",
-     "quote": "I personally prefer mutton and chicken curry"
+     "quote": "I personally prefer mutton and chicken curry."
     },
     {
      "id": 5,
@@ -1590,12 +1611,12 @@
      "tag": "tree_nut",
      "item": "cashews or almonds",
      "verdict": "supported",
-     "quote": "fried cashew nuts"
+     "quote": "garnish with some fried raisins, fried cashew nuts"
     }
    ],
    "missing": [],
-   "invented_quotes": 0,
-   "status": "conflict"
+   "invented_quotes": 1,
+   "status": "unsupported"
   },
   {
    "id": "teh-tarik",
@@ -1622,7 +1643,7 @@
      "tag": "dairy",
      "item": "condensed or evaporated milk",
      "verdict": "supported",
-     "quote": "made with condensed milk"
+     "quote": "‘Teh tarik’ or ‘pulled tea’ is a drink made with condensed milk"
     }
    ],
    "missing": [],
@@ -1654,7 +1675,7 @@
      "tag": "shellfish",
      "item": "prawns, dried shrimp and belacan in the paste",
      "verdict": "supported",
-     "quote": "prawns, chicken, tofu puffs and fish balls"
+     "quote": "12 large raw king prawns, shelled"
     },
     {
      "id": 2,
@@ -1678,7 +1699,7 @@
      "tag": "fish",
      "item": "fish cake",
      "verdict": "supported",
-     "quote": "12  fish balls"
+     "quote": "12 fish balls"
     },
     {
      "id": 5,
@@ -1686,28 +1707,34 @@
      "tag": "chicken",
      "item": "chicken",
      "verdict": "supported",
-     "quote": "prawns, chicken, tofu puffs and fish balls"
+     "quote": "450 g chicken thighs"
     },
     {
      "id": 6,
      "kind": "may contain",
      "tag": "egg",
      "item": "boiled egg",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "6 eggs"
     },
     {
      "id": 7,
      "kind": "may contain",
      "tag": "wheat",
      "item": "yellow noodles",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "fresh thin rice noodles"
     }
    ],
-   "missing": [],
+   "missing": [
+    {
+     "tag": "tree_nut",
+     "item": "candlenuts",
+     "quote": "6 candlenuts (see Note), chopped"
+    }
+   ],
    "invented_quotes": 0,
-   "status": "supported"
+   "status": "possible_gap"
   },
   {
    "id": "otak-otak",
@@ -1733,8 +1760,8 @@
      "kind": "contains",
      "tag": "fish",
      "item": "fish paste",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "300 g (10.5 oz) fish"
     },
     {
      "id": 2,
@@ -1761,15 +1788,9 @@
      "quote": ""
     }
    ],
-   "missing": [
-    {
-     "tag": "dairy",
-     "item": "coconut milk",
-     "quote": "coconut milk"
-    }
-   ],
-   "invented_quotes": 1,
-   "status": "possible_gap"
+   "missing": [],
+   "invented_quotes": 0,
+   "status": "supported"
   },
   {
    "id": "cendol",
@@ -1828,7 +1849,7 @@
      "tag": "dairy",
      "item": "condensed milk",
      "verdict": "supported",
-     "quote": "evaporated milk, condensed milk, or coconut milk"
+     "quote": "A final topping of evaporated milk, condensed milk, or coconut milk is drizzled over the mountain of ice"
     },
     {
      "id": 2,
@@ -1863,7 +1884,7 @@
      "tag": "fish",
      "item": "tuna or fish curry (gulai ikan)",
      "verdict": "supported",
-     "quote": "fish curry"
+     "quote": "Tuna is the standard choice of fish"
     },
     {
      "id": 2,
@@ -1879,18 +1900,12 @@
      "tag": "egg",
      "item": "hard-boiled egg",
      "verdict": "supported",
-     "quote": "Hard-boiled eggs"
+     "quote": "Hard boiled eggs are cut into four or eight slices."
     }
    ],
-   "missing": [
-    {
-     "tag": "chicken",
-     "item": "Chicken",
-     "quote": "Chicken and prawns are also used sometimes"
-    }
-   ],
+   "missing": [],
    "invented_quotes": 0,
-   "status": "possible_gap"
+   "status": "supported"
   },
   {
    "id": "mee-siam",
@@ -1963,7 +1978,7 @@
      "tag": "chicken",
      "item": "chicken",
      "verdict": "supported",
-     "quote": "Ayam goreng is an Indonesian and Malay dish consisting of deep-fried chicken in oil."
+     "quote": "Ayam goreng berempah: Malay fried chicken, fried until golden burnt with crunchy flour bits"
     },
     {
      "id": 2,
@@ -1971,7 +1986,7 @@
      "tag": "wheat",
      "item": "flour coating",
      "verdict": "supported",
-     "quote": "Ayam goreng berempah: Malay fried chicken, fried until golden burnt with crunchy flour bits"
+     "quote": "crunchy flour bits – the signature of the dish"
     },
     {
      "id": 3,
@@ -1982,9 +1997,15 @@
      "quote": ""
     }
    ],
-   "missing": [],
+   "missing": [
+    {
+     "tag": "tree_nut",
+     "item": "candlenut",
+     "quote": "usually consists of a combination of ground shallot, garlic, Indian bay leaves, turmeric, lemongrass, tamarind juice, candlenut, galangal, salt, and sugar."
+    }
+   ],
    "invented_quotes": 0,
-   "status": "supported"
+   "status": "possible_gap"
   },
   {
    "id": "ikan-bakar",
@@ -2022,7 +2043,7 @@
      "tag": "soy",
      "item": "kicap (soy sauce) in the marinade or dip",
      "verdict": "supported",
-     "quote": "mixture of sweet soy sauce and coconut oil"
+     "quote": "sweet soy sauce"
     },
     {
      "id": 4,
@@ -2030,14 +2051,14 @@
      "tag": "wheat",
      "item": "kicap (soy sauce) in the marinade or dip",
      "verdict": "supported",
-     "quote": "mixture of sweet soy sauce and coconut oil"
+     "quote": "sweet soy sauce"
     }
    ],
    "missing": [
     {
      "tag": "tree_nut",
      "item": "candlenut",
-     "quote": "tamarind juice, candlenut, turmeric, galangal and salt."
+     "quote": "candlenut"
     }
    ],
    "invented_quotes": 0,
@@ -2063,7 +2084,7 @@
      "tag": "egg",
      "item": "boiled egg",
      "verdict": "supported",
-     "quote": "boiled egg"
+     "quote": "tempeh, tofu, tauco, boiled egg, sambal"
     },
     {
      "id": 2,
@@ -2071,7 +2092,7 @@
      "tag": "shellfish",
      "item": "dried shrimp or belacan in the curry and sambal",
      "verdict": "supported",
-     "quote": "containing shrimp"
+     "quote": "sayur lodeh containing shrimp and vegetables"
     },
     {
      "id": 3,
@@ -2079,7 +2100,7 @@
      "tag": "soy",
      "item": "tofu and tempeh",
      "verdict": "supported",
-     "quote": "tempeh, tofu"
+     "quote": "chayote, tempeh, tofu, hard-boiled egg"
     },
     {
      "id": 4,
@@ -2087,18 +2108,12 @@
      "tag": "peanut",
      "item": "serunding or peanut sauce",
      "verdict": "supported",
-     "quote": "peanut sauce"
+     "quote": "peanut sauce-based dishes such as gado-gado"
     }
    ],
-   "missing": [
-    {
-     "tag": "fish",
-     "item": "anchovies",
-     "quote": "sprinkled with anchovies"
-    }
-   ],
+   "missing": [],
    "invented_quotes": 0,
-   "status": "possible_gap"
+   "status": "supported"
   },
   {
    "id": "roti-john",
@@ -2128,7 +2143,7 @@
      "tag": "wheat",
      "item": "baguette",
      "verdict": "supported",
-     "quote": "similar to a French baguette"
+     "quote": "bread loaf, similar to a French baguette"
     },
     {
      "id": 3,
@@ -2143,8 +2158,8 @@
      "kind": "may contain",
      "tag": "beef",
      "item": "minced beef",
-     "verdict": "contradicted",
-     "quote": "minced lamb"
+     "verdict": "not_mentioned",
+     "quote": ""
     },
     {
      "id": 5,
@@ -2152,7 +2167,7 @@
      "tag": "chicken",
      "item": "minced chicken",
      "verdict": "supported",
-     "quote": "chicken"
+     "quote": "minced lamb, sardines or chicken"
     },
     {
      "id": 6,
@@ -2160,7 +2175,7 @@
      "tag": "fish",
      "item": "sardines",
      "verdict": "supported",
-     "quote": "sardines"
+     "quote": "minced lamb, sardines or chicken"
     },
     {
      "id": 7,
@@ -2175,11 +2190,11 @@
     {
      "tag": "mutton",
      "item": "lamb",
-     "quote": "minced lamb"
+     "quote": "minced lamb, sardines or chicken"
     }
    ],
    "invented_quotes": 0,
-   "status": "conflict"
+   "status": "possible_gap"
   },
   {
    "id": "pisang-goreng",
@@ -2212,15 +2227,9 @@
      "quote": ""
     }
    ],
-   "missing": [
-    {
-     "tag": "dairy",
-     "item": "milk",
-     "quote": "Several recipes might add coconut milk or milk and vanilla extract into the batter to add aroma."
-    }
-   ],
+   "missing": [],
    "invented_quotes": 0,
-   "status": "possible_gap"
+   "status": "supported"
   },
   {
    "id": "ayam-penyet",
@@ -2258,14 +2267,14 @@
      "tag": "shellfish",
      "item": "terasi (shrimp paste) in the sambal",
      "verdict": "supported",
-     "quote": "sambal, which is made with a mixture of chilli, anchovies, tomatoes, shallots, garlic, shrimp paste"
+     "quote": "shrimp paste"
     }
    ],
    "missing": [
     {
      "tag": "fish",
      "item": "anchovies",
-     "quote": "sambal, which is made with a mixture of chilli, anchovies, tomatoes"
+     "quote": "anchovies"
     }
    ],
    "invented_quotes": 0,
@@ -2494,9 +2503,14 @@
    ],
    "missing": [
     {
+     "tag": "alcohol",
+     "item": "Chinese rice wine",
+     "quote": "seasonings of Chinese rice wine (e.g. Shaoxing rice wine)"
+    },
+    {
      "tag": "chicken",
      "item": "chicken stock",
-     "quote": "chicken stock"
+     "quote": "soy sauce, sesame oil and chicken stock"
     }
    ],
    "invented_quotes": 0,
@@ -2522,7 +2536,7 @@
      "tag": "chicken",
      "item": "chicken",
      "verdict": "supported",
-     "quote": "It is commonly served with chicken, Chinese sausage and vegetables in some regions"
+     "quote": "commonly served with chicken"
     },
     {
      "id": 2,
@@ -2530,7 +2544,7 @@
      "tag": "soy",
      "item": "dark soy sauce",
      "verdict": "supported",
-     "quote": "Some places serve it with thick, sweetened soy sauce"
+     "quote": "serve it with thick, sweetened soy sauce"
     },
     {
      "id": 3,
@@ -2538,7 +2552,7 @@
      "tag": "wheat",
      "item": "dark soy sauce",
      "verdict": "supported",
-     "quote": "Some places serve it with thick, sweetened soy sauce"
+     "quote": "serve it with thick, sweetened soy sauce"
     },
     {
      "id": 4,
@@ -2546,7 +2560,7 @@
      "tag": "pork",
      "item": "Chinese sausage (lap cheong)",
      "verdict": "supported",
-     "quote": "It is commonly served with chicken, Chinese sausage and vegetables in some regions"
+     "quote": "Chinese sausage"
     },
     {
      "id": 5,
@@ -2554,7 +2568,7 @@
      "tag": "fish",
      "item": "salted fish",
      "verdict": "supported",
-     "quote": "sometimes dried salted fish."
+     "quote": "dried salted fish"
     },
     {
      "id": 6,
@@ -2605,7 +2619,7 @@
      "tag": "wheat",
      "item": "wheat noodles",
      "verdict": "supported",
-     "quote": "handmade noodles"
+     "quote": "handmade noodles served in soup"
     },
     {
      "id": 2,
@@ -2720,6 +2734,11 @@
      "tag": "alcohol",
      "item": "Shaoxing wine",
      "quote": "Some recipes include Shaoxing wine."
+    },
+    {
+     "tag": "chicken",
+     "item": "chicken",
+     "quote": "roasted or boiled chicken and duck are also found."
     }
    ],
    "invented_quotes": 0,
@@ -2753,7 +2772,7 @@
      "tag": "peanut",
      "item": "roasted peanuts",
      "verdict": "supported",
-     "quote": "peanuts"
+     "quote": "peanuts, vegetables and chili peppers"
     },
     {
      "id": 3,
@@ -2828,7 +2847,7 @@
      "tag": "wheat",
      "item": "flour batter",
      "verdict": "supported",
-     "quote": "A batter mixture—typically made from flour, cornstarch, water, and sometimes egg—is used to coat the pork"
+     "quote": "A batter mixture—typically made from flour, cornstarch, water, and sometimes egg—is used"
     },
     {
      "id": 3,
@@ -2836,19 +2855,19 @@
      "tag": "egg",
      "item": "egg in the batter",
      "verdict": "supported",
-     "quote": "A batter mixture—typically made from flour, cornstarch, water, and sometimes egg—is used to coat the pork"
+     "quote": "sometimes egg—is used to coat the pork"
     }
    ],
    "missing": [
     {
      "tag": "soy",
      "item": "soy sauce",
-     "quote": "The meat is cut into bite-sized chunks and often marinated in soy sauce"
+     "quote": "often marinated in soy sauce, rice wine, or light seasoning before frying"
     },
     {
      "tag": "alcohol",
      "item": "rice wine",
-     "quote": "often marinated in soy sauce, rice wine, or light seasoning"
+     "quote": "often marinated in soy sauce, rice wine, or light seasoning before frying"
     }
    ],
    "invented_quotes": 0,
@@ -2873,8 +2892,8 @@
      "kind": "contains",
      "tag": "soy",
      "item": "tofu and fermented bean paste",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "tofu set in a spicy sauce, typically a thin, oily, and bright red suspension, based on douban (fermented broad bean and chili paste)"
     },
     {
      "id": 2,
@@ -2897,8 +2916,8 @@
      "kind": "may contain",
      "tag": "wheat",
      "item": "doubanjiang (broad bean chilli paste)",
-     "verdict": "supported",
-     "quote": "based on douban (fermented broad bean and chili paste)"
+     "verdict": "not_mentioned",
+     "quote": ""
     },
     {
      "id": 5,
@@ -2910,8 +2929,8 @@
     }
    ],
    "missing": [],
-   "invented_quotes": 1,
-   "status": "unsupported"
+   "invented_quotes": 0,
+   "status": "supported"
   },
   {
    "id": "fish-ball-noodles",
@@ -2933,7 +2952,7 @@
      "tag": "fish",
      "item": "fish balls and fish cake",
      "verdict": "supported",
-     "quote": "Popular dishes include fish ball noodle soup."
+     "quote": "fish balls are often made from fish mince or surimi"
     },
     {
      "id": 2,
@@ -2992,15 +3011,15 @@
      "tag": "pork",
      "item": "barbecued pork",
      "verdict": "supported",
-     "quote": "slow-roasted pork tenderloin"
+     "quote": "tender, sweet, slow-roasted pork tenderloin"
     },
     {
      "id": 3,
      "kind": "contains",
      "tag": "soy",
      "item": "soy and hoisin in the filling",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "mixture of oyster sauce, hoisin sauce, roasted sesame seed oil, rice vinegar, shaoxing wine or dry sherry, soy sauce"
     },
     {
      "id": 4,
@@ -3039,10 +3058,10 @@
     {
      "tag": "egg",
      "item": "egg",
-     "quote": "coated with an egg and sugar wash before baking"
+     "quote": "It is often coated with an egg and sugar wash before baking"
     }
    ],
-   "invented_quotes": 1,
+   "invented_quotes": 0,
    "status": "possible_gap"
   },
   {
@@ -3072,8 +3091,8 @@
      "kind": "contains",
      "tag": "dairy",
      "item": "butter, cream and yoghurt",
-     "verdict": "supported",
-     "quote": "mixture of lemon juice, dahi (yogurt), Kashmiri red chilli"
+     "verdict": "not_mentioned",
+     "quote": ""
     },
     {
      "id": 3,
@@ -3085,8 +3104,8 @@
     }
    ],
    "missing": [],
-   "invented_quotes": 0,
-   "status": "supported"
+   "invented_quotes": 1,
+   "status": "unsupported"
   },
   {
    "id": "chicken-tikka-masala",
@@ -3108,15 +3127,15 @@
      "tag": "chicken",
      "item": "chicken",
      "verdict": "supported",
-     "quote": "boneless chunks of chicken marinated in spices (masala) and yoghurt"
+     "quote": "roasted marinated chicken pieces (chicken tikka)"
     },
     {
      "id": 2,
      "kind": "contains",
      "tag": "dairy",
      "item": "yoghurt marinade and cream",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "boneless chunks of chicken marinated in spices (masala) and yoghurt, roasted in an oven, and served in a creamy sauce."
     },
     {
      "id": 3,
@@ -3124,12 +3143,12 @@
      "tag": "tree_nut",
      "item": "cashew or almond paste",
      "verdict": "supported",
-     "quote": "cream, ground almonds, and yoghurt are added later"
+     "quote": "cream, ground almonds, and yoghurt are added later in the cooking."
     }
    ],
    "missing": [],
-   "invented_quotes": 1,
-   "status": "unsupported"
+   "invented_quotes": 0,
+   "status": "supported"
   },
   {
    "id": "palak-paneer",
@@ -3151,7 +3170,7 @@
      "tag": "dairy",
      "item": "paneer, cream or ghee",
      "verdict": "supported",
-     "quote": "paneer"
+     "quote": "consisting of chhena or paneer in a thick paste made from puréed spinach"
     },
     {
      "id": 2,
@@ -3162,25 +3181,9 @@
      "quote": ""
     }
    ],
-   "missing": [
-    {
-     "tag": "wheat",
-     "item": "roti",
-     "quote": "Palak paneer is served hot with a side dish such as roti, naan, parathas, makki ki roti, or boiled rice."
-    },
-    {
-     "tag": "wheat",
-     "item": "naan",
-     "quote": "Palak paneer is served hot with a side dish such as roti, naan, parathas, makki ki roti, or boiled rice."
-    },
-    {
-     "tag": "wheat",
-     "item": "parathas",
-     "quote": "Palak paneer is served hot with a side dish such as roti, naan, parathas, makki ki roti, or boiled rice."
-    }
-   ],
+   "missing": [],
    "invented_quotes": 0,
-   "status": "possible_gap"
+   "status": "supported"
   },
   {
    "id": "chana-masala",
@@ -3229,7 +3232,7 @@
      "tag": "chicken",
      "item": "chicken",
      "verdict": "supported",
-     "quote": "Tandoori chicken is a dish made from roasted chicken"
+     "quote": "roasted chicken with meat marinated"
     },
     {
      "id": 2,
@@ -3237,7 +3240,7 @@
      "tag": "dairy",
      "item": "yoghurt marinade",
      "verdict": "supported",
-     "quote": "meat marinated in yogurt and spices"
+     "quote": "marinated in yogurt and spices"
     }
    ],
    "missing": [],
@@ -3279,12 +3282,12 @@
      "kind": "may contain",
      "tag": "egg",
      "item": "egg in the dough",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "optional additions like milk, egg, or honey"
     }
    ],
    "missing": [],
-   "invented_quotes": 1,
+   "invented_quotes": 0,
    "status": "supported"
   },
   {
@@ -3306,24 +3309,24 @@
      "kind": "contains",
      "tag": "wheat",
      "item": "wheat pastry",
-     "verdict": "supported",
-     "quote": "all-purpose flour (locally known as maida)"
+     "verdict": "not_mentioned",
+     "quote": ""
     },
     {
      "id": 2,
      "kind": "may contain",
      "tag": "mutton",
      "item": "minced mutton",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "minced beef or mutton"
     },
     {
      "id": 3,
      "kind": "may contain",
      "tag": "chicken",
      "item": "minced chicken",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "Fillings include beef, chicken, and lamb"
     },
     {
      "id": 4,
@@ -3331,34 +3334,29 @@
      "tag": "dairy",
      "item": "ghee in the pastry",
      "verdict": "supported",
-     "quote": "samosa prepared from meat, ghee, onion, and so on"
+     "quote": "samosa prepared from meat, ghee, onion"
     }
    ],
    "missing": [
     {
-     "tag": "tree_nut",
-     "item": "almonds",
-     "quote": "almonds"
-    },
-    {
-     "tag": "tree_nut",
-     "item": "pistachios",
-     "quote": "pistachios"
-    },
-    {
-     "tag": "tree_nut",
-     "item": "walnuts",
-     "quote": "walnuts"
-    },
-    {
      "tag": "peanut",
      "item": "peanuts",
-     "quote": "peanuts"
+     "quote": "with a filling of cooked diced potato, peanuts, and sometimes raisins."
+    },
+    {
+     "tag": "tree_nut",
+     "item": "almonds, pistachios, walnuts",
+     "quote": "a small pie stuffed with minced meat, almonds, pistachios, walnuts, and spices"
     },
     {
      "tag": "fish",
-     "item": "fish",
-     "quote": "fish"
+     "item": "tuna",
+     "quote": "They are filled with a mixture including fish like tuna and onions."
+    },
+    {
+     "tag": "beef",
+     "item": "beef",
+     "quote": "Fillings include beef, chicken, and lamb"
     }
    ],
    "invented_quotes": 0,
@@ -3384,15 +3382,15 @@
      "tag": "meat",
      "item": "minced meat filling (chicken, beef or mutton)",
      "verdict": "supported",
-     "quote": "usually includes minced meat (beef or chicken, sometimes goat meat or mutton)"
+     "quote": "minced meat, which is then folded"
     },
     {
      "id": 2,
      "kind": "contains",
      "tag": "wheat",
      "item": "wheat dough",
-     "verdict": "supported",
-     "quote": "made from pan-fried crepes"
+     "verdict": "not_mentioned",
+     "quote": ""
     },
     {
      "id": 3,
@@ -3431,8 +3429,8 @@
      "kind": "may contain",
      "tag": "dairy",
      "item": "ghee or condensed milk in the dough",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "it is not uncommon to use ghee or butter too."
     },
     {
      "id": 8,
@@ -3444,8 +3442,8 @@
     }
    ],
    "missing": [],
-   "invented_quotes": 2,
-   "status": "supported"
+   "invented_quotes": 1,
+   "status": "unsupported"
   },
   {
    "id": "fish-head-curry",
@@ -3467,7 +3465,7 @@
      "tag": "fish",
      "item": "fish head",
      "verdict": "supported",
-     "quote": "The head of a red snapper is stewed in a Kerala-style curry"
+     "quote": "The head of a red snapper is stewed"
     },
     {
      "id": 2,
@@ -3510,6 +3508,11 @@
      "tag": "dairy",
      "item": "yogurt",
      "quote": "They are then garnished with dahi (yogurt)"
+    },
+    {
+     "tag": "wheat",
+     "item": "wheat",
+     "quote": "a vada made from a flour made from bajri, jowar, wheat, rice"
     },
     {
      "tag": "meat",
@@ -3556,7 +3559,7 @@
      "tag": "dairy",
      "item": "cheese",
      "verdict": "supported",
-     "quote": "A cheeseburger is a hamburger with melted cheese"
+     "quote": "A cheeseburger is a hamburger with melted cheese on top of the meat patty"
     },
     {
      "id": 4,
@@ -3564,7 +3567,7 @@
      "tag": "egg",
      "item": "mayonnaise",
      "verdict": "supported",
-     "quote": "may include lettuce, tomato, onion, pickles, bacon, avocado, mushrooms, mayonnaise, ketchup, and mustard."
+     "quote": "Other toppings and condiments may include lettuce, tomato, onion, pickles, bacon, avocado, mushrooms, mayonnaise, ketchup, and mustard."
     },
     {
      "id": 5,
@@ -3580,7 +3583,7 @@
      "tag": "pork",
      "item": "bacon",
      "verdict": "supported",
-     "quote": "Popular toppings include lettuce, tomato, onion, pickles, bacon"
+     "quote": "Other toppings and condiments may include lettuce, tomato, onion, pickles, bacon, avocado, mushrooms, mayonnaise, ketchup, and mustard."
     }
    ],
    "missing": [],
@@ -3615,7 +3618,7 @@
      "tag": "wheat",
      "item": "flour coating",
      "verdict": "supported",
-     "quote": "coated with seasoned flour or batter"
+     "quote": "coated in a flour-based batter"
     },
     {
      "id": 3,
@@ -3623,7 +3626,7 @@
      "tag": "egg",
      "item": "egg wash",
      "verdict": "supported",
-     "quote": "flour-based batter that may contain eggs"
+     "quote": "may contain eggs or milk"
     },
     {
      "id": 4,
@@ -3636,19 +3639,19 @@
    ],
    "missing": [
     {
-     "tag": "lard",
-     "item": "lard",
-     "quote": "Traditionally, lard is used to fry the chicken"
-    },
-    {
      "tag": "peanut",
      "item": "peanut oil",
-     "quote": "peanut oil"
+     "quote": "corn oil, peanut oil, canola oil, soybean oil, or other vegetable oils are also frequently used."
     },
     {
      "tag": "soy",
      "item": "soybean oil",
-     "quote": "soybean oil"
+     "quote": "corn oil, peanut oil, canola oil, soybean oil, or other vegetable oils are also frequently used."
+    },
+    {
+     "tag": "lard",
+     "item": "lard",
+     "quote": "Traditionally, lard is used to fry the chicken"
     }
    ],
    "invented_quotes": 0,
@@ -3674,7 +3677,7 @@
      "tag": "meat",
      "item": "sausage (pork, beef or chicken, depending on the stall)",
      "verdict": "supported",
-     "quote": "Pork and beef are the traditional meats used in hot dogs."
+     "quote": "Pork and beef are the traditional meats used in hot dogs. Less expensive hot dogs are often made from chicken or turkey"
     },
     {
      "id": 2,
@@ -3690,7 +3693,7 @@
      "tag": "pork",
      "item": "pork sausage",
      "verdict": "supported",
-     "quote": "pork sausages similar to hot dogs originated."
+     "quote": "Pork and beef are the traditional meats used in hot dogs."
     },
     {
      "id": 4,
@@ -3741,7 +3744,7 @@
      "tag": "wheat",
      "item": "macaroni",
      "verdict": "supported",
-     "quote": "pasta dish of macaroni covered in cheese sauce"
+     "quote": "macaroni"
     },
     {
      "id": 2,
@@ -3749,7 +3752,7 @@
      "tag": "dairy",
      "item": "cheese, milk and butter",
      "verdict": "supported",
-     "quote": "pasta dish of macaroni covered in cheese sauce"
+     "quote": "cheese, and butter"
     },
     {
      "id": 3,
@@ -3792,7 +3795,7 @@
      "tag": "dairy",
      "item": "parmesan",
      "verdict": "supported",
-     "quote": "grated Parmesan cheese"
+     "quote": "Parmesan"
     },
     {
      "id": 2,
@@ -3808,7 +3811,7 @@
      "tag": "egg",
      "item": "egg yolk in the dressing",
      "verdict": "supported",
-     "quote": "whole eggs or egg yolks, raw, poached or coddled"
+     "quote": "eggs"
     },
     {
      "id": 4,
@@ -3824,7 +3827,7 @@
      "tag": "chicken",
      "item": "grilled chicken",
      "verdict": "supported",
-     "quote": "adding meat such as grilled chicken or bacon"
+     "quote": "grilled chicken"
     },
     {
      "id": 6,
@@ -3832,7 +3835,7 @@
      "tag": "pork",
      "item": "bacon",
      "verdict": "supported",
-     "quote": "adding meat such as grilled chicken or bacon"
+     "quote": "bacon"
     }
    ],
    "missing": [],
@@ -3867,7 +3870,7 @@
      "tag": "egg",
      "item": "fried egg and mayonnaise",
      "verdict": "supported",
-     "quote": "and mayonnaise"
+     "quote": "mayonnaise"
     },
     {
      "id": 3,
@@ -3890,8 +3893,8 @@
      "kind": "may contain",
      "tag": "dairy",
      "item": "butter or cheese",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "add slices of cheese"
     }
    ],
    "missing": [],
@@ -3917,8 +3920,8 @@
      "kind": "contains",
      "tag": "fish",
      "item": "fish fillet",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "The fish part of the dish is filleted"
     },
     {
      "id": 2,
@@ -3926,7 +3929,7 @@
      "tag": "wheat",
      "item": "batter",
      "verdict": "supported",
-     "quote": "battered and fried fish"
+     "quote": "fish and chip shops traditionally use a simple water and flour batter"
     },
     {
      "id": 3,
@@ -3934,7 +3937,7 @@
      "tag": "egg",
      "item": "tartar sauce",
      "verdict": "supported",
-     "quote": "tartar sauce are popular side dishes"
+     "quote": "curry sauce, gravy, mushy peas, beans and tartar sauce are popular side dishes"
     },
     {
      "id": 4,
@@ -3950,17 +3953,32 @@
      "tag": "dairy",
      "item": "milk in the batter",
      "verdict": "supported",
-     "quote": "beer or milk batter"
+     "quote": "Other recipes may use beer or milk batter"
     }
    ],
    "missing": [
     {
+     "tag": "peanut",
+     "item": "peanut oil",
+     "quote": "vegetable oils, such as palm oil, rapeseed or peanut oil (used because of its relatively high smoke point) now predominate"
+    },
+    {
      "tag": "lard",
      "item": "lard",
      "quote": "Traditional frying uses beef dripping or lard"
+    },
+    {
+     "tag": "beef",
+     "item": "beef dripping",
+     "quote": "Traditional frying uses beef dripping or lard"
+    },
+    {
+     "tag": "meat",
+     "item": "beef dripping",
+     "quote": "Traditional frying uses beef dripping or lard"
     }
    ],
-   "invented_quotes": 1,
+   "invented_quotes": 0,
    "status": "possible_gap"
   },
   {
@@ -3991,15 +4009,15 @@
      "tag": "egg",
      "item": "egg yolks",
      "verdict": "supported",
-     "quote": "eggs, salt, and black pepper"
+     "quote": "Recipes differ as to which part of the egg is used—some use the whole egg, some others only the yolk"
     },
     {
      "id": 3,
      "kind": "contains",
      "tag": "dairy",
      "item": "parmesan or cream",
-     "verdict": "supported",
-     "quote": "Some variations use Parmesan, Grana Padano, or a combination of cheeses."
+     "verdict": "not_mentioned",
+     "quote": ""
     },
     {
      "id": 4,
@@ -4007,7 +4025,7 @@
      "tag": "pork",
      "item": "bacon or pancetta",
      "verdict": "supported",
-     "quote": "while guanciale, a cured pork jowl, is traditional, some variations use pancetta, and lardons of smoked bacon are a common substitute outside Italy."
+     "quote": "some variations use pancetta, and lardons of smoked bacon are a common substitute"
     },
     {
      "id": 5,
@@ -4019,8 +4037,8 @@
     }
    ],
    "missing": [],
-   "invented_quotes": 0,
-   "status": "supported"
+   "invented_quotes": 1,
+   "status": "unsupported"
   },
   {
    "id": "bolognese",
@@ -4041,8 +4059,8 @@
      "kind": "contains",
      "tag": "wheat",
      "item": "spaghetti",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "Spaghetti bolognese is a popular pasta dish outside Italy"
     },
     {
      "id": 2,
@@ -4050,7 +4068,7 @@
      "tag": "beef",
      "item": "minced beef",
      "verdict": "supported",
-     "quote": "minced or finely chopped beef"
+     "quote": "different types of minced or finely chopped beef"
     },
     {
      "id": 3,
@@ -4058,7 +4076,7 @@
      "tag": "pork",
      "item": "minced pork",
      "verdict": "supported",
-     "quote": "fatty pork"
+     "quote": "often alongside small amounts of fatty pork"
     },
     {
      "id": 4,
@@ -4066,7 +4084,7 @@
      "tag": "alcohol",
      "item": "red wine",
      "verdict": "supported",
-     "quote": "White wine"
+     "quote": "White wine, milk"
     },
     {
      "id": 5,
@@ -4074,12 +4092,12 @@
      "tag": "dairy",
      "item": "parmesan or milk",
      "verdict": "supported",
-     "quote": "milk"
+     "quote": "White wine, milk"
     }
    ],
    "missing": [],
    "invented_quotes": 0,
-   "status": "unsupported"
+   "status": "supported"
   },
   {
    "id": "aglio-olio",
@@ -4168,7 +4186,7 @@
      "tag": "dairy",
      "item": "mozzarella",
      "verdict": "supported",
-     "quote": "seasoned with hand-crushed peeled tomatoes, mozzarella (buffalo mozzarella or fior di latte), fresh basil leaves"
+     "quote": "seasoned with hand-crushed peeled tomatoes, mozzarella"
     }
    ],
    "missing": [],
@@ -4210,8 +4228,8 @@
      "kind": "contains",
      "tag": "beef",
      "item": "pepperoni (beef at halal chains)",
-     "verdict": "supported",
-     "quote": "Pepperoni is made from pork or from a mixture of pork and beef."
+     "verdict": "not_mentioned",
+     "quote": ""
     },
     {
      "id": 4,
@@ -4219,7 +4237,7 @@
      "tag": "pork",
      "item": "pork pepperoni",
      "verdict": "supported",
-     "quote": "Pepperoni is made from pork or from a mixture of pork and beef."
+     "quote": "made from cured pork and beef"
     }
    ],
    "missing": [],
@@ -4251,15 +4269,15 @@
      "tag": "chicken",
      "item": "chicken thigh",
      "verdict": "supported",
-     "quote": "boneless chicken thigh will work perfectly fine."
+     "quote": "4 pieces of chicken chop or boneless chicken thigh"
     },
     {
      "id": 2,
      "kind": "may contain",
      "tag": "wheat",
      "item": "breadcrumbs, flour and the sauce",
-     "verdict": "supported",
-     "quote": "2 teaspoons of soy sauce"
+     "verdict": "not_mentioned",
+     "quote": ""
     },
     {
      "id": 3,
@@ -4267,7 +4285,7 @@
      "tag": "dairy",
      "item": "butter or cream in the sauce",
      "verdict": "supported",
-     "quote": "Melt 1 tablespoon of butter in a pan"
+     "quote": "Melt 1 tablespoon of butter in a pan over medium-low heat"
     },
     {
      "id": 4,
@@ -4283,7 +4301,7 @@
      "tag": "fish",
      "item": "Worcestershire sauce (anchovies)",
      "verdict": "supported",
-     "quote": "2 teaspoons of Worcestershire sauce"
+     "quote": "2 teaspoons Worcestershire sauce"
     },
     {
      "id": 6,
@@ -4291,7 +4309,7 @@
      "tag": "soy",
      "item": "soy sauce in the black pepper sauce",
      "verdict": "supported",
-     "quote": "2 teaspoons of soy sauce"
+     "quote": "2 teaspoons soy sauce"
     },
     {
      "id": 7,
@@ -4392,8 +4410,8 @@
      "kind": "contains",
      "tag": "wheat",
      "item": "wheat flour",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "prepared from a starch-based batter that may contain eggs, milk, and butter"
     },
     {
      "id": 2,
@@ -4401,7 +4419,7 @@
      "tag": "egg",
      "item": "egg",
      "verdict": "supported",
-     "quote": "may contain eggs"
+     "quote": "prepared from a starch-based batter that may contain eggs, milk, and butter"
     },
     {
      "id": 3,
@@ -4409,12 +4427,12 @@
      "tag": "dairy",
      "item": "milk and butter",
      "verdict": "supported",
-     "quote": "milk, and butter"
+     "quote": "prepared from a starch-based batter that may contain eggs, milk, and butter"
     }
    ],
    "missing": [],
    "invented_quotes": 0,
-   "status": "unsupported"
+   "status": "supported"
   },
   {
    "id": "french-fries",
@@ -4470,8 +4488,8 @@
      "kind": "contains",
      "tag": "wheat",
      "item": "flour thickener",
-     "verdict": "supported",
-     "quote": "basic roux"
+     "verdict": "not_mentioned",
+     "quote": ""
     },
     {
      "id": 3,
@@ -4484,7 +4502,7 @@
    ],
    "missing": [],
    "invented_quotes": 0,
-   "status": "supported"
+   "status": "unsupported"
   },
   {
    "id": "lasagna",
@@ -4513,8 +4531,8 @@
      "kind": "contains",
      "tag": "dairy",
      "item": "cheese and bechamel sauce",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "ragù [...] and béchamel"
     },
     {
      "id": 3,
@@ -4538,7 +4556,7 @@
      "tag": "egg",
      "item": "egg pasta",
      "verdict": "supported",
-     "quote": "where semolina was not available, flour and eggs were used"
+     "quote": "in the northern regions, where semolina was not available, flour and eggs were used."
     },
     {
      "id": 6,
@@ -4550,8 +4568,8 @@
     }
    ],
    "missing": [],
-   "invented_quotes": 1,
-   "status": "unsupported"
+   "invented_quotes": 0,
+   "status": "supported"
   },
   {
    "id": "chicken-nuggets",
@@ -4573,7 +4591,7 @@
      "tag": "chicken",
      "item": "chicken",
      "verdict": "supported",
-     "quote": "A chicken nugget is a food product consisting of a small piece of deboned chicken meat"
+     "quote": "small piece of deboned chicken meat"
     },
     {
      "id": 2,
@@ -4581,7 +4599,7 @@
      "tag": "wheat",
      "item": "breading",
      "verdict": "supported",
-     "quote": "that is breaded or battered"
+     "quote": "breaded or battered"
     },
     {
      "id": 3,
@@ -4604,7 +4622,7 @@
     {
      "tag": "dairy",
      "item": "milk powder",
-     "quote": "coating the meat in vinegar, salt, grains, and milk powder"
+     "quote": "milk powder to make it hold together"
     }
    ],
    "invented_quotes": 0,
@@ -4630,7 +4648,7 @@
      "tag": "dairy",
      "item": "cream cheese",
      "verdict": "supported",
-     "quote": "soft fresh cheese (typically cottage cheese, cream cheese, mascarpone, quark, or ricotta)"
+     "quote": "made with a soft fresh cheese (typically cottage cheese, cream cheese, mascarpone, quark, or ricotta)"
     },
     {
      "id": 2,
@@ -4638,7 +4656,7 @@
      "tag": "egg",
      "item": "eggs",
      "verdict": "supported",
-     "quote": "with either eggs or cream depending if it is to be baked or not."
+     "quote": "with either eggs or cream depending if it is to be baked or not"
     },
     {
      "id": 3,
@@ -4704,8 +4722,8 @@
      "kind": "may contain",
      "tag": "egg",
      "item": "tamago or mayonnaise",
-     "verdict": "supported",
-     "quote": "Strips of tamagoyaki omelette, tiny fish roe, chopped tuna, and oboro whitefish flakes are typical non-vegetarian fillings."
+     "verdict": "not_mentioned",
+     "quote": ""
     },
     {
      "id": 6,
@@ -4716,9 +4734,25 @@
      "quote": ""
     }
    ],
-   "missing": [],
-   "invented_quotes": 0,
-   "status": "unsupported"
+   "missing": [
+    {
+     "tag": "shellfish",
+     "item": "imitation crab meat",
+     "quote": "imitation crab meat (surimi)"
+    },
+    {
+     "tag": "mollusc",
+     "item": "squid",
+     "quote": "seafood, such as squid, eel, yellowtail, salmon, tuna"
+    },
+    {
+     "tag": "meat",
+     "item": "meat",
+     "quote": "combined with a variety of ingredients (ねた, neta), such as seafood, vegetables, or meat"
+    }
+   ],
+   "invented_quotes": 1,
+   "status": "possible_gap"
   },
   {
    "id": "california-roll",
@@ -4739,8 +4773,8 @@
      "kind": "contains",
      "tag": "fish",
      "item": "crab stick (surimi) and fish roe",
-     "verdict": "supported",
-     "quote": "contains imitation crab (or, rarely, real crab), avocado, and cucumber"
+     "verdict": "not_mentioned",
+     "quote": ""
     },
     {
      "id": 2,
@@ -4756,7 +4790,7 @@
      "tag": "shellfish",
      "item": "real crab",
      "verdict": "supported",
-     "quote": "Premium versions may use real crab, as in the original recipe."
+     "quote": "(or, rarely, real crab)"
     },
     {
      "id": 4,
@@ -4764,7 +4798,7 @@
      "tag": "sesame",
      "item": "sesame seeds",
      "verdict": "supported",
-     "quote": "outer layer of rice is sprinkled with toasted sesame seeds or roe"
+     "quote": "sprinkled with toasted sesame seeds"
     },
     {
      "id": 5,
@@ -4784,7 +4818,7 @@
     }
    ],
    "missing": [],
-   "invented_quotes": 0,
+   "invented_quotes": 1,
    "status": "unsupported"
   },
   {
@@ -4807,7 +4841,7 @@
      "tag": "meat",
      "item": "meat or fish broth and sliced meat",
      "verdict": "supported",
-     "quote": "sliced pork (chāshū)"
+     "quote": "broth flavored with salt and pork bones"
     },
     {
      "id": 2,
@@ -4839,7 +4873,7 @@
      "tag": "pork",
      "item": "pork-bone broth and chashu",
      "verdict": "supported",
-     "quote": "tonkotsu (pork bone broth) ramen"
+     "quote": "tonkotsu (pork bone broth)"
     },
     {
      "id": 6,
@@ -4855,7 +4889,7 @@
      "tag": "alcohol",
      "item": "mirin or sake",
      "verdict": "supported",
-     "quote": "mirin and sake"
+     "quote": "cooking alcohols like mirin and sake"
     },
     {
      "id": 8,
@@ -4871,19 +4905,24 @@
      "tag": "fish",
      "item": "dashi or bonito flakes",
      "verdict": "supported",
-     "quote": "katsuobushi (skipjack tuna flakes), niboshi (dried baby sardines), saba bushi (mackerel flakes)"
+     "quote": "dashi stock components such as katsuobushi"
     }
    ],
    "missing": [
     {
+     "tag": "dairy",
+     "item": "butter",
+     "quote": "butter and corn"
+    },
+    {
      "tag": "lard",
      "item": "lard",
-     "quote": "lard"
+     "quote": "sometimes with tonkotsu or lard"
     },
     {
      "tag": "beef",
      "item": "sliced beef",
-     "quote": "sliced beef"
+     "quote": "some shops serve sliced beef instead of the usual chāshū"
     }
    ],
    "invented_quotes": 0,
@@ -4916,8 +4955,8 @@
      "kind": "contains",
      "tag": "wheat",
      "item": "breadcrumbs and curry roux",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "Katsu curry is a breaded deep-fried cutlet"
     },
     {
      "id": 3,
@@ -4949,18 +4988,12 @@
      "tag": "pork",
      "item": "pork cutlet (tonkatsu)",
      "verdict": "supported",
-     "quote": "Katsu curry is a breaded deep-fried cutlet (tonkatsu; usually pork"
+     "quote": "tonkatsu; usually pork"
     }
    ],
-   "missing": [
-    {
-     "tag": "beef",
-     "item": "Beef",
-     "quote": "Beef, pork, and chicken are the most popular meat choices."
-    }
-   ],
-   "invented_quotes": 1,
-   "status": "possible_gap"
+   "missing": [],
+   "invented_quotes": 0,
+   "status": "unsupported"
   },
   {
    "id": "teriyaki-chicken",
@@ -4997,8 +5030,8 @@
      "kind": "contains",
      "tag": "wheat",
      "item": "teriyaki sauce (soy sauce)",
-     "verdict": "supported",
-     "quote": "soy sauce"
+     "verdict": "not_mentioned",
+     "quote": ""
     },
     {
      "id": 4,
@@ -5006,7 +5039,7 @@
      "tag": "alcohol",
      "item": "mirin and sake",
      "verdict": "supported",
-     "quote": "sake (or mirin)"
+     "quote": "mirin, and sugar"
     },
     {
      "id": 5,
@@ -5014,12 +5047,12 @@
      "tag": "sesame",
      "item": "sesame seeds",
      "verdict": "supported",
-     "quote": "sesame"
+     "quote": "such as sesame or garlic"
     }
    ],
    "missing": [],
    "invented_quotes": 0,
-   "status": "supported"
+   "status": "unsupported"
   },
   {
    "id": "tempura",
@@ -5041,15 +5074,15 @@
      "tag": "wheat",
      "item": "batter",
      "verdict": "supported",
-     "quote": "soft wheat flour (cake, pastry or all-purpose flour)."
+     "quote": "A light batter is made of iced water, eggs, and soft wheat flour"
     },
     {
      "id": 2,
      "kind": "contains",
      "tag": "shellfish",
      "item": "prawns (ebi)",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "shrimp, shiso leaf, or fritter"
     },
     {
      "id": 3,
@@ -5065,7 +5098,7 @@
      "tag": "soy",
      "item": "tentsuyu dipping sauce",
      "verdict": "supported",
-     "quote": "The most common sauce is tentsuyu sauce"
+     "quote": "The most common sauce is tentsuyu sauce (roughly three parts dashi, one part mirin, and one part shōyu)."
     },
     {
      "id": 5,
@@ -5073,7 +5106,7 @@
      "tag": "fish",
      "item": "dashi in the dipping sauce",
      "verdict": "supported",
-     "quote": "tentsuyu sauce (roughly three parts dashi, one part mirin, and one part shōyu)."
+     "quote": "The most common sauce is tentsuyu sauce (roughly three parts dashi, one part mirin, and one part shōyu)."
     },
     {
      "id": 6,
@@ -5081,12 +5114,23 @@
      "tag": "alcohol",
      "item": "mirin in the dipping sauce",
      "verdict": "supported",
-     "quote": "tentsuyu sauce (roughly three parts dashi, one part mirin, and one part shōyu)."
+     "quote": "The most common sauce is tentsuyu sauce (roughly three parts dashi, one part mirin, and one part shōyu)."
     }
    ],
-   "missing": [],
+   "missing": [
+    {
+     "tag": "mollusc",
+     "item": "squid",
+     "quote": "Kakiage is a type of tempura made with mixed vegetable strips, such as onion, carrot, and burdock, and sometimes including shrimp or squid"
+    },
+    {
+     "tag": "sesame",
+     "item": "sesame oil",
+     "quote": "tempura was traditionally cooked using sesame oil. Many specialty shops still use sesame oil"
+    }
+   ],
    "invented_quotes": 0,
-   "status": "unsupported"
+   "status": "possible_gap"
   },
   {
    "id": "takoyaki",
@@ -5143,9 +5187,15 @@
      "quote": "brushed with takoyaki sauce"
     }
    ],
-   "missing": [],
+   "missing": [
+    {
+     "tag": "meat",
+     "item": "octopus",
+     "quote": "filled with minced or diced octopus (tako)"
+    }
+   ],
    "invented_quotes": 0,
-   "status": "supported"
+   "status": "possible_gap"
   },
   {
    "id": "miso-soup",
@@ -5166,8 +5216,8 @@
      "kind": "contains",
      "tag": "soy",
      "item": "miso and tofu",
-     "verdict": "supported",
-     "quote": "Miso soup (味噌汁 or お味噌汁, miso-shiru or omiso-shiru; お-/o- being honorific) is a traditional Japanese soup consisting of miso in a dashi stock."
+     "verdict": "not_mentioned",
+     "quote": ""
     },
     {
      "id": 2,
@@ -5183,7 +5233,7 @@
      "tag": "wheat",
      "item": "barley or wheat miso",
      "verdict": "supported",
-     "quote": "sometimes rice, barley, or other ingredients."
+     "quote": "Miso is a Japanese seasoning produced by fermenting soybeans with salt and the fungus Aspergillus oryzae, known in Japanese as kōjikin (麹菌), and sometimes rice, barley, or other ingredients."
     },
     {
      "id": 4,
@@ -5191,12 +5241,23 @@
      "tag": "mollusc",
      "item": "clams",
      "verdict": "supported",
-     "quote": "When the soup includes clams such as asari, shijimi, or hamaguri"
+     "quote": "Ingredients may include mushrooms (nameko or shiitake), potato, taro, seaweed, green laver, onion, nira, common bean, mitsuba, shrimp, fish, clams, and sliced daikon."
     }
    ],
-   "missing": [],
-   "invented_quotes": 0,
-   "status": "supported"
+   "missing": [
+    {
+     "tag": "shellfish",
+     "item": "shrimp",
+     "quote": "Ingredients may include mushrooms (nameko or shiitake), potato, taro, seaweed, green laver, onion, nira, common bean, mitsuba, shrimp, fish, clams, and sliced daikon."
+    },
+    {
+     "tag": "meat",
+     "item": "shrimp",
+     "quote": "Ingredients may include mushrooms (nameko or shiitake), potato, taro, seaweed, green laver, onion, nira, common bean, mitsuba, shrimp, fish, clams, and sliced daikon."
+    }
+   ],
+   "invented_quotes": 1,
+   "status": "possible_gap"
   },
   {
    "id": "bibimbap",
@@ -5226,7 +5287,7 @@
      "tag": "sesame",
      "item": "sesame oil and seeds",
      "verdict": "supported",
-     "quote": "sesame oil, red pepper paste (gochujang), and sesame seeds are added."
+     "quote": "In the South Korean version, sesame oil, red pepper paste (gochujang), and sesame seeds are added."
     },
     {
      "id": 3,
@@ -5250,18 +5311,12 @@
      "tag": "beef",
      "item": "beef",
      "verdict": "supported",
-     "quote": "sliced meat (usually beef) are common additions"
+     "quote": "sliced meat (usually beef)"
     }
    ],
-   "missing": [
-    {
-     "tag": "chicken",
-     "item": "chicken",
-     "quote": "or chicken or seafood may be substituted for beef."
-    }
-   ],
+   "missing": [],
    "invented_quotes": 0,
-   "status": "possible_gap"
+   "status": "unsupported"
   },
   {
    "id": "kimchi-fried-rice",
@@ -5330,12 +5385,12 @@
     {
      "tag": "beef",
      "item": "beef",
-     "quote": "however, beef, chicken, bacon, ham, canned tuna, or shrimp can be used"
+     "quote": "however, beef, chicken, bacon, ham, canned tuna, or shrimp can be used."
     },
     {
      "tag": "chicken",
      "item": "chicken",
-     "quote": "however, beef, chicken, bacon, ham, canned tuna, or shrimp can be used"
+     "quote": "however, beef, chicken, bacon, ham, canned tuna, or shrimp can be used."
     }
    ],
    "invented_quotes": 0,
@@ -5377,7 +5432,7 @@
      "tag": "soy",
      "item": "soy garlic or gochujang glaze",
      "verdict": "supported",
-     "quote": "yangnyeom-chikin (양념 치킨, 'seasoned chicken') – fried chicken coated in gochujang-based sweet and spicy sauce."
+     "quote": "Yangnyeom-chikin (양념 치킨, 'seasoned chicken') – fried chicken coated in gochujang-based sweet and spicy sauce."
     },
     {
      "id": 4,
@@ -5444,7 +5499,7 @@
      "tag": "egg",
      "item": "boiled egg",
      "verdict": "supported",
-     "quote": "boiled eggs"
+     "quote": "Boiled eggs and pan-fried mandu (dumplings) were traditionally added to tteokbokki."
     },
     {
      "id": 5,
@@ -5452,7 +5507,7 @@
      "tag": "dairy",
      "item": "cheese",
      "verdict": "supported",
-     "quote": "adding cream, milk, or cheese to the red sauce"
+     "quote": "Rosé tteokbokki is a variation of tteokbokki made by adding cream, milk, or cheese to the red sauce"
     }
    ],
    "missing": [],
@@ -5487,15 +5542,15 @@
      "tag": "soy",
      "item": "soy sauce",
      "verdict": "supported",
-     "quote": "seasoned with soy sauce"
+     "quote": "seasoned with soy sauce and sesame oil."
     },
     {
      "id": 3,
      "kind": "contains",
      "tag": "wheat",
      "item": "soy sauce",
-     "verdict": "supported",
-     "quote": "seasoned with soy sauce"
+     "verdict": "not_mentioned",
+     "quote": ""
     },
     {
      "id": 4,
@@ -5552,7 +5607,7 @@
      "tag": "fish",
      "item": "fish sauce",
      "verdict": "supported",
-     "quote": "fish sauce"
+     "quote": "flavored with tamarind juice, fish sauce"
     },
     {
      "id": 3,
@@ -5602,8 +5657,8 @@
      "kind": "contains",
      "tag": "shellfish",
      "item": "prawns",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "made with prawns as the main ingredient"
     },
     {
      "id": 2,
@@ -5611,7 +5666,7 @@
      "tag": "fish",
      "item": "fish sauce",
      "verdict": "supported",
-     "quote": "When the meat is cooked, final flavorings whose taste is destroyed by heat, such as fish sauce and lime juice, are added."
+     "quote": "fish sauce and lime juice, are added"
     },
     {
      "id": 3,
@@ -5619,15 +5674,15 @@
      "tag": "dairy",
      "item": "evaporated milk",
      "verdict": "supported",
-     "quote": "Yet other ingredients may also be used, depending on the exact variety of tom yam, such as evaporated milk."
+     "quote": "Evaporated milk or non-dairy creamer powder is added to the broth"
     },
     {
      "id": 4,
      "kind": "may contain",
      "tag": "mollusc",
      "item": "squid",
-     "verdict": "supported",
-     "quote": "Tom yam po taek (Thai: ต๊มยำโป็ะแตก) or tom yam thale (Thai: ต๊มยำทะเล) is a variant of the soup with mixed seafood, like prawns, squid, clams and pieces of fish."
+     "verdict": "not_mentioned",
+     "quote": ""
     }
    ],
    "missing": [
@@ -5640,9 +5695,14 @@
      "tag": "chicken",
      "item": "chicken",
      "quote": "Various meats are added next, commonly fish, shrimp, mixed seafood, pork, or chicken."
+    },
+    {
+     "tag": "meat",
+     "item": "pork, chicken, and seafood",
+     "quote": "This soup features a variety of main ingredients, including shrimp, pork, chicken, and seafood."
     }
    ],
-   "invented_quotes": 1,
+   "invented_quotes": 0,
    "status": "possible_gap"
   },
   {
@@ -5665,7 +5725,7 @@
      "tag": "fish",
      "item": "fish sauce",
      "verdict": "supported",
-     "quote": "a pinch of palm sugar and fish sauce"
+     "quote": "fish sauce"
     },
     {
      "id": 2,
@@ -5673,23 +5733,23 @@
      "tag": "shellfish",
      "item": "shrimp paste in the curry paste",
      "verdict": "supported",
-     "quote": "shrimp paste and salt"
+     "quote": "shrimp paste"
     },
     {
      "id": 3,
      "kind": "may contain",
      "tag": "chicken",
      "item": "chicken",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "meat"
     },
     {
      "id": 4,
      "kind": "may contain",
      "tag": "beef",
      "item": "beef",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "meat"
     }
    ],
    "missing": [],
@@ -5716,7 +5776,7 @@
      "tag": "sesame",
      "item": "sesame seeds or mung beans on top",
      "verdict": "supported",
-     "quote": "Sometimes, the sticky rice is topped with crispy yellow mung beans."
+     "quote": "Optional toppings for mango sticky rice include roasted mung beans and toasted sesame seeds"
     }
    ],
    "missing": [],
@@ -5794,7 +5854,7 @@
      "tag": "fish",
      "item": "fish sauce",
      "verdict": "supported",
-     "quote": "Thai fish sauce"
+     "quote": "The main seasonings are soy sauce, Thai fish sauce, oyster sauce (optional)"
     },
     {
      "id": 2,
@@ -5802,15 +5862,15 @@
      "tag": "mollusc",
      "item": "oyster sauce",
      "verdict": "supported",
-     "quote": "oyster sauce (optional)"
+     "quote": "The main seasonings are soy sauce, Thai fish sauce, oyster sauce (optional)"
     },
     {
      "id": 3,
      "kind": "contains",
      "tag": "egg",
      "item": "fried egg on top",
-     "verdict": "supported",
-     "quote": "optionally topped with fried eggs"
+     "verdict": "contradicted",
+     "quote": "It is served with rice and optionally topped with fried eggs."
     },
     {
      "id": 4,
@@ -5818,15 +5878,15 @@
      "tag": "soy",
      "item": "soy sauce",
      "verdict": "supported",
-     "quote": "soy sauce"
+     "quote": "The main seasonings are soy sauce, Thai fish sauce, oyster sauce (optional)"
     },
     {
      "id": 5,
      "kind": "contains",
      "tag": "wheat",
      "item": "soy sauce",
-     "verdict": "supported",
-     "quote": "soy sauce"
+     "verdict": "not_mentioned",
+     "quote": ""
     },
     {
      "id": 6,
@@ -5834,7 +5894,7 @@
      "tag": "chicken",
      "item": "minced chicken",
      "verdict": "supported",
-     "quote": "Phat kaphrao consists of meat such as pork, chicken, beef"
+     "quote": "Phat kaphrao consists of meat such as pork, chicken, beef, or seafood stir fried with holy basil and garlic."
     },
     {
      "id": 7,
@@ -5842,7 +5902,7 @@
      "tag": "pork",
      "item": "minced pork",
      "verdict": "supported",
-     "quote": "Phat kaphrao consists of meat such as pork, chicken, beef"
+     "quote": "Phat kaphrao consists of meat such as pork, chicken, beef, or seafood stir fried with holy basil and garlic."
     },
     {
      "id": 8,
@@ -5850,12 +5910,12 @@
      "tag": "beef",
      "item": "minced beef",
      "verdict": "supported",
-     "quote": "Phat kaphrao consists of meat such as pork, chicken, beef"
+     "quote": "Phat kaphrao consists of meat such as pork, chicken, beef, or seafood stir fried with holy basil and garlic."
     }
    ],
    "missing": [],
    "invented_quotes": 0,
-   "status": "supported"
+   "status": "conflict"
   },
   {
    "id": "pho",
@@ -5876,8 +5936,8 @@
      "kind": "contains",
      "tag": "beef",
      "item": "beef and beef broth",
-     "verdict": "supported",
-     "quote": "consisting of broth, rice noodles (bánh phở), herbs, and meat – usually beef"
+     "verdict": "not_mentioned",
+     "quote": ""
     },
     {
      "id": 2,
@@ -5909,12 +5969,12 @@
      "tag": "chicken",
      "item": "chicken (pho ga)",
      "verdict": "supported",
-     "quote": "sometimes chicken (phở gà)."
+     "quote": "and sometimes chicken (phở gà)."
     }
    ],
    "missing": [],
-   "invented_quotes": 0,
-   "status": "supported"
+   "invented_quotes": 1,
+   "status": "unsupported"
   },
   {
    "id": "banh-mi",
@@ -5935,8 +5995,8 @@
      "kind": "contains",
      "tag": "meat",
      "item": "pâté and cold cuts",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "along with the liver pâté and vegetables like carrot or cucumbers."
     },
     {
      "id": 2,
@@ -5944,15 +6004,15 @@
      "tag": "wheat",
      "item": "baguette",
      "verdict": "supported",
-     "quote": "It is a short baguette with thin, crisp crust and a soft, airy texture, usually made with mixed rice flour and wheat flour."
+     "quote": "It is a short baguette"
     },
     {
      "id": 3,
      "kind": "may contain",
      "tag": "pork",
      "item": "pâté and cold cuts",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "made with various Vietnamese cold cuts, such as sliced pork or pork belly"
     },
     {
      "id": 4,
@@ -5960,7 +6020,7 @@
      "tag": "egg",
      "item": "mayonnaise",
      "verdict": "supported",
-     "quote": "combined with condiments from French cuisine such as pâté, along with red chili and mayonnaise."
+     "quote": "along with red chili and mayonnaise."
     },
     {
      "id": 5,
@@ -5968,7 +6028,7 @@
      "tag": "soy",
      "item": "soy or Maggi seasoning",
      "verdict": "supported",
-     "quote": "Common condiments include spicy chili sauce, sliced chilis, seasoning sauce, and mayonnaise."
+     "quote": "seasoning sauce"
     },
     {
      "id": 6,
@@ -5976,12 +6036,12 @@
      "tag": "fish",
      "item": "fish sauce",
      "verdict": "supported",
-     "quote": "Bánh mì bì (shredded pork sandwich) –  shredded pork or pork skin, doused with fish sauce"
+     "quote": "doused with fish sauce"
     }
    ],
    "missing": [],
-   "invented_quotes": 2,
-   "status": "unsupported"
+   "invented_quotes": 0,
+   "status": "supported"
   },
   {
    "id": "goi-cuon",
@@ -6003,7 +6063,7 @@
      "tag": "shellfish",
      "item": "prawns",
      "verdict": "supported",
-     "quote": "traditionally consisting of pork, prawn, vegetables, bún"
+     "quote": "consisting of pork, prawn, vegetables, bún (rice vermicelli)"
     },
     {
      "id": 2,
@@ -6011,7 +6071,7 @@
      "tag": "pork",
      "item": "pork slices",
      "verdict": "supported",
-     "quote": "traditionally consisting of pork, prawn, vegetables, bún"
+     "quote": "consisting of pork, prawn, vegetables"
     },
     {
      "id": 3,
@@ -6019,7 +6079,7 @@
      "tag": "peanut",
      "item": "peanut hoisin dip",
      "verdict": "supported",
-     "quote": "Alternatively, gỏi cuốn can be served with peanut sauce"
+     "quote": "Gỏi cuốn can be served with peanut sauce"
     },
     {
      "id": 4,
@@ -6043,7 +6103,7 @@
      "tag": "fish",
      "item": "fish sauce dip (nuoc cham)",
      "verdict": "supported",
-     "quote": "such as nước chấm, a condiment based on fish sauce."
+     "quote": "nước chấm, a condiment based on fish sauce"
     }
    ],
    "missing": [],
@@ -6070,7 +6130,7 @@
      "tag": "chicken",
      "item": "chicken",
      "verdict": "supported",
-     "quote": "chicken, turkey meat, beef, falafel or veal"
+     "quote": "it may also be made with chicken"
     },
     {
      "id": 2,
@@ -6078,15 +6138,15 @@
      "tag": "wheat",
      "item": "pita or wrap",
      "verdict": "supported",
-     "quote": "flatbread such as pita, shrak (saj), laffa or lavash"
+     "quote": "wrapped in Syrian pita"
     },
     {
      "id": 3,
      "kind": "may contain",
      "tag": "dairy",
      "item": "yoghurt marinade or sauce",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "contradicted",
+     "quote": "commonly served with tahina sauce instead of yogurt"
     },
     {
      "id": 4,
@@ -6094,7 +6154,7 @@
      "tag": "sesame",
      "item": "tahini sauce",
      "verdict": "supported",
-     "quote": "tarator sauce is made from garlic, tahini sauce, lemon"
+     "quote": "Tarator sauce is made from garlic, tahini sauce"
     },
     {
      "id": 5,
@@ -6110,7 +6170,7 @@
      "tag": "beef",
      "item": "beef or lamb shawarma",
      "verdict": "supported",
-     "quote": "chicken, turkey meat, beef"
+     "quote": "beef"
     },
     {
      "id": 7,
@@ -6118,12 +6178,12 @@
      "tag": "mutton",
      "item": "lamb shawarma",
      "verdict": "supported",
-     "quote": "lamb or mutton"
+     "quote": "Traditionally made with lamb or mutton"
     }
    ],
    "missing": [],
    "invented_quotes": 0,
-   "status": "supported"
+   "status": "conflict"
   },
   {
    "id": "falafel",
@@ -6196,7 +6256,7 @@
      "tag": "wheat",
      "item": "pita bread",
      "verdict": "supported",
-     "quote": "it is usually eaten as a dip with pita bread."
+     "quote": "usually eaten as a dip with pita bread."
     }
    ],
    "missing": [],
@@ -6223,7 +6283,7 @@
      "tag": "meat",
      "item": "meat filling (usually beef or chicken)",
      "verdict": "supported",
-     "quote": "A taco can be made with a variety of fillings, including beef, pork, chicken, seafood, beans, vegetables, and cheese"
+     "quote": "A taco can be made with a variety of fillings, including beef, pork, chicken"
     },
     {
      "id": 2,
@@ -6231,7 +6291,7 @@
      "tag": "beef",
      "item": "beef",
      "verdict": "supported",
-     "quote": "A taco can be made with a variety of fillings, including beef, pork, chicken, seafood, beans, vegetables, and cheese"
+     "quote": "including beef, pork, chicken"
     },
     {
      "id": 3,
@@ -6239,7 +6299,7 @@
      "tag": "chicken",
      "item": "chicken",
      "verdict": "supported",
-     "quote": "A taco can be made with a variety of fillings, including beef, pork, chicken, seafood, beans, vegetables, and cheese"
+     "quote": "including beef, pork, chicken"
     },
     {
      "id": 4,
@@ -6247,7 +6307,7 @@
      "tag": "wheat",
      "item": "flour tortillas",
      "verdict": "supported",
-     "quote": "corn- or wheat-based tortilla topped with a filling"
+     "quote": "small hand-sized corn- or wheat-based tortilla"
     },
     {
      "id": 5,
@@ -6255,14 +6315,29 @@
      "tag": "dairy",
      "item": "cheese and sour cream",
      "verdict": "supported",
-     "quote": "garnished with various condiments, such as salsa, guacamole, or sour cream, and vegetables, such as lettuce, coriander, onion, tomatoes, and chiles."
+     "quote": "cheese, and garnished with various condiments, such as salsa, guacamole, or sour cream"
     }
    ],
    "missing": [
     {
+     "tag": "fish",
+     "item": "small fish",
+     "quote": "indigenous people living in the lake region of the Valley of Mexico traditionally ate tacos filled with small fish."
+    },
+    {
      "tag": "pork",
      "item": "pork",
-     "quote": "A taco can be made with a variety of fillings, including beef, pork, chicken, seafood, beans, vegetables, and cheese"
+     "quote": "A taco can be made with a variety of fillings, including beef, pork, chicken"
+    },
+    {
+     "tag": "lard",
+     "item": "lard",
+     "quote": "Tacos de cazo (literally \"bucket tacos\") for which a metal bowl filled with lard is typically used as a deep-fryer."
+    },
+    {
+     "tag": "mutton",
+     "item": "goat",
+     "quote": "Tacos de birria (stewed meat tacos) are made with goat or beef roasted or stewed with spices"
     }
    ],
    "invented_quotes": 0,
@@ -6296,7 +6371,7 @@
      "tag": "wheat",
      "item": "flour tortilla",
      "verdict": "supported",
-     "quote": "consisting of a flour tortilla wrapped into a sealed cylindrical shape"
+     "quote": "consisting of a flour tortilla"
     },
     {
      "id": 3,
@@ -6312,7 +6387,7 @@
      "tag": "beef",
      "item": "beef",
      "verdict": "supported",
-     "quote": "most often a meat such as beef, chicken, or pork"
+     "quote": "a meat such as beef, chicken, or pork"
     },
     {
      "id": 5,
@@ -6320,18 +6395,12 @@
      "tag": "chicken",
      "item": "chicken",
      "verdict": "supported",
-     "quote": "most often a meat such as beef, chicken, or pork"
+     "quote": "a meat such as beef, chicken, or pork"
     }
    ],
-   "missing": [
-    {
-     "tag": "pork",
-     "item": "pork",
-     "quote": "most often a meat such as beef, chicken, or pork"
-    }
-   ],
+   "missing": [],
    "invented_quotes": 0,
-   "status": "possible_gap"
+   "status": "supported"
   },
   {
    "id": "nachos",
@@ -6361,7 +6430,7 @@
      "tag": "beef",
      "item": "minced beef",
      "verdict": "supported",
-     "quote": "meats (such as ground beef or grilled chicken)"
+     "quote": "ground beef"
     }
    ],
    "missing": [],

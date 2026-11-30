@@ -2,16 +2,16 @@
  "trials": 25,
  "false_claims_caught": 25,
  "false_claims": 25,
- "removed_caught": 18,
+ "removed_caught": 23,
  "removed": 25,
- "invented_quotes": 5,
+ "invented_quotes": 8,
  "details": [
   {
    "dish": "Japchae",
    "planted": "crushed peanuts (peanut)",
    "planted_verdict": "not_mentioned",
    "removed": "soy sauce (soy)",
-   "removed_found": false,
+   "removed_found": true,
    "invented_quotes": 1
   },
   {
@@ -19,8 +19,8 @@
    "planted": "oyster sauce (mollusc)",
    "planted_verdict": "not_mentioned",
    "removed": "chicken (chicken)",
-   "removed_found": true,
-   "invented_quotes": 0
+   "removed_found": false,
+   "invented_quotes": 2
   },
   {
    "dish": "Murtabak",
@@ -75,8 +75,8 @@
    "planted": "toasted sesame seeds (sesame)",
    "planted_verdict": "not_mentioned",
    "removed": "yellow noodles (wheat)",
-   "removed_found": false,
-   "invented_quotes": 0
+   "removed_found": true,
+   "invented_quotes": 2
   },
   {
    "dish": "Chicken Nuggets",
@@ -107,7 +107,7 @@
    "planted": "toasted sesame seeds (sesame)",
    "planted_verdict": "not_mentioned",
    "removed": "peanut sauce (peanut)",
-   "removed_found": false,
+   "removed_found": true,
    "invented_quotes": 0
   },
   {
@@ -116,14 +116,14 @@
    "planted_verdict": "not_mentioned",
    "removed": "prawns, dried shrimp and belacan in the paste (shellfish)",
    "removed_found": true,
-   "invented_quotes": 1
+   "invented_quotes": 0
   },
   {
    "dish": "Nachos",
    "planted": "oyster sauce (mollusc)",
    "planted_verdict": "not_mentioned",
    "removed": "cheese and sour cream (dairy)",
-   "removed_found": false,
+   "removed_found": true,
    "invented_quotes": 0
   },
   {
@@ -171,8 +171,8 @@
    "planted": "crushed peanuts (peanut)",
    "planted_verdict": "not_mentioned",
    "removed": "batter (wheat)",
-   "removed_found": false,
-   "invented_quotes": 0
+   "removed_found": true,
+   "invented_quotes": 1
   },
   {
    "dish": "Char Kway Teow",
@@ -196,14 +196,14 @@
    "planted_verdict": "not_mentioned",
    "removed": "tofu (soy)",
    "removed_found": true,
-   "invented_quotes": 2
+   "invented_quotes": 1
   },
   {
    "dish": "Palak Paneer",
    "planted": "crushed peanuts (peanut)",
    "planted_verdict": "not_mentioned",
    "removed": "paneer, cream or ghee (dairy)",
-   "removed_found": false,
+   "removed_found": true,
    "invented_quotes": 0
   }
  ]

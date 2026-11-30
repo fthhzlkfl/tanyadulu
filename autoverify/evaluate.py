@@ -63,10 +63,30 @@ def mutate(dish: dict, false_claim, true_claim) -> dict:
     return d
 
 
+def _split(label: str) -> tuple[str, str]:
+    """'crushed peanuts (peanut)' -> ('crushed peanuts', 'peanut')"""
+    item, tag = label.rsplit(" (", 1)
+    return item, tag.rstrip(")")
+
+
+def replay_cases(earlier: dict, dishes: dict) -> list:
+    """The same dishes, planted claims and removed claims as an earlier evaluation, for a fair comparison."""
+    by_name = {d["name"]: d for d in dishes.values()}
+    cases = []
+    for t in earlier["details"]:
+        dish = by_name[t["dish"]]
+        f_item, f_tag = _split(t["planted"])
+        r_item, _ = _split(t["removed"])
+        removed = next(x for x in dish["contains"] if x["item"] == r_item)
+        cases.append((dish, (f_tag, f_item), removed))
+    return cases
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--sample", type=int, default=25)
     ap.add_argument("--seed", type=int, default=7)
+    ap.add_argument("--replay", help="re-run the same planted errors as an earlier evaluation.json")
     args = ap.parse_args(argv)
 
     runner.load_env()
@@ -78,20 +98,25 @@ def main(argv=None) -> int:
     dishes = {d["id"]: d for d in json.loads((root / "src/data/dishes.json").read_text(encoding="utf-8"))}
     baseline = json.loads((root / "reports/verification.json").read_text(encoding="utf-8"))
     rng = random.Random(args.seed)
-
-    candidates = [r for r in baseline["results"] if r.get("sources_ok") and r["id"] in dishes]
-    rng.shuffle(candidates)
     trials, false_caught, false_total, removed_caught, removed_total = [], 0, 0, 0, 0
     with httpx.Client(timeout=25) as client:
-        for base in candidates:
-            if len(trials) >= args.sample:
-                break
-            dish = dishes[base["id"]]
-            texts = [runner.sources.fetch(s["url"], runner.CACHE / "sources", client) for s in dish["sources"]]
-            text = " ".join(s.text for s in texts if s.ok)
-            fc, tc = plant_false_claim(dish, text, rng), pick_true_claim(dish, base)
-            if not fc or not tc:
-                continue
+        if args.replay:
+            cases = replay_cases(json.loads(Path(args.replay).read_text(encoding="utf-8")), dishes)
+        else:
+            cases = []
+            candidates = [r for r in baseline["results"] if r.get("sources_ok") and r["id"] in dishes]
+            rng.shuffle(candidates)
+            for base in candidates:
+                if len(cases) >= args.sample:
+                    break
+                dish = dishes[base["id"]]
+                texts = [runner.sources.fetch(s["url"], runner.CACHE / "sources", client) for s in dish["sources"]]
+                text = " ".join(s.text for s in texts if s.ok)
+                fc, tc = plant_false_claim(dish, text, rng), pick_true_claim(dish, base)
+                if fc and tc:
+                    cases.append((dish, fc, tc))
+
+        for dish, fc, tc in cases:
             stats = {"ai_calls": 0, "cached": 0, "errors": 0}
             result = runner.check_dish(mutate(dish, fc, tc), client, api_key, stats)
             planted = next(c for c in result["claims"] if c["item"] == fc[1])

@@ -15,7 +15,7 @@ import time
 import httpx
 
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-PROMPT_VERSION = "3"  # bump when the prompt changes, so cached answers are not reused
+PROMPT_VERSION = "4"  # bump when the prompt changes, so cached answers are not reused
 
 TAG_HINTS = {
     "peanut": "peanuts, groundnuts, kacang tanah, peanut sauce",
@@ -52,16 +52,18 @@ For EACH claim decide what the SOURCE TEXT below says:
 For "supported" and "contradicted", "quote" MUST be words copied exactly from the source text, at most 20 words.
 For "not_mentioned", "quote" is "".
 
-Then list "missing": ingredients the source names as part of this dish that belong to one of these allergen or
-diet groups but are NOT covered by any claim. Groups: {groups}. Give each with "tag" (group id), "item" and an exact
-"quote" from the source.
-Only list an ingredient if the source presents it as part of the usual recipe of THIS dish as commonly served.
-Do NOT list: regional or foreign variants (for example a version from another country), other dishes or snacks
-the page mentions, toppings or fillings described as one of many options, historical versions, or optional garnishes.
+Then go through this CHECKLIST of allergen and diet groups that no claim covers yet. For EACH group, decide
+whether the source names an ingredient from that group as part of the usual recipe of THIS dish:
+{groups}
+Answer every group, one entry each: "in_dish" true or false. When true, give "item" and an exact "quote" from the source.
+Count it only if the source presents it as part of the usual recipe of this dish as commonly served. Do NOT count:
+regional or foreign variants, other dishes the page mentions, toppings or fillings described as one of many options,
+historical versions, optional garnishes, or food served on the side (for example bread or rice eaten with a curry).
+Coconut and coconut milk are NOT dairy. Rice, rice flour, cornstarch and tapioca are NOT wheat.
 
 Reply with ONLY this JSON:
 {{"claims": [{{"id": 1, "verdict": "supported|contradicted|not_mentioned", "quote": "..."}}],
-  "missing": [{{"tag": "...", "item": "...", "quote": "..."}}]}}
+  "groups": [{{"tag": "...", "in_dish": false, "item": "", "quote": ""}}]}}
 
 SOURCE TEXT:
 {sources}
@@ -76,9 +78,19 @@ def build_claims(dish: dict) -> list[dict]:
     return claims
 
 
+# "meat" is the generic group for dishes whose meat varies; a named meat already covers it.
+NAMED_MEATS = {"pork", "beef", "chicken", "mutton"}
+
+
+def covered_tags(claims: list[dict]) -> set[str]:
+    tags = {c["tag"] for c in claims}
+    return tags | {"meat"} if tags & NAMED_MEATS else tags
+
+
 def build_prompt(dish: dict, claims: list[dict], sources_text: str) -> str:
     lines = "\n".join(f"{c['id']}. {c['kind']}: {c['item']} (group: {c['tag']})" for c in claims)
-    groups = "; ".join(f"{t} ({hint})" for t, hint in TAG_HINTS.items())
+    claimed = covered_tags(claims)
+    groups = "\n".join(f"- {t}: {hint}" for t, hint in TAG_HINTS.items() if t not in claimed)
     return PROMPT.format(name=dish["name"], description=dish.get("description", ""),
                          claims=lines, groups=groups, sources=sources_text)
 
@@ -131,7 +143,7 @@ def grade(dish: dict, claims: list[dict], answer: dict, source_text: str) -> dic
     """Combine the AI answer with the quote check into one result for the dish."""
     source_norm = normalize(source_text)
     by_id = {a.get("id"): a for a in answer.get("claims", []) if isinstance(a, dict)}
-    claimed_tags = {c["tag"] for c in claims}
+    claimed_tags = covered_tags(claims)
     graded, invented = [], 0
     for c in claims:
         a = by_id.get(c["id"], {})
@@ -144,7 +156,12 @@ def grade(dish: dict, claims: list[dict], answer: dict, source_text: str) -> dic
         graded.append({**c, "verdict": verdict, "quote": quote})
 
     missing = []
-    for m in answer.get("missing", []) if isinstance(answer.get("missing"), list) else []:
+    # Checklist answers ("groups", prompt v4) or a free list ("missing", earlier prompts).
+    groups = answer.get("groups") if isinstance(answer.get("groups"), list) else []
+    found = [g for g in groups if isinstance(g, dict) and g.get("in_dish") is True]
+    if isinstance(answer.get("missing"), list):
+        found += answer["missing"]
+    for m in found:
         if not isinstance(m, dict) or m.get("tag") not in TAG_HINTS or m.get("tag") in claimed_tags:
             continue
         quote = str(m.get("quote") or "")[:300]
