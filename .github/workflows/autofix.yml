@@ -63,18 +63,32 @@ jobs:
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Open the pull request
+      # One branch and one pull request: each run replaces the open AutoFix pull request
+      # with its latest drafts instead of opening another one. If a reviewer has pushed
+      # their own edits to that branch, the run leaves it alone and only adds a comment.
+      - name: Open or update the pull request
         if: steps.fix.outputs.changed == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
+          BRANCH: autofix/latest
         run: |
-          branch="autofix/$(date -u +%Y-%m-%d)-${{ github.run_number }}"
+          title="AutoFix: data fixes from AutoVerify ($(date -u +%Y-%m-%d))"
           git config user.name "autofix-bot"
           git config user.email "autofix-bot@users.noreply.github.com"
-          git switch -c "$branch"
+          pr=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$pr" ] && git fetch origin "$BRANCH"; then
+            if git log --format=%an "origin/main..origin/$BRANCH" | grep -qv '^autofix-bot$'; then
+              gh pr comment "$pr" --body "AutoFix run ${{ github.run_number }} drafted new fixes, but this branch has reviewer edits, so it was not overwritten. Merge or close this pull request and the next run will open a fresh one."
+              exit 0
+            fi
+          fi
+          git switch -C "$BRANCH"
           git add src/data/dishes.json reports/autofix.json reports/autofix-pr.md
           git commit -m "fix(data): AutoFix additions from the latest AutoVerify run"
-          git push -u origin "$branch"
-          gh pr create --base main --head "$branch" \
-            --title "AutoFix: data fixes from AutoVerify ($(date -u +%Y-%m-%d))" \
-            --body-file reports/autofix-pr.md
+          git push --force origin "$BRANCH"
+          if [ -n "$pr" ]; then
+            gh pr edit "$pr" --title "$title" --body-file reports/autofix-pr.md
+            gh pr comment "$pr" --body "Updated by AutoFix run ${{ github.run_number }} with the latest drafts."
+          else
+            gh pr create --base main --head "$BRANCH" --title "$title" --body-file reports/autofix-pr.md
+          fi

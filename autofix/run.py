@@ -228,7 +228,9 @@ def pr_body(d: dict) -> str:
     if d["skipped"]:
         lines += ["", "### Skipped by the AI", ""]
         lines += [f"- {e['dish']}: {e.get('reason') or 'not an ingredient'}" for e in d["skipped"]]
-    lines += ["", "Merge to publish the changes; Vercel redeploys and AutoVerify re-checks the edited dishes."]
+    lines += ["", "Merge to publish the changes; Vercel redeploys and AutoVerify re-checks the edited dishes. "
+              "Until then, each AutoFix run replaces this pull request with its latest drafts, unless you have "
+              "pushed your own edits to the branch."]
     return "\n".join(lines) + "\n"
 
 
