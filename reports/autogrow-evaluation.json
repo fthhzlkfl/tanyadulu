@@ -1,0 +1,3375 @@
+{
+ "seconds": 959,
+ "stats": {
+  "ai_calls": 157,
+  "cached": 0,
+  "errors": 0
+ },
+ "tested": 79,
+ "accepted": 76,
+ "rejected": [
+  {
+   "name": "Pancakes",
+   "reasons": [
+    "AI skipped it: The article describes pancakes generally and globally, rather than one specific dish or drink commonly served in Malaysia and Singapore."
+   ]
+  },
+  {
+   "name": "California Roll",
+   "reasons": [
+    "the source contradicts 'mayonnaise': \"Other food writers state that the cucumber, mayonnaise, and sesame seed were originally missing\""
+   ]
+  },
+  {
+   "name": "Chicken Shawarma",
+   "reasons": [
+    "the source contradicts 'yogurt': \"commonly served with tahina sauce instead of yogurt for kashrut reasons.\""
+   ]
+  }
+ ],
+ "demoted": 1,
+ "kept_red": 152,
+ "invented_quotes": 4,
+ "gaps_added": 63,
+ "draft": {
+  "dishes": 78,
+  "curated_groups": 392,
+  "warned": 299,
+  "recall_pct": 76.3,
+  "curated_red": 184,
+  "red_warned": 170,
+  "red_recall_pct": 92.4,
+  "red_as_red_pct": 74.5,
+  "extra_groups": 59
+ },
+ "final": {
+  "dishes": 76,
+  "curated_groups": 378,
+  "warned": 321,
+  "recall_pct": 84.9,
+  "curated_red": 179,
+  "red_warned": 176,
+  "red_recall_pct": 98.3,
+  "red_as_red_pct": 80.4,
+  "extra_groups": 97
+ },
+ "rows": [
+  {
+   "id": "nasi-kerabu",
+   "name": "Nasi Kerabu",
+   "article": "Nasi kerabu",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 3,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 6,
+    "warned": 5,
+    "missed": [
+     "beef"
+    ],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "mollusc"
+    ]
+   },
+   "final": {
+    "curated": 6,
+    "warned": 5,
+    "missed": [
+     "beef"
+    ],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "mollusc"
+    ]
+   }
+  },
+  {
+   "id": "banana-leaf-rice",
+   "name": "Banana Leaf Rice",
+   "article": "Malaysian Indian cuisine",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 0,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 5,
+    "warned": 0,
+    "missed": [
+     "chicken",
+     "dairy",
+     "fish",
+     "meat",
+     "mutton"
+    ],
+    "curated_red": 0,
+    "red_warned": 0,
+    "red_as_red": 0,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 5,
+    "warned": 0,
+    "missed": [
+     "chicken",
+     "dairy",
+     "fish",
+     "meat",
+     "mutton"
+    ],
+    "curated_red": 0,
+    "red_warned": 0,
+    "red_as_red": 0,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "ais-kacang",
+   "name": "Ais Kacang",
+   "article": "Ais kacang",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 2,
+    "warned": 2,
+    "missed": [],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 2,
+    "warned": 2,
+    "missed": [],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "nasi-dagang",
+   "name": "Nasi Dagang",
+   "article": "Nasi dagang",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 3,
+    "warned": 3,
+    "missed": [],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 3,
+    "warned": 3,
+    "missed": [],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "mee-siam",
+   "name": "Mee Siam",
+   "article": "Mee siam",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 4,
+    "warned": 3,
+    "missed": [
+     "peanut"
+    ],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "chicken",
+     "fish",
+     "meat",
+     "pork"
+    ]
+   },
+   "final": {
+    "curated": 4,
+    "warned": 3,
+    "missed": [
+     "peanut"
+    ],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "chicken",
+     "fish",
+     "meat",
+     "pork"
+    ]
+   }
+  },
+  {
+   "id": "ayam-berempah",
+   "name": "Ayam Goreng Berempah",
+   "article": "Ayam goreng",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 4,
+    "warned": 2,
+    "missed": [
+     "egg",
+     "wheat"
+    ],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": [
+     "shellfish",
+     "soy",
+     "tree_nut"
+    ]
+   },
+   "final": {
+    "curated": 4,
+    "warned": 2,
+    "missed": [
+     "egg",
+     "wheat"
+    ],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": [
+     "shellfish",
+     "soy",
+     "tree_nut"
+    ]
+   }
+  },
+  {
+   "id": "ikan-bakar",
+   "name": "Ikan Bakar",
+   "article": "Ikan bakar",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "possible_gap",
+   "gaps_added": 1,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 4,
+    "warned": 3,
+    "missed": [
+     "soy"
+    ],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "dairy",
+     "tree_nut"
+    ]
+   },
+   "final": {
+    "curated": 4,
+    "warned": 4,
+    "missed": [],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "dairy",
+     "tree_nut"
+    ]
+   }
+  },
+  {
+   "id": "lontong",
+   "name": "Lontong",
+   "article": "Lontong",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "possible_gap",
+   "gaps_added": 1,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 4,
+    "warned": 4,
+    "missed": [],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "chicken",
+     "meat",
+     "mollusc"
+    ]
+   },
+   "final": {
+    "curated": 4,
+    "warned": 4,
+    "missed": [],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "chicken",
+     "fish",
+     "meat",
+     "mollusc"
+    ]
+   }
+  },
+  {
+   "id": "roti-john",
+   "name": "Roti John",
+   "article": "Roti john",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 3,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 7,
+    "warned": 5,
+    "missed": [
+     "beef",
+     "dairy"
+    ],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": [
+     "mutton"
+    ]
+   },
+   "final": {
+    "curated": 7,
+    "warned": 5,
+    "missed": [
+     "beef",
+     "dairy"
+    ],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": [
+     "mutton"
+    ]
+   }
+  },
+  {
+   "id": "pisang-goreng",
+   "name": "Pisang Goreng",
+   "article": "Banana fritter",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 2,
+    "warned": 1,
+    "missed": [
+     "egg"
+    ],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "soy"
+    ]
+   },
+   "final": {
+    "curated": 2,
+    "warned": 1,
+    "missed": [
+     "egg"
+    ],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "soy"
+    ]
+   }
+  },
+  {
+   "id": "ayam-penyet",
+   "name": "Ayam Penyet",
+   "article": "Ayam penyet",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 4,
+    "warned": 4,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": [
+     "fish"
+    ]
+   },
+   "final": {
+    "curated": 4,
+    "warned": 4,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": [
+     "fish"
+    ]
+   }
+  },
+  {
+   "id": "gado-gado",
+   "name": "Gado-gado",
+   "article": "Gado-gado",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 3,
+    "demoted": 1,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 4,
+    "warned": 4,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": [
+     "tree_nut"
+    ]
+   },
+   "final": {
+    "curated": 4,
+    "warned": 4,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": [
+     "tree_nut"
+    ]
+   }
+  },
+  {
+   "id": "har-gow",
+   "name": "Har Gow",
+   "article": "Har gow",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "possible_gap",
+   "gaps_added": 1,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 5,
+    "warned": 3,
+    "missed": [
+     "meat",
+     "pork"
+    ],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 5,
+    "warned": 4,
+    "missed": [
+     "pork"
+    ],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "siu-mai",
+   "name": "Siu Mai",
+   "article": "Shumai",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "possible_gap",
+   "gaps_added": 3,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 4,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 8,
+    "warned": 7,
+    "missed": [
+     "egg"
+    ],
+    "curated_red": 4,
+    "red_warned": 4,
+    "red_as_red": 4,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 8,
+    "warned": 7,
+    "missed": [
+     "egg"
+    ],
+    "curated_red": 4,
+    "red_warned": 4,
+    "red_as_red": 4,
+    "red_missed": [],
+    "extra": [
+     "alcohol",
+     "chicken",
+     "lard"
+    ]
+   }
+  },
+  {
+   "id": "claypot-chicken-rice",
+   "name": "Claypot Chicken Rice",
+   "article": "Claypot rice",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 4,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 9,
+    "warned": 6,
+    "missed": [
+     "alcohol",
+     "mollusc",
+     "sesame"
+    ],
+    "curated_red": 4,
+    "red_warned": 4,
+    "red_as_red": 4,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 9,
+    "warned": 6,
+    "missed": [
+     "alcohol",
+     "mollusc",
+     "sesame"
+    ],
+    "curated_red": 4,
+    "red_warned": 4,
+    "red_as_red": 4,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "pan-mee",
+   "name": "Pan Mee",
+   "article": "Banmian",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 4,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 6,
+    "warned": 6,
+    "missed": [],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": [
+     "shellfish"
+    ]
+   },
+   "final": {
+    "curated": 6,
+    "warned": 6,
+    "missed": [],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": [
+     "shellfish"
+    ]
+   }
+  },
+  {
+   "id": "yang-chow-fried-rice",
+   "name": "Yang Chow Fried Rice",
+   "article": "Yangzhou fried rice",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "possible_gap",
+   "gaps_added": 2,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 3,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 8,
+    "warned": 5,
+    "missed": [
+     "lard",
+     "mollusc",
+     "soy"
+    ],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": [
+     "alcohol"
+    ]
+   },
+   "final": {
+    "curated": 8,
+    "warned": 6,
+    "missed": [
+     "lard",
+     "mollusc"
+    ],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": [
+     "alcohol",
+     "chicken"
+    ]
+   }
+  },
+  {
+   "id": "kung-pao-chicken",
+   "name": "Kung Pao Chicken",
+   "article": "Kung Pao chicken",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 8,
+    "warned": 6,
+    "missed": [
+     "sesame",
+     "tree_nut"
+    ],
+    "curated_red": 5,
+    "red_warned": 5,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 8,
+    "warned": 6,
+    "missed": [
+     "sesame",
+     "tree_nut"
+    ],
+    "curated_red": 5,
+    "red_warned": 5,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "sweet-sour-pork",
+   "name": "Sweet and Sour Pork",
+   "article": "Sweet and sour pork",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 4,
+    "warned": 4,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": [
+     "alcohol",
+     "lard",
+     "soy"
+    ]
+   },
+   "final": {
+    "curated": 4,
+    "warned": 4,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": [
+     "alcohol",
+     "lard",
+     "soy"
+    ]
+   }
+  },
+  {
+   "id": "mapo-tofu",
+   "name": "Mapo Tofu",
+   "article": "Mapo tofu",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 6,
+    "warned": 5,
+    "missed": [
+     "alcohol"
+    ],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 6,
+    "warned": 5,
+    "missed": [
+     "alcohol"
+    ],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "fish-ball-noodles",
+   "name": "Fish Ball Noodle Soup",
+   "article": "Fish ball",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "possible_gap",
+   "gaps_added": 2,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 5,
+    "warned": 2,
+    "missed": [
+     "egg",
+     "meat",
+     "pork"
+    ],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 5,
+    "warned": 3,
+    "missed": [
+     "egg",
+     "pork"
+    ],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "dairy"
+    ]
+   }
+  },
+  {
+   "id": "char-siu-bao",
+   "name": "Char Siu Bao",
+   "article": "Cha siu bao",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 5
+   },
+   "draft": {
+    "curated": 8,
+    "warned": 7,
+    "missed": [
+     "dairy"
+    ],
+    "curated_red": 4,
+    "red_warned": 4,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": [
+     "egg"
+    ]
+   },
+   "final": {
+    "curated": 8,
+    "warned": 7,
+    "missed": [
+     "dairy"
+    ],
+    "curated_red": 4,
+    "red_warned": 4,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": [
+     "egg"
+    ]
+   }
+  },
+  {
+   "id": "butter-chicken",
+   "name": "Butter Chicken",
+   "article": "Butter chicken",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 3,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 4,
+    "warned": 4,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 4,
+    "warned": 4,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "chicken-tikka-masala",
+   "name": "Chicken Tikka Masala",
+   "article": "Chicken tikka masala",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 4,
+    "warned": 4,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 4,
+    "warned": 4,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "palak-paneer",
+   "name": "Palak Paneer",
+   "article": "Palak paneer",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 2,
+    "warned": 1,
+    "missed": [
+     "tree_nut"
+    ],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "wheat"
+    ]
+   },
+   "final": {
+    "curated": 2,
+    "warned": 1,
+    "missed": [
+     "tree_nut"
+    ],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "wheat"
+    ]
+   }
+  },
+  {
+   "id": "chana-masala",
+   "name": "Chana Masala",
+   "article": "Chana masala",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 0,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 1,
+    "warned": 1,
+    "missed": [],
+    "curated_red": 0,
+    "red_warned": 0,
+    "red_as_red": 0,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 1,
+    "warned": 1,
+    "missed": [],
+    "curated_red": 0,
+    "red_warned": 0,
+    "red_as_red": 0,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "tandoori-chicken",
+   "name": "Tandoori Chicken",
+   "article": "Tandoori chicken",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 3,
+    "warned": 3,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 3,
+    "warned": 3,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "naan",
+   "name": "Naan",
+   "article": "Naan",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 3,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 3,
+    "warned": 3,
+    "missed": [],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": [
+     "tree_nut"
+    ]
+   },
+   "final": {
+    "curated": 3,
+    "warned": 3,
+    "missed": [],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": [
+     "tree_nut"
+    ]
+   }
+  },
+  {
+   "id": "samosa",
+   "name": "Samosa",
+   "article": "Samosa",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "possible_gap",
+   "gaps_added": 1,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 5,
+    "warned": 5,
+    "missed": [],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "beef",
+     "fish",
+     "peanut"
+    ]
+   },
+   "final": {
+    "curated": 5,
+    "warned": 5,
+    "missed": [],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "beef",
+     "fish",
+     "peanut",
+     "tree_nut"
+    ]
+   }
+  },
+  {
+   "id": "murtabak",
+   "name": "Murtabak",
+   "article": "Murtabak",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "possible_gap",
+   "gaps_added": 3,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 3,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 8,
+    "warned": 4,
+    "missed": [
+     "beef",
+     "chicken",
+     "fish",
+     "mutton"
+    ],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 8,
+    "warned": 7,
+    "missed": [
+     "fish"
+    ],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "fish-head-curry",
+   "name": "Fish Head Curry",
+   "article": "Fish head curry",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 2,
+    "warned": 2,
+    "missed": [],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 2,
+    "warned": 2,
+    "missed": [],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "vadai",
+   "name": "Vadai",
+   "article": "Vada (food)",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 0,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 1,
+    "warned": 0,
+    "missed": [
+     "shellfish"
+    ],
+    "curated_red": 0,
+    "red_warned": 0,
+    "red_as_red": 0,
+    "red_missed": [],
+    "extra": [
+     "meat"
+    ]
+   },
+   "final": {
+    "curated": 1,
+    "warned": 0,
+    "missed": [
+     "shellfish"
+    ],
+    "curated_red": 0,
+    "red_warned": 0,
+    "red_as_red": 0,
+    "red_missed": [],
+    "extra": [
+     "meat"
+    ]
+   }
+  },
+  {
+   "id": "cheeseburger",
+   "name": "Cheeseburger",
+   "article": "Cheeseburger",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 7,
+    "warned": 5,
+    "missed": [
+     "egg",
+     "sesame"
+    ],
+    "curated_red": 4,
+    "red_warned": 4,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 7,
+    "warned": 5,
+    "missed": [
+     "egg",
+     "sesame"
+    ],
+    "curated_red": 4,
+    "red_warned": 4,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "fried-chicken",
+   "name": "Fried Chicken",
+   "article": "Fried chicken",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "possible_gap",
+   "gaps_added": 5,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 5,
+    "warned": 3,
+    "missed": [
+     "egg",
+     "wheat"
+    ],
+    "curated_red": 3,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [
+     "wheat"
+    ],
+    "extra": []
+   },
+   "final": {
+    "curated": 5,
+    "warned": 5,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": [
+     "lard",
+     "peanut",
+     "soy"
+    ]
+   }
+  },
+  {
+   "id": "hot-dog",
+   "name": "Hot Dog",
+   "article": "Hot dog",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 3,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 6,
+    "warned": 6,
+    "missed": [],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 6,
+    "warned": 6,
+    "missed": [],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "mac-and-cheese",
+   "name": "Mac and Cheese",
+   "article": "Macaroni and cheese",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 5,
+    "warned": 5,
+    "missed": [],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 5,
+    "warned": 5,
+    "missed": [],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "caesar-salad",
+   "name": "Caesar Salad",
+   "article": "Caesar salad",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 4,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 7,
+    "warned": 7,
+    "missed": [],
+    "curated_red": 4,
+    "red_warned": 4,
+    "red_as_red": 4,
+    "red_missed": [],
+    "extra": [
+     "mollusc"
+    ]
+   },
+   "final": {
+    "curated": 7,
+    "warned": 7,
+    "missed": [],
+    "curated_red": 4,
+    "red_warned": 4,
+    "red_as_red": 4,
+    "red_missed": [],
+    "extra": [
+     "mollusc"
+    ]
+   }
+  },
+  {
+   "id": "club-sandwich",
+   "name": "Club Sandwich",
+   "article": "Club sandwich",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 4,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 6,
+    "warned": 6,
+    "missed": [],
+    "curated_red": 4,
+    "red_warned": 4,
+    "red_as_red": 4,
+    "red_missed": [],
+    "extra": [
+     "beef"
+    ]
+   },
+   "final": {
+    "curated": 6,
+    "warned": 6,
+    "missed": [],
+    "curated_red": 4,
+    "red_warned": 4,
+    "red_as_red": 4,
+    "red_missed": [],
+    "extra": [
+     "beef"
+    ]
+   }
+  },
+  {
+   "id": "fish-and-chips",
+   "name": "Fish and Chips",
+   "article": "Fish and chips",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "possible_gap",
+   "gaps_added": 1,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 5,
+    "warned": 4,
+    "missed": [
+     "egg"
+    ],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": [
+     "lard",
+     "peanut"
+    ]
+   },
+   "final": {
+    "curated": 5,
+    "warned": 4,
+    "missed": [
+     "egg"
+    ],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": [
+     "beef",
+     "lard",
+     "meat",
+     "peanut"
+    ]
+   }
+  },
+  {
+   "id": "carbonara",
+   "name": "Spaghetti Carbonara",
+   "article": "Carbonara",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 4,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 6,
+    "warned": 5,
+    "missed": [
+     "beef"
+    ],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 6,
+    "warned": 5,
+    "missed": [
+     "beef"
+    ],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "bolognese",
+   "name": "Spaghetti Bolognese",
+   "article": "Bolognese sauce",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 3,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 6,
+    "warned": 6,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": [
+     "egg"
+    ]
+   },
+   "final": {
+    "curated": 6,
+    "warned": 6,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": [
+     "egg"
+    ]
+   }
+  },
+  {
+   "id": "aglio-olio",
+   "name": "Aglio Olio",
+   "article": "Spaghetti aglio e olio",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 6,
+    "warned": 2,
+    "missed": [
+     "chicken",
+     "fish",
+     "meat",
+     "shellfish"
+    ],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 6,
+    "warned": 2,
+    "missed": [
+     "chicken",
+     "fish",
+     "meat",
+     "shellfish"
+    ],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "margherita-pizza",
+   "name": "Margherita Pizza",
+   "article": "Pizza Margherita",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 2,
+    "warned": 2,
+    "missed": [],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 2,
+    "warned": 2,
+    "missed": [],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "pepperoni-pizza",
+   "name": "Pepperoni Pizza",
+   "article": "Pepperoni",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 5,
+    "warned": 3,
+    "missed": [
+     "dairy",
+     "wheat"
+    ],
+    "curated_red": 4,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [
+     "dairy",
+     "wheat"
+    ],
+    "extra": []
+   },
+   "final": {
+    "curated": 5,
+    "warned": 3,
+    "missed": [
+     "dairy",
+     "wheat"
+    ],
+    "curated_red": 4,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [
+     "dairy",
+     "wheat"
+    ],
+    "extra": []
+   }
+  },
+  {
+   "id": "beef-steak",
+   "name": "Beef Steak",
+   "article": "Steak",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "possible_gap",
+   "gaps_added": 6,
+   "invented_quotes": 1,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 6,
+    "warned": 3,
+    "missed": [
+     "alcohol",
+     "beef",
+     "fish"
+    ],
+    "curated_red": 2,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [
+     "beef"
+    ],
+    "extra": []
+   },
+   "final": {
+    "curated": 6,
+    "warned": 6,
+    "missed": [],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": [
+     "chicken",
+     "mutton",
+     "pork"
+    ]
+   }
+  },
+  {
+   "id": "pancakes",
+   "name": "Pancakes",
+   "article": "Pancake",
+   "status": "rejected",
+   "reasons": [
+    "AI skipped it: The article describes pancakes generally and globally, rather than one specific dish or drink commonly served in Malaysia and Singapore."
+   ],
+   "verify_status": "",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 0,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": null,
+   "final": null
+  },
+  {
+   "id": "french-fries",
+   "name": "French Fries",
+   "article": "French fries",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "possible_gap",
+   "gaps_added": 1,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 1,
+    "warned": 0,
+    "missed": [
+     "wheat"
+    ],
+    "curated_red": 0,
+    "red_warned": 0,
+    "red_as_red": 0,
+    "red_missed": [],
+    "extra": [
+     "dairy",
+     "lard"
+    ]
+   },
+   "final": {
+    "curated": 1,
+    "warned": 0,
+    "missed": [
+     "wheat"
+    ],
+    "curated_red": 0,
+    "red_warned": 0,
+    "red_as_red": 0,
+    "red_missed": [],
+    "extra": [
+     "beef",
+     "dairy",
+     "lard",
+     "meat"
+    ]
+   }
+  },
+  {
+   "id": "mushroom-soup",
+   "name": "Cream of Mushroom Soup",
+   "article": "Cream of mushroom soup",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 4,
+    "warned": 4,
+    "missed": [],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 4,
+    "warned": 4,
+    "missed": [],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "lasagna",
+   "name": "Lasagna",
+   "article": "Lasagna",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 7,
+    "warned": 5,
+    "missed": [
+     "alcohol",
+     "egg"
+    ],
+    "curated_red": 4,
+    "red_warned": 4,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 7,
+    "warned": 5,
+    "missed": [
+     "alcohol",
+     "egg"
+    ],
+    "curated_red": 4,
+    "red_warned": 4,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "chicken-nuggets",
+   "name": "Chicken Nuggets",
+   "article": "Chicken nugget",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 5,
+    "warned": 4,
+    "missed": [
+     "soy"
+    ],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": [
+     "dairy"
+    ]
+   },
+   "final": {
+    "curated": 5,
+    "warned": 4,
+    "missed": [
+     "soy"
+    ],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": [
+     "dairy"
+    ]
+   }
+  },
+  {
+   "id": "cheesecake",
+   "name": "Cheesecake",
+   "article": "Cheesecake",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 3,
+    "warned": 3,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 3,
+    "warned": 3,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "salmon-sushi",
+   "name": "Salmon Sushi",
+   "article": "Sushi",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "possible_gap",
+   "gaps_added": 3,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 6,
+    "warned": 4,
+    "missed": [
+     "alcohol",
+     "soy"
+    ],
+    "curated_red": 3,
+    "red_warned": 2,
+    "red_as_red": 1,
+    "red_missed": [
+     "soy"
+    ],
+    "extra": [
+     "mollusc"
+    ]
+   },
+   "final": {
+    "curated": 6,
+    "warned": 5,
+    "missed": [
+     "alcohol"
+    ],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": [
+     "meat",
+     "mollusc",
+     "shellfish"
+    ]
+   }
+  },
+  {
+   "id": "california-roll",
+   "name": "California Roll",
+   "article": "California roll",
+   "status": "rejected",
+   "reasons": [
+    "the source contradicts 'mayonnaise': \"Other food writers state that the cucumber, mayonnaise, and sesame seed were originally missing\""
+   ],
+   "verify_status": "conflict",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 6,
+    "warned": 3,
+    "missed": [
+     "fish",
+     "shellfish",
+     "soy"
+    ],
+    "curated_red": 2,
+    "red_warned": 1,
+    "red_as_red": 0,
+    "red_missed": [
+     "fish"
+    ],
+    "extra": []
+   },
+   "final": null
+  },
+  {
+   "id": "ramen",
+   "name": "Ramen",
+   "article": "Ramen",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "possible_gap",
+   "gaps_added": 3,
+   "invented_quotes": 2,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 9,
+    "warned": 7,
+    "missed": [
+     "alcohol",
+     "egg"
+    ],
+    "curated_red": 4,
+    "red_warned": 3,
+    "red_as_red": 1,
+    "red_missed": [
+     "egg"
+    ],
+    "extra": [
+     "beef",
+     "lard",
+     "mollusc"
+    ]
+   },
+   "final": {
+    "curated": 9,
+    "warned": 9,
+    "missed": [],
+    "curated_red": 4,
+    "red_warned": 4,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": [
+     "beef",
+     "dairy",
+     "lard",
+     "mollusc"
+    ]
+   }
+  },
+  {
+   "id": "katsu-curry",
+   "name": "Chicken Katsu Curry",
+   "article": "Japanese curry",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 7,
+    "warned": 4,
+    "missed": [
+     "dairy",
+     "egg",
+     "soy"
+    ],
+    "curated_red": 4,
+    "red_warned": 3,
+    "red_as_red": 2,
+    "red_missed": [
+     "egg"
+    ],
+    "extra": [
+     "beef",
+     "fish"
+    ]
+   },
+   "final": {
+    "curated": 7,
+    "warned": 4,
+    "missed": [
+     "dairy",
+     "egg",
+     "soy"
+    ],
+    "curated_red": 4,
+    "red_warned": 3,
+    "red_as_red": 2,
+    "red_missed": [
+     "egg"
+    ],
+    "extra": [
+     "beef",
+     "fish"
+    ]
+   }
+  },
+  {
+   "id": "teriyaki-chicken",
+   "name": "Teriyaki Chicken Don",
+   "article": "Teriyaki",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "possible_gap",
+   "gaps_added": 6,
+   "invented_quotes": 1,
+   "log": {
+    "contains_kept": 3,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 6,
+    "warned": 4,
+    "missed": [
+     "chicken",
+     "meat"
+    ],
+    "curated_red": 4,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [
+     "chicken",
+     "meat"
+    ],
+    "extra": []
+   },
+   "final": {
+    "curated": 6,
+    "warned": 6,
+    "missed": [],
+    "curated_red": 4,
+    "red_warned": 4,
+    "red_as_red": 4,
+    "red_missed": [],
+    "extra": [
+     "beef",
+     "fish",
+     "mollusc",
+     "mutton",
+     "pork"
+    ]
+   }
+  },
+  {
+   "id": "tempura",
+   "name": "Tempura",
+   "article": "Tempura",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "possible_gap",
+   "gaps_added": 4,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 6,
+    "warned": 2,
+    "missed": [
+     "alcohol",
+     "fish",
+     "shellfish",
+     "soy"
+    ],
+    "curated_red": 2,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [
+     "shellfish"
+    ],
+    "extra": []
+   },
+   "final": {
+    "curated": 6,
+    "warned": 5,
+    "missed": [
+     "fish"
+    ],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": [
+     "mollusc"
+    ]
+   }
+  },
+  {
+   "id": "takoyaki",
+   "name": "Takoyaki",
+   "article": "Takoyaki",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "unsupported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 4,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 5,
+    "warned": 4,
+    "missed": [
+     "soy"
+    ],
+    "curated_red": 4,
+    "red_warned": 4,
+    "red_as_red": 4,
+    "red_missed": [],
+    "extra": [
+     "dairy"
+    ]
+   },
+   "final": {
+    "curated": 5,
+    "warned": 4,
+    "missed": [
+     "soy"
+    ],
+    "curated_red": 4,
+    "red_warned": 4,
+    "red_as_red": 4,
+    "red_missed": [],
+    "extra": [
+     "dairy"
+    ]
+   }
+  },
+  {
+   "id": "miso-soup",
+   "name": "Miso Soup",
+   "article": "Miso soup",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "possible_gap",
+   "gaps_added": 1,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 4,
+    "warned": 2,
+    "missed": [
+     "mollusc",
+     "wheat"
+    ],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "meat",
+     "pork",
+     "shellfish"
+    ]
+   },
+   "final": {
+    "curated": 4,
+    "warned": 3,
+    "missed": [
+     "wheat"
+    ],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "meat",
+     "pork",
+     "shellfish"
+    ]
+   }
+  },
+  {
+   "id": "bibimbap",
+   "name": "Bibimbap",
+   "article": "Bibimbap",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 3,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 6,
+    "warned": 6,
+    "missed": [],
+    "curated_red": 4,
+    "red_warned": 4,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 6,
+    "warned": 6,
+    "missed": [],
+    "curated_red": 4,
+    "red_warned": 4,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "kimchi-fried-rice",
+   "name": "Kimchi Fried Rice",
+   "article": "Kimchi fried rice",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "possible_gap",
+   "gaps_added": 2,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 7,
+    "warned": 5,
+    "missed": [
+     "fish",
+     "soy"
+    ],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 0,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 7,
+    "warned": 5,
+    "missed": [
+     "fish",
+     "soy"
+    ],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 0,
+    "red_missed": [],
+    "extra": [
+     "beef",
+     "chicken"
+    ]
+   }
+  },
+  {
+   "id": "korean-fried-chicken",
+   "name": "Korean Fried Chicken",
+   "article": "Korean fried chicken",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 6,
+    "warned": 6,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": [
+     "egg"
+    ]
+   },
+   "final": {
+    "curated": 6,
+    "warned": 6,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": [
+     "egg"
+    ]
+   }
+  },
+  {
+   "id": "tteokbokki",
+   "name": "Tteokbokki",
+   "article": "Tteokbokki",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 5,
+    "warned": 5,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "meat",
+     "pork",
+     "sesame"
+    ]
+   },
+   "final": {
+    "curated": 5,
+    "warned": 5,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "meat",
+     "pork",
+     "sesame"
+    ]
+   }
+  },
+  {
+   "id": "japchae",
+   "name": "Japchae",
+   "article": "Japchae",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 6,
+    "warned": 6,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": [
+     "pork"
+    ]
+   },
+   "final": {
+    "curated": 6,
+    "warned": 6,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": [
+     "pork"
+    ]
+   }
+  },
+  {
+   "id": "pad-thai",
+   "name": "Pad Thai",
+   "article": "Pad thai",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 5,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 5,
+    "warned": 5,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": [
+     "mollusc",
+     "wheat"
+    ]
+   },
+   "final": {
+    "curated": 5,
+    "warned": 5,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": [
+     "mollusc",
+     "wheat"
+    ]
+   }
+  },
+  {
+   "id": "tom-yum",
+   "name": "Tom Yum Goong",
+   "article": "Tom yum",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "possible_gap",
+   "gaps_added": 3,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 4,
+    "warned": 3,
+    "missed": [
+     "mollusc"
+    ],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 4,
+    "warned": 4,
+    "missed": [],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "chicken",
+     "meat",
+     "pork"
+    ]
+   }
+  },
+  {
+   "id": "green-curry",
+   "name": "Thai Green Curry",
+   "article": "Green curry",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "possible_gap",
+   "gaps_added": 1,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 5,
+    "warned": 2,
+    "missed": [
+     "beef",
+     "chicken",
+     "meat"
+    ],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 5,
+    "warned": 3,
+    "missed": [
+     "beef",
+     "chicken"
+    ],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "mango-sticky-rice",
+   "name": "Mango Sticky Rice",
+   "article": "Mango sticky rice",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 0,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 1,
+    "warned": 1,
+    "missed": [],
+    "curated_red": 0,
+    "red_warned": 0,
+    "red_as_red": 0,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 1,
+    "warned": 1,
+    "missed": [],
+    "curated_red": 0,
+    "red_warned": 0,
+    "red_as_red": 0,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "som-tam",
+   "name": "Som Tam",
+   "article": "Green papaya salad",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 3,
+    "warned": 3,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "mollusc"
+    ]
+   },
+   "final": {
+    "curated": 3,
+    "warned": 3,
+    "missed": [],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "mollusc"
+    ]
+   }
+  },
+  {
+   "id": "pad-kra-pao",
+   "name": "Pad Kra Pao",
+   "article": "Phat kaphrao",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "possible_gap",
+   "gaps_added": 4,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 3,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 9,
+    "warned": 5,
+    "missed": [
+     "beef",
+     "chicken",
+     "pork",
+     "soy"
+    ],
+    "curated_red": 5,
+    "red_warned": 4,
+    "red_as_red": 2,
+    "red_missed": [
+     "soy"
+    ],
+    "extra": [
+     "shellfish"
+    ]
+   },
+   "final": {
+    "curated": 9,
+    "warned": 9,
+    "missed": [],
+    "curated_red": 5,
+    "red_warned": 5,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": [
+     "shellfish"
+    ]
+   }
+  },
+  {
+   "id": "pho",
+   "name": "Pho",
+   "article": "Pho",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 6,
+    "warned": 5,
+    "missed": [
+     "soy"
+    ],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 6,
+    "warned": 5,
+    "missed": [
+     "soy"
+    ],
+    "curated_red": 3,
+    "red_warned": 3,
+    "red_as_red": 3,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "banh-mi",
+   "name": "Banh Mi",
+   "article": "Bánh mì",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "possible_gap",
+   "gaps_added": 1,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 6,
+    "warned": 6,
+    "missed": [],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 6,
+    "warned": 6,
+    "missed": [],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": [
+     "peanut"
+    ]
+   }
+  },
+  {
+   "id": "goi-cuon",
+   "name": "Vietnamese Fresh Spring Rolls",
+   "article": "Gỏi cuốn",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 7,
+    "warned": 6,
+    "missed": [
+     "wheat"
+    ],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "egg"
+    ]
+   },
+   "final": {
+    "curated": 7,
+    "warned": 6,
+    "missed": [
+     "wheat"
+    ],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "egg"
+    ]
+   }
+  },
+  {
+   "id": "shawarma",
+   "name": "Chicken Shawarma",
+   "article": "Shawarma",
+   "status": "rejected",
+   "reasons": [
+    "the source contradicts 'yogurt': \"commonly served with tahina sauce instead of yogurt for kashrut reasons.\""
+   ],
+   "verify_status": "conflict",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 8,
+    "warned": 5,
+    "missed": [
+     "beef",
+     "chicken",
+     "mutton"
+    ],
+    "curated_red": 3,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [
+     "chicken"
+    ],
+    "extra": []
+   },
+   "final": null
+  },
+  {
+   "id": "falafel",
+   "name": "Falafel",
+   "article": "Falafel",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 3,
+    "warned": 2,
+    "missed": [
+     "dairy"
+    ],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 3,
+    "warned": 2,
+    "missed": [
+     "dairy"
+    ],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "hummus",
+   "name": "Hummus",
+   "article": "Hummus",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 2,
+    "warned": 1,
+    "missed": [
+     "wheat"
+    ],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": []
+   },
+   "final": {
+    "curated": 2,
+    "warned": 1,
+    "missed": [
+     "wheat"
+    ],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": []
+   }
+  },
+  {
+   "id": "tacos",
+   "name": "Tacos",
+   "article": "Taco",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "possible_gap",
+   "gaps_added": 5,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 4,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 5,
+    "warned": 5,
+    "missed": [],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "pork"
+    ]
+   },
+   "final": {
+    "curated": 5,
+    "warned": 5,
+    "missed": [],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "egg",
+     "fish",
+     "lard",
+     "mutton",
+     "pork",
+     "shellfish"
+    ]
+   }
+  },
+  {
+   "id": "burrito",
+   "name": "Burrito",
+   "article": "Burrito",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "possible_gap",
+   "gaps_added": 3,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 5,
+    "warned": 2,
+    "missed": [
+     "beef",
+     "chicken",
+     "meat"
+    ],
+    "curated_red": 2,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [
+     "meat"
+    ],
+    "extra": []
+   },
+   "final": {
+    "curated": 5,
+    "warned": 5,
+    "missed": [],
+    "curated_red": 2,
+    "red_warned": 2,
+    "red_as_red": 2,
+    "red_missed": [],
+    "extra": [
+     "pork"
+    ]
+   }
+  },
+  {
+   "id": "nachos",
+   "name": "Nachos",
+   "article": "Nachos",
+   "status": "accepted",
+   "reasons": [],
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "draft": {
+    "curated": 3,
+    "warned": 3,
+    "missed": [],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "chicken"
+    ]
+   },
+   "final": {
+    "curated": 3,
+    "warned": 3,
+    "missed": [],
+    "curated_red": 1,
+    "red_warned": 1,
+    "red_as_red": 1,
+    "red_missed": [],
+    "extra": [
+     "chicken"
+    ]
+   }
+  }
+ ]
+}
