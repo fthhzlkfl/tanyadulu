@@ -1,0 +1,828 @@
+{
+ "generated_at": "2026-12-02 22:19 UTC",
+ "seconds": 31,
+ "stats": {
+  "ai_calls": 1,
+  "cached": 10,
+  "errors": 0
+ },
+ "candidates": 627,
+ "picked": [
+  {
+   "title": "Malay sponge cake",
+   "add": true,
+   "why": "popular local dessert cake"
+  },
+  {
+   "title": "Baozi",
+   "add": true,
+   "why": "popular bun found in dim sum and bakeries"
+  },
+  {
+   "title": "Chow mein",
+   "add": true,
+   "why": "common noodle dish in local zi char and hawker stalls"
+  },
+  {
+   "title": "Milo (drink)",
+   "add": true,
+   "why": "ubiquitous local chocolate drink"
+  },
+  {
+   "title": "Mooncake",
+   "add": true,
+   "why": "popular traditional festival pastry"
+  },
+  {
+   "title": "Sambal",
+   "add": true,
+   "why": "essential spicy condiment/relish"
+  },
+  {
+   "title": "Char siu",
+   "add": true,
+   "why": "popular barbecued meat dish"
+  },
+  {
+   "title": "Rice pudding",
+   "add": true,
+   "why": "common dessert in local eateries"
+  },
+  {
+   "title": "Omelette",
+   "add": true,
+   "why": "common breakfast or zi char dish"
+  },
+  {
+   "title": "Chapati",
+   "add": true,
+   "why": "common flatbread at mamak shops"
+  },
+  {
+   "title": "Korma",
+   "add": true,
+   "why": "common curry style"
+  },
+  {
+   "title": "Instant noodles",
+   "add": true,
+   "why": "common convenience food"
+  },
+  {
+   "title": "Singapore sling",
+   "add": true,
+   "why": "famous iconic cocktail"
+  },
+  {
+   "title": "Papadam",
+   "add": true,
+   "why": "common flatbread served with Indian meals"
+  },
+  {
+   "title": "Mie goreng",
+   "add": true,
+   "why": "popular fried noodle dish"
+  },
+  {
+   "title": "Idli",
+   "add": true,
+   "why": "popular South Indian breakfast dish"
+  },
+  {
+   "title": "Kheer",
+   "add": true,
+   "why": "common sweet pudding in Indian restaurants"
+  },
+  {
+   "title": "Grass jelly",
+   "add": true,
+   "why": "popular dessert topping/ingredient"
+  },
+  {
+   "title": "Boiled egg",
+   "add": true,
+   "why": "common egg dish"
+  },
+  {
+   "title": "Marie biscuit",
+   "add": true,
+   "why": "popular biscuit in local kopitiams"
+  },
+  {
+   "title": "Egg tart",
+   "add": true,
+   "why": "popular bakery pastry"
+  },
+  {
+   "title": "Fried egg",
+   "add": true,
+   "why": "common egg dish"
+  },
+  {
+   "title": "Scrambled eggs",
+   "add": true,
+   "why": "common egg dish"
+  },
+  {
+   "title": "Appam",
+   "add": true,
+   "why": "popular South Indian pancake"
+  },
+  {
+   "title": "Kopi (drink)",
+   "add": true,
+   "why": "iconic local coffee drink"
+  },
+  {
+   "title": "Fritter",
+   "add": true,
+   "why": "popular deep-fried snack"
+  },
+  {
+   "title": "Idiyappam",
+   "add": true,
+   "why": "South Indian rice noodle dish"
+  },
+  {
+   "title": "Chinese sausage",
+   "add": true,
+   "why": "common meat product in local noodle dishes"
+  },
+  {
+   "title": "Kaya toast",
+   "add": true,
+   "why": "quintessential local breakfast"
+  }
+ ],
+ "records": [
+  {
+   "title": "Malay sponge cake",
+   "url": "https://en.wikipedia.org/wiki/Malay_sponge_cake",
+   "status": "accepted",
+   "reasons": [],
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "entry": {
+    "id": "malay-sponge-cake",
+    "name": "Malay sponge cake",
+    "cuisine": "Chinese",
+    "aliases": [
+     "Ma Lai Go",
+     "Ma La Gao",
+     "Malay cake",
+     "Steamed sponge cake"
+    ],
+    "description": "A fluffy steamed Chinese sponge cake made with flour, eggs, sugar, and butter or lard.",
+    "contains": [
+     {
+      "tag": "wheat",
+      "item": "wheat flour"
+     },
+     {
+      "tag": "egg",
+      "item": "eggs"
+     }
+    ],
+    "mayContain": [
+     {
+      "tag": "dairy",
+      "item": "butter",
+      "note": "Butter or milk powder may be used in the recipe."
+     },
+     {
+      "tag": "lard",
+      "item": "lard",
+      "note": "Lard is sometimes used instead of butter."
+     },
+     {
+      "tag": "alcohol",
+      "item": "beer",
+      "note": "Beer may be used in traditional levain preparation."
+     }
+    ],
+    "health": {
+     "sugar": "high",
+     "sodium": "medium",
+     "cholesterol": "medium"
+    },
+    "customizations": [
+     "Ask for dairy-free if made with butter.",
+     "Ask for lard-free if made with lard."
+    ],
+    "sources": [
+     {
+      "title": "Wikipedia: Malay sponge cake",
+      "url": "https://en.wikipedia.org/wiki/Malay_sponge_cake"
+     }
+    ],
+    "verified": false,
+    "source": "curated"
+   },
+   "draft_entry": {
+    "id": "malay-sponge-cake",
+    "name": "Malay sponge cake",
+    "cuisine": "Chinese",
+    "aliases": [
+     "Ma Lai Go",
+     "Ma La Gao",
+     "Malay cake",
+     "Steamed sponge cake"
+    ],
+    "description": "A fluffy steamed Chinese sponge cake made with flour, eggs, sugar, and butter or lard.",
+    "contains": [
+     {
+      "tag": "wheat",
+      "item": "wheat flour"
+     },
+     {
+      "tag": "egg",
+      "item": "eggs"
+     }
+    ],
+    "mayContain": [
+     {
+      "tag": "dairy",
+      "item": "butter",
+      "note": "Butter or milk powder may be used in the recipe."
+     },
+     {
+      "tag": "lard",
+      "item": "lard",
+      "note": "Lard is sometimes used instead of butter."
+     },
+     {
+      "tag": "alcohol",
+      "item": "beer",
+      "note": "Beer may be used in traditional levain preparation."
+     }
+    ],
+    "health": {
+     "sugar": "high",
+     "sodium": "medium",
+     "cholesterol": "medium"
+    },
+    "customizations": [
+     "Ask for dairy-free if made with butter.",
+     "Ask for lard-free if made with lard."
+    ],
+    "sources": [
+     {
+      "title": "Wikipedia: Malay sponge cake",
+      "url": "https://en.wikipedia.org/wiki/Malay_sponge_cake"
+     }
+    ],
+    "verified": false,
+    "source": "curated"
+   },
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "views": 26352
+  },
+  {
+   "title": "Baozi",
+   "url": "https://en.wikipedia.org/wiki/Baozi",
+   "status": "accepted",
+   "reasons": [],
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "entry": {
+    "id": "pau",
+    "name": "Pau",
+    "cuisine": "Chinese",
+    "aliases": [
+     "Bao",
+     "Bakpau",
+     "Salapao",
+     "Siopao"
+    ],
+    "description": "A steamed yeast-leavened bun filled with meat or sweet pastes, made with wheat flour.",
+    "contains": [
+     {
+      "tag": "wheat",
+      "item": "wheat flour"
+     }
+    ],
+    "mayContain": [
+     {
+      "tag": "egg",
+      "item": "quail egg",
+      "note": "Some variants have a quail egg inside the filling."
+     },
+     {
+      "tag": "meat",
+      "item": "meat",
+      "note": "Traditional or local meat fillings may include pork, chicken, or beef."
+     },
+     {
+      "tag": "chicken",
+      "item": "chicken",
+      "note": "Chicken is commonly used for halal variations."
+     }
+    ],
+    "health": {
+     "sugar": "medium",
+     "sodium": "medium",
+     "cholesterol": "medium"
+    },
+    "customizations": [
+     "Ask for vegetarian filling to avoid meat.",
+     "Ask for sweet filling options like red bean or kaya."
+    ],
+    "sources": [
+     {
+      "title": "Wikipedia: Baozi",
+      "url": "https://en.wikipedia.org/wiki/Baozi"
+     }
+    ],
+    "verified": false,
+    "source": "curated"
+   },
+   "draft_entry": {
+    "id": "pau",
+    "name": "Pau",
+    "cuisine": "Chinese",
+    "aliases": [
+     "Bao",
+     "Bakpau",
+     "Salapao",
+     "Siopao"
+    ],
+    "description": "A steamed yeast-leavened bun filled with meat or sweet pastes, made with wheat flour.",
+    "contains": [
+     {
+      "tag": "wheat",
+      "item": "wheat flour"
+     }
+    ],
+    "mayContain": [
+     {
+      "tag": "egg",
+      "item": "quail egg",
+      "note": "Some variants have a quail egg inside the filling."
+     },
+     {
+      "tag": "meat",
+      "item": "meat",
+      "note": "Traditional or local meat fillings may include pork, chicken, or beef."
+     },
+     {
+      "tag": "chicken",
+      "item": "chicken",
+      "note": "Chicken is commonly used for halal variations."
+     }
+    ],
+    "health": {
+     "sugar": "medium",
+     "sodium": "medium",
+     "cholesterol": "medium"
+    },
+    "customizations": [
+     "Ask for vegetarian filling to avoid meat.",
+     "Ask for sweet filling options like red bean or kaya."
+    ],
+    "sources": [
+     {
+      "title": "Wikipedia: Baozi",
+      "url": "https://en.wikipedia.org/wiki/Baozi"
+     }
+    ],
+    "verified": false,
+    "source": "curated"
+   },
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "views": 13793
+  },
+  {
+   "title": "Chow mein",
+   "url": "https://en.wikipedia.org/wiki/Chow_mein",
+   "status": "accepted",
+   "reasons": [],
+   "log": {
+    "contains_kept": 1,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "entry": {
+    "id": "chow-mein",
+    "name": "Chow mein",
+    "cuisine": "Chinese",
+    "aliases": [
+     "Chaomian",
+     "Chau mein",
+     "Chao mein"
+    ],
+    "description": "A stir-fried noodle dish commonly prepared with vegetables and meats or tofu.",
+    "contains": [
+     {
+      "tag": "wheat",
+      "item": "wheat noodles"
+     }
+    ],
+    "mayContain": [
+     {
+      "tag": "soy",
+      "item": "soy sauce",
+      "note": "Soy sauce or other savory sauces are commonly used to season the noodles."
+     },
+     {
+      "tag": "chicken",
+      "item": "chicken",
+      "note": "Chicken is frequently added as a protein in many recipes."
+     },
+     {
+      "tag": "pork",
+      "item": "pork",
+      "note": "Pork is sometimes used as a meat option."
+     },
+     {
+      "tag": "beef",
+      "item": "beef",
+      "note": "Beef is occasionally used in stir-frying the noodles."
+     },
+     {
+      "tag": "shellfish",
+      "item": "shrimp",
+      "note": "Shrimp or other seafood may be included in the dish."
+     },
+     {
+      "tag": "egg",
+      "item": "egg",
+      "note": "Eggs may be used in the noodles or added as scrambled egg."
+     }
+    ],
+    "health": {
+     "sugar": "low",
+     "sodium": "high",
+     "cholesterol": "medium"
+    },
+    "customizations": [
+     "Ask for no soy sauce or seasoning sauces.",
+     "Request vegetable-only chow mein without meat or seafood.",
+     "Check if egg is used in the noodle dough."
+    ],
+    "sources": [
+     {
+      "title": "Wikipedia: Chow mein",
+      "url": "https://en.wikipedia.org/wiki/Chow_mein"
+     }
+    ],
+    "verified": false,
+    "source": "curated"
+   },
+   "draft_entry": {
+    "id": "chow-mein",
+    "name": "Chow mein",
+    "cuisine": "Chinese",
+    "aliases": [
+     "Chaomian",
+     "Chau mein",
+     "Chao mein"
+    ],
+    "description": "A stir-fried noodle dish commonly prepared with vegetables and meats or tofu.",
+    "contains": [
+     {
+      "tag": "wheat",
+      "item": "wheat noodles"
+     }
+    ],
+    "mayContain": [
+     {
+      "tag": "soy",
+      "item": "soy sauce",
+      "note": "Soy sauce or other savory sauces are commonly used to season the noodles."
+     },
+     {
+      "tag": "chicken",
+      "item": "chicken",
+      "note": "Chicken is frequently added as a protein in many recipes."
+     },
+     {
+      "tag": "pork",
+      "item": "pork",
+      "note": "Pork is sometimes used as a meat option."
+     },
+     {
+      "tag": "beef",
+      "item": "beef",
+      "note": "Beef is occasionally used in stir-frying the noodles."
+     },
+     {
+      "tag": "shellfish",
+      "item": "shrimp",
+      "note": "Shrimp or other seafood may be included in the dish."
+     },
+     {
+      "tag": "egg",
+      "item": "egg",
+      "note": "Eggs may be used in the noodles or added as scrambled egg."
+     }
+    ],
+    "health": {
+     "sugar": "low",
+     "sodium": "high",
+     "cholesterol": "medium"
+    },
+    "customizations": [
+     "Ask for no soy sauce or seasoning sauces.",
+     "Request vegetable-only chow mein without meat or seafood.",
+     "Check if egg is used in the noodle dough."
+    ],
+    "sources": [
+     {
+      "title": "Wikipedia: Chow mein",
+      "url": "https://en.wikipedia.org/wiki/Chow_mein"
+     }
+    ],
+    "verified": false,
+    "source": "curated"
+   },
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 1,
+   "views": 13268
+  },
+  {
+   "title": "Milo (drink)",
+   "url": "https://en.wikipedia.org/wiki/Milo_%28drink%29",
+   "status": "accepted",
+   "reasons": [],
+   "log": {
+    "contains_kept": 3,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "entry": {
+    "id": "milo",
+    "name": "Milo",
+    "cuisine": "Malay",
+    "aliases": [
+     "Milo Ais",
+     "Iced Milo",
+     "Milo Dinosaur",
+     "Neslo"
+    ],
+    "description": "A popular chocolate-flavoured malted beverage made with milk, cocoa, and malted barley.",
+    "contains": [
+     {
+      "tag": "dairy",
+      "item": "milk powder"
+     },
+     {
+      "tag": "wheat",
+      "item": "wheat"
+     },
+     {
+      "tag": "soy",
+      "item": "soya lecithin"
+     }
+    ],
+    "mayContain": [],
+    "health": {
+     "sugar": "high",
+     "sodium": "low",
+     "cholesterol": "low"
+    },
+    "customizations": [
+     "Ask for less condensed milk or sugar.",
+     "Ask for plant-based milk if available."
+    ],
+    "sources": [
+     {
+      "title": "Wikipedia: Milo (drink)",
+      "url": "https://en.wikipedia.org/wiki/Milo_%28drink%29"
+     }
+    ],
+    "verified": false,
+    "source": "curated"
+   },
+   "draft_entry": {
+    "id": "milo",
+    "name": "Milo",
+    "cuisine": "Malay",
+    "aliases": [
+     "Milo Ais",
+     "Iced Milo",
+     "Milo Dinosaur",
+     "Neslo"
+    ],
+    "description": "A popular chocolate-flavoured malted beverage made with milk, cocoa, and malted barley.",
+    "contains": [
+     {
+      "tag": "dairy",
+      "item": "milk powder"
+     },
+     {
+      "tag": "wheat",
+      "item": "wheat"
+     },
+     {
+      "tag": "soy",
+      "item": "soya lecithin"
+     }
+    ],
+    "mayContain": [],
+    "health": {
+     "sugar": "high",
+     "sodium": "low",
+     "cholesterol": "low"
+    },
+    "customizations": [
+     "Ask for less condensed milk or sugar.",
+     "Ask for plant-based milk if available."
+    ],
+    "sources": [
+     {
+      "title": "Wikipedia: Milo (drink)",
+      "url": "https://en.wikipedia.org/wiki/Milo_%28drink%29"
+     }
+    ],
+    "verified": false,
+    "source": "curated"
+   },
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "views": 12003
+  },
+  {
+   "title": "Mooncake",
+   "url": "https://en.wikipedia.org/wiki/Mooncake",
+   "status": "accepted",
+   "reasons": [],
+   "log": {
+    "contains_kept": 2,
+    "demoted": 0,
+    "dropped_unknown_tag": 0,
+    "default_notes": 0
+   },
+   "entry": {
+    "id": "mooncake",
+    "name": "Mooncake",
+    "cuisine": "Chinese",
+    "aliases": [
+     "Yuebing",
+     "Mid-Autumn Cake",
+     "Bingpi"
+    ],
+    "description": "A traditional pastry with a dense filling and baked or snow skin crust, often containing salted egg yolks.",
+    "contains": [
+     {
+      "tag": "wheat",
+      "item": "wheat flour"
+     },
+     {
+      "tag": "egg",
+      "item": "salted duck egg yolks"
+     }
+    ],
+    "mayContain": [
+     {
+      "tag": "peanut",
+      "item": "peanuts",
+      "note": "Mixed nut fillings or crust oils may occasionally contain peanuts."
+     },
+     {
+      "tag": "tree_nut",
+      "item": "walnuts and almonds",
+      "note": "Mixed nut fillings frequently include walnuts, almonds, and melon seeds."
+     },
+     {
+      "tag": "sesame",
+      "item": "sesame seeds",
+      "note": "Sesame seeds are commonly used in mixed nut fillings or black sesame pastes."
+     },
+     {
+      "tag": "pork",
+      "item": "Chinese ham",
+      "note": "Traditional savory or mixed-nut fillings may contain Jinhua or other Chinese ham."
+     },
+     {
+      "tag": "lard",
+      "item": "lard",
+      "note": "Traditional flaky or Teochew style crusts often use lard instead of vegetable oil."
+     }
+    ],
+    "health": {
+     "sugar": "high",
+     "sodium": "medium",
+     "cholesterol": "high"
+    },
+    "customizations": [
+     "Ask for no salted egg yolk.",
+     "Check if the crust is made with vegetable oil instead of lard.",
+     "Ask for single-nut or seed-free fillings if allergic to specific nuts."
+    ],
+    "sources": [
+     {
+      "title": "Wikipedia: Mooncake",
+      "url": "https://en.wikipedia.org/wiki/Mooncake"
+     }
+    ],
+    "verified": false,
+    "source": "curated"
+   },
+   "draft_entry": {
+    "id": "mooncake",
+    "name": "Mooncake",
+    "cuisine": "Chinese",
+    "aliases": [
+     "Yuebing",
+     "Mid-Autumn Cake",
+     "Bingpi"
+    ],
+    "description": "A traditional pastry with a dense filling and baked or snow skin crust, often containing salted egg yolks.",
+    "contains": [
+     {
+      "tag": "wheat",
+      "item": "wheat flour"
+     },
+     {
+      "tag": "egg",
+      "item": "salted duck egg yolks"
+     }
+    ],
+    "mayContain": [
+     {
+      "tag": "peanut",
+      "item": "peanuts",
+      "note": "Mixed nut fillings or crust oils may occasionally contain peanuts."
+     },
+     {
+      "tag": "tree_nut",
+      "item": "walnuts and almonds",
+      "note": "Mixed nut fillings frequently include walnuts, almonds, and melon seeds."
+     },
+     {
+      "tag": "sesame",
+      "item": "sesame seeds",
+      "note": "Sesame seeds are commonly used in mixed nut fillings or black sesame pastes."
+     },
+     {
+      "tag": "pork",
+      "item": "Chinese ham",
+      "note": "Traditional savory or mixed-nut fillings may contain Jinhua or other Chinese ham."
+     },
+     {
+      "tag": "lard",
+      "item": "lard",
+      "note": "Traditional flaky or Teochew style crusts often use lard instead of vegetable oil."
+     }
+    ],
+    "health": {
+     "sugar": "high",
+     "sodium": "medium",
+     "cholesterol": "high"
+    },
+    "customizations": [
+     "Ask for no salted egg yolk.",
+     "Check if the crust is made with vegetable oil instead of lard.",
+     "Ask for single-nut or seed-free fillings if allergic to specific nuts."
+    ],
+    "sources": [
+     {
+      "title": "Wikipedia: Mooncake",
+      "url": "https://en.wikipedia.org/wiki/Mooncake"
+     }
+    ],
+    "verified": false,
+    "source": "curated"
+   },
+   "verify_status": "supported",
+   "gaps_added": 0,
+   "invented_quotes": 0,
+   "views": 11980
+  }
+ ],
+ "safety_problems": [],
+ "checks": {
+  "data check": {
+   "passed": true,
+   "tail": [
+    "  warn  milo: has sources but not spot-checked yet (set \"verified\": true)",
+    "  warn  mooncake: has sources but not spot-checked yet (set \"verified\": true)",
+    "0 errors, 113 warnings, 0/113 verified."
+   ]
+  },
+  "app tests": {
+   "passed": true,
+   "tail": [
+    "\u001b[2m      Tests \u001b[22m \u001b[1m\u001b[32m84 passed\u001b[39m\u001b[22m\u001b[90m (84)\u001b[39m",
+    "\u001b[2m   Start at \u001b[22m 22:19:10",
+    "\u001b[2m   Duration \u001b[22m 3.69s\u001b[2m (transform 283ms, setup 0ms, collect 1.84s, tests 4.98s, environment 1.91s, prepare 534ms)\u001b[22m"
+   ]
+  }
+ }
+}
