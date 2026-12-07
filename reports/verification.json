@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30 08:05 UTC",
- "seconds": 1005,
+ "generated_at": "2026-12-07 09:31 UTC",
+ "seconds": 164,
  "stats": {
-  "ai_calls": 108,
-  "cached": 0,
+  "ai_calls": 15,
+  "cached": 93,
   "errors": 0
  },
  "results": [
@@ -136,7 +136,7 @@
      "tag": "peanut",
      "item": "peanut sauce (kuah kacang)",
      "verdict": "supported",
-     "quote": "Malaysian peanut sauce has more herbs"
+     "quote": "Malaysian peanut sauce has more herbs like coriander, ginger, galangal, and lemongrass"
     },
     {
      "id": 2,
@@ -144,15 +144,15 @@
      "tag": "chicken",
      "item": "chicken skewers",
      "verdict": "supported",
-     "quote": "Malaysian chicken satay"
+     "quote": "Cut the chicken breast into small bite-sized pieces"
     },
     {
      "id": 3,
      "kind": "may contain",
      "tag": "beef",
      "item": "beef or mutton skewers",
-     "verdict": "supported",
-     "quote": "satay or sate refers to grilled skewers of meat, which can be beef, chicken, pork, or seafood."
+     "verdict": "not_mentioned",
+     "quote": ""
     },
     {
      "id": 4,
@@ -175,20 +175,20 @@
     {
      "tag": "fish",
      "item": "fish sauce",
-     "quote": "fish and soy sauce"
+     "quote": "1 tablespoon fish sauce"
     },
     {
      "tag": "wheat",
      "item": "soy sauce",
-     "quote": "low-sodium soy sauce"
+     "quote": "2 tablespoon low-sodium soy sauce"
     },
     {
      "tag": "soy",
      "item": "soy sauce",
-     "quote": "low-sodium soy sauce"
+     "quote": "2 tablespoon low-sodium soy sauce"
     }
    ],
-   "invented_quotes": 0,
+   "invented_quotes": 1,
    "status": "possible_gap"
   },
   {
@@ -342,7 +342,7 @@
      "tag": "egg",
      "item": "salted egg",
      "verdict": "supported",
-     "quote": "boiled salted egg"
+     "quote": "boiled salted eggs"
     },
     {
      "id": 3,
@@ -358,15 +358,15 @@
      "tag": "chicken",
      "item": "fried or grilled chicken",
      "verdict": "supported",
-     "quote": "fried chicken"
+     "quote": "grilled spiced chicken with coconut milk"
     },
     {
      "id": 5,
      "kind": "may contain",
      "tag": "beef",
      "item": "grilled beef",
-     "verdict": "supported",
-     "quote": "fish, seafood or meat"
+     "verdict": "not_mentioned",
+     "quote": ""
     }
    ],
    "missing": [],
@@ -889,8 +889,8 @@
     },
     {
      "url": "https://fmtv5.freemalaysiatoday.com/category/leisure/2020/10/03/hokkien-mee-chinese-hawker-favourite-goes-halal",
-     "ok": true,
-     "error": ""
+     "ok": false,
+     "error": "ConnectError"
     }
    ],
    "sources_ok": true,
@@ -909,7 +909,7 @@
      "tag": "shellfish",
      "item": "prawns or prawn stock",
      "verdict": "supported",
-     "quote": "prawns"
+     "quote": "50 g prawns"
     },
     {
      "id": 3,
@@ -917,7 +917,7 @@
      "tag": "soy",
      "item": "dark soy sauce",
      "verdict": "supported",
-     "quote": "dark soy sauce"
+     "quote": "3 tbsp dark soy sauce"
     },
     {
      "id": 4,
@@ -925,7 +925,7 @@
      "tag": "lard",
      "item": "lard and lard crisps",
      "verdict": "supported",
-     "quote": "crispy pork lard"
+     "quote": "1 tbsp crispy pork lard"
     },
     {
      "id": 5,
@@ -933,7 +933,7 @@
      "tag": "pork",
      "item": "pork slices",
      "verdict": "supported",
-     "quote": "pork"
+     "quote": "50 g pork"
     },
     {
      "id": 6,
@@ -948,18 +948,18 @@
      "kind": "may contain",
      "tag": "egg",
      "item": "egg",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "since they don't contain eggs"
     }
    ],
    "missing": [
     {
      "tag": "fish",
      "item": "anchovies powder",
-     "quote": "anchovies powder"
+     "quote": "1⁄4 tsp anchovies powder"
     }
    ],
-   "invented_quotes": 0,
+   "invented_quotes": 1,
    "status": "possible_gap"
   },
   {
@@ -987,7 +987,7 @@
      "tag": "pork",
      "item": "barbecued pork",
      "verdict": "supported",
-     "quote": "pork shoulder marinated with hoisin sauce, five spice, and Shaoxing wine"
+     "quote": "pork shoulder"
     },
     {
      "id": 2,
@@ -995,7 +995,7 @@
      "tag": "soy",
      "item": "soy sauce glaze",
      "verdict": "supported",
-     "quote": "I mix soy sauce, Shaoxing wine, hoisin, and oyster sauce"
+     "quote": "soy sauce"
     },
     {
      "id": 3,
@@ -1024,14 +1024,9 @@
    ],
    "missing": [
     {
-     "tag": "shellfish",
-     "item": "oyster sauce",
-     "quote": "I mix soy sauce, Shaoxing wine, hoisin, and oyster sauce"
-    },
-    {
      "tag": "mollusc",
      "item": "oyster sauce",
-     "quote": "I mix soy sauce, Shaoxing wine, hoisin, and oyster sauce"
+     "quote": "oyster sauce"
     }
    ],
    "invented_quotes": 0,
@@ -1361,8 +1356,8 @@
     },
     {
      "url": "https://jackiem.com.au/2015/01/16/how-to-make-roti-canai/",
-     "ok": true,
-     "error": ""
+     "ok": false,
+     "error": "page has almost no text"
     }
    ],
    "sources_ok": true,
@@ -1380,8 +1375,8 @@
      "kind": "may contain",
      "tag": "dairy",
      "item": "ghee, margarine or condensed milk in the dough",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "½ cup ghee (clarified butter)"
     },
     {
      "id": 3,
@@ -1401,7 +1396,7 @@
     }
    ],
    "missing": [],
-   "invented_quotes": 1,
+   "invented_quotes": 0,
    "status": "supported"
   },
   {
@@ -1532,8 +1527,8 @@
      "kind": "contains",
      "tag": "soy",
      "item": "tofu and soy sauce",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "100g fried tofu (sliced into 1cm slices)"
     },
     {
      "id": 4,
@@ -1561,8 +1556,8 @@
     }
    ],
    "missing": [],
-   "invented_quotes": 1,
-   "status": "unsupported"
+   "invented_quotes": 0,
+   "status": "supported"
   },
   {
    "id": "nasi-briyani",
@@ -1771,7 +1766,7 @@
      "tag": "fish",
      "item": "fish paste",
      "verdict": "supported",
-     "quote": "300 g (10.5 oz) fish (salmon, mackerel, snapper, or any white fish)"
+     "quote": "Otak Otak (spiced grilled fish custard)"
     },
     {
      "id": 2,
@@ -1787,7 +1782,7 @@
      "tag": "shellfish",
      "item": "prawns or belacan",
      "verdict": "supported",
-     "quote": "1 tbsp belacan (shrimp paste), toasted"
+     "quote": "combined with prawns for that"
     },
     {
      "id": 4,
@@ -1798,15 +1793,9 @@
      "quote": ""
     }
    ],
-   "missing": [
-    {
-     "tag": "meat",
-     "item": "prawns",
-     "quote": "we selected the popular batang fish, combined with prawns for that."
-    }
-   ],
+   "missing": [],
    "invented_quotes": 0,
-   "status": "possible_gap"
+   "status": "supported"
   },
   {
    "id": "cendol",
@@ -2358,7 +2347,7 @@
      "tag": "peanut",
      "item": "peanut sauce",
      "verdict": "supported",
-     "quote": "served with a peanut sauce dressing."
+     "quote": "well-coated with a large amount of peanut sauce as dressing."
     },
     {
      "id": 2,
@@ -2947,8 +2936,8 @@
      "kind": "contains",
      "tag": "pork",
      "item": "minced pork",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "made with chili, pork, tofu, and Sichuan pepper."
     },
     {
      "id": 3,
@@ -2956,7 +2945,7 @@
      "tag": "beef",
      "item": "minced beef",
      "verdict": "supported",
-     "quote": "minced meat, traditionally beef"
+     "quote": "minced meat, traditionally beef."
     },
     {
      "id": 4,
@@ -2964,7 +2953,7 @@
      "tag": "wheat",
      "item": "doubanjiang (broad bean chilli paste)",
      "verdict": "supported",
-     "quote": "chili broad bean paste (salty bean paste) from Sichuan's Pixian county"
+     "quote": "chili broad bean paste (salty bean paste) from Sichuan's Pixian county (郫县豆瓣酱)"
     },
     {
      "id": 5,
@@ -2976,7 +2965,7 @@
     }
    ],
    "missing": [],
-   "invented_quotes": 2,
+   "invented_quotes": 1,
    "status": "unsupported"
   },
   {
@@ -3393,17 +3382,12 @@
     {
      "tag": "tree_nut",
      "item": "almonds, pistachios, walnuts",
-     "quote": "a small pie stuffed with minced meat, almonds, pistachios, walnuts, and spices"
+     "quote": "stuffed with minced meat, almonds, pistachios, walnuts, and spices"
     },
     {
      "tag": "fish",
      "item": "fish like tuna",
      "quote": "They are filled with a mixture including fish like tuna and onions."
-    },
-    {
-     "tag": "pork",
-     "item": "pork",
-     "quote": "They are filled with chicken, beef, pork, lamb or vegetables"
     },
     {
      "tag": "beef",
@@ -3804,7 +3788,7 @@
      "tag": "dairy",
      "item": "cheese, milk and butter",
      "verdict": "supported",
-     "quote": "macaroni covered in cheese sauce"
+     "quote": "pasta dish of macaroni covered in cheese sauce"
     },
     {
      "id": 3,
@@ -4477,7 +4461,7 @@
      "tag": "egg",
      "item": "egg",
      "verdict": "supported",
-     "quote": "may contain eggs, milk, and butter"
+     "quote": "prepared from a starch-based batter that may contain eggs, milk, and butter"
     },
     {
      "id": 3,
@@ -4485,7 +4469,7 @@
      "tag": "dairy",
      "item": "milk and butter",
      "verdict": "supported",
-     "quote": "may contain eggs, milk, and butter"
+     "quote": "prepared from a starch-based batter that may contain eggs, milk, and butter"
     }
    ],
    "missing": [],
@@ -5550,8 +5534,8 @@
      "kind": "may contain",
      "tag": "egg",
      "item": "boiled egg",
-     "verdict": "supported",
-     "quote": "boiled eggs, and scallions, and seasoned with spicy gochujang"
+     "verdict": "not_mentioned",
+     "quote": ""
     },
     {
      "id": 5,
@@ -5563,7 +5547,7 @@
     }
    ],
    "missing": [],
-   "invented_quotes": 0,
+   "invented_quotes": 4,
    "status": "supported"
   },
   {
