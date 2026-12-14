@@ -1,19 +1,19 @@
-## AutoVerify report, 2026-12-07 09:31 UTC
+## AutoVerify report, 2026-12-14 15:21 UTC
 
-108 dishes checked. 192 of 227 "usually contains" claims are supported by a quote from the source. Dashboard: https://tanyadulu-sable.vercel.app/verify.html
+108 dishes checked. 193 of 227 "usually contains" claims are supported by a quote from the source. Dashboard: https://tanyadulu-sable.vercel.app/verify.html
 
 | Status | Dishes |
 | --- | --- |
 | Conflict | 2 |
-| Possible gap | 38 |
-| Unsupported | 17 |
-| Supported | 51 |
+| Possible gap | 37 |
+| Unsupported | 15 |
+| Supported | 54 |
 
 ### Review checklist
 Tick a dish after checking its flags and fixing `src/data/dishes.json` (or setting `"verified": true`).
 
 - [ ] **Chicken Shawarma** (Conflict): contradicted: yoghurt marinade or sauce ("commonly served with tahina sauce instead of yogurt")
-- [ ] **Curry Laksa** (Conflict): contradicted: yellow noodles ("500 g fresh thin rice noodles"); source names tree_nut: candlenuts ("6 candlenuts")
+- [ ] **Curry Laksa** (Conflict): contradicted: yellow noodles ("500 g fresh thin rice noodles"); source names tree_nut: candlenuts ("6 candlenuts (see Note), chopped")
 - [ ] **Asam Laksa** (Possible gap): source names meat: shrimp paste ("60g belacan/shrimp paste"); unreachable: https://rasamalaysia.com/assam-laksa-nyonya-noodles-with-fish-broth/ (HTTP 403)
 - [ ] **Ayam Goreng Berempah** (Possible gap): source names tree_nut: candlenut ("usually consists of a combination of ground shallot, garlic, Indian bay leaves, turmeric, lemongrass, tamarind juice, candlenut, galangal, salt, and sugar.")
 - [ ] **Ayam Penyet** (Possible gap): source names fish: anchovies ("anchovies")
@@ -21,10 +21,9 @@ Tick a dish after checking its flags and fixing `src/data/dishes.json` (or setti
 - [ ] **Char Kway Teow** (Possible gap): not in sources: soy sauce; source names fish: fish sauce ("2 tbsps fish sauce")
 - [ ] **Char Siu Bao** (Possible gap): not in sources: wheat bun; not in sources: soy and hoisin in the filling; source names egg: egg ("It is often coated with an egg and sugar wash before baking")
 - [ ] **Char Siu Rice** (Possible gap): source names mollusc: oyster sauce ("oyster sauce")
-- [ ] **Chee Cheong Fun** (Possible gap): source names fish: fish cakes and fish balls ("Kuala Lumpur Style Chee Cheong Fun with fish cakes and fish balls is a very popular street breakfast")
+- [ ] **Chee Cheong Fun** (Possible gap): source names fish: dried shrimp ("1 tbsp dried shrimp")
 - [ ] **Chicken Nuggets** (Possible gap): source names dairy: milk powder ("milk powder to make it hold together")
 - [ ] **Fish and Chips** (Possible gap): source names peanut: peanut oil ("vegetable oils, such as palm oil, rapeseed or peanut oil (used because of its relatively high smoke point) now predominate"); source names lard: lard ("Traditional frying uses beef dripping or lard"); source names beef: beef dripping ("Traditional frying uses beef dripping or lard"); source names meat: beef dripping ("Traditional frying uses beef dripping or lard")
-- [ ] **French Fries** (Possible gap): source names meat: beef suet ("In the past, beef suet was recommended as superior, with vegetable shortening as an alternative.")
 - [ ] **Fried Chicken** (Possible gap): source names peanut: peanut oil ("corn oil, peanut oil, canola oil, soybean oil, or other vegetable oils are also frequently used."); source names soy: soybean oil ("corn oil, peanut oil, canola oil, soybean oil, or other vegetable oils are also frequently used."); source names lard: lard ("Traditionally, lard is used to fry the chicken")
 - [ ] **Hokkien Mee** (Possible gap): source names fish: anchovies powder ("1⁄4 tsp anchovies powder"); unreachable: https://fmtv5.freemalaysiatoday.com/category/leisure/2020/10/03/hokkien-mee-chinese-hawker-favourite-goes-halal (ConnectError)
 - [ ] **Ikan Bakar** (Possible gap): source names tree_nut: candlenut ("candlenut"); source names dairy: margarine ("margarine")
@@ -37,7 +36,7 @@ Tick a dish after checking its flags and fixing `src/data/dishes.json` (or setti
 - [ ] **Pad Thai** (Possible gap): source names mollusc: squid ("It may also contain fresh shrimp, crab, squid, or other fish or meat."); source names meat: meat ("It may also contain fresh shrimp, crab, squid, or other fish or meat.")
 - [ ] **Pho** (Possible gap): not in sources: beef and beef broth; source names egg: poached chicken egg ("Trứng tái: Poached chicken egg (served in a separate bowl)")
 - [ ] **Popiah** (Possible gap): source names mollusc: crab meat ("Add the crab meat lump.")
-- [ ] **Ramen** (Possible gap): not in sources: ramen noodles; source names dairy: butter ("butter and corn"); source names lard: lard ("sometimes with tonkotsu or lard"); source names beef: beef ("some shops serve sliced beef instead of the usual chāshū")
+- [ ] **Ramen** (Possible gap): not in sources: meat or fish broth and sliced meat; not in sources: marinated egg; source names lard: lard ("blended with oily chicken or fish broth – and sometimes with tonkotsu or lard")
 - [ ] **Rojak Buah** (Possible gap): source names wheat: you tiao ("1 dough fritter (you char kueh)"); source names soy: beancurd puffs ("2 cups beancurd puffs")
 - [ ] **Roti John** (Possible gap): source names mutton: minced lamb ("minced lamb")
 - [ ] **Salmon Sushi** (Possible gap): not in sources: soy sauce; source names shellfish: imitation crab meat ("imitation crab meat (surimi)"); source names mollusc: squid ("squid, eel, yellowtail, salmon, tuna"); source names meat: meat ("combined with a variety of ingredients (ねた, neta), such as seafood, vegetables, or meat")
@@ -62,13 +61,11 @@ Tick a dish after checking its flags and fixing `src/data/dishes.json` (or setti
 - [ ] **Mapo Tofu** (Unsupported): not in sources: tofu and fermented bean paste
 - [ ] **Margherita Pizza** (Unsupported): not in sources: pizza crust
 - [ ] **Mee Siam** (Unsupported): not in sources: dried shrimp in the gravy or chilli paste
-- [ ] **Nasi Briyani** (Unsupported): not in sources: ghee and yoghurt
 - [ ] **Nasi Kerabu** (Unsupported): not in sources: fish floss and budu (fermented fish sauce)
-- [ ] **Nasi Lemak** (Unsupported): not in sources: fried peanuts
 - [ ] **Pan Mee** (Unsupported): not in sources: anchovy broth and fried anchovies
 - [ ] **Pepperoni Pizza** (Unsupported): not in sources: pizza crust; not in sources: mozzarella; not in sources: pepperoni (beef at halal chains)
 - [ ] **Soto Ayam** (Unsupported): not in sources: chicken and chicken broth; unreachable: https://rasamalaysia.com/soto-ayam-recipe/ (HTTP 403)
 - [ ] **Teriyaki Chicken Don** (Unsupported): not in sources: teriyaki sauce (soy sauce)
 
-### Supported, ready to sign off (51)
-Aglio Olio, Ais Kacang, Ayam Masak Merah, Bak Kut Teh, Banana Leaf Rice, Banh Mi, Beef Rendang, Beef Steak, Caesar Salad, Cendol, Chana Masala, Cheesecake, Chicken Chop, Chicken Tikka Masala, Club Sandwich, Cream of Mushroom Soup, Falafel, Fish Ball Noodle Soup, Fish Head Curry, Gado-gado, Hainanese Chicken Rice, Har Gow, Hot Dog, Hummus, Korean Fried Chicken, Lasagna, Mac and Cheese, Mango Sticky Rice, Mee Goreng Mamak, Mee Rebus, Miso Soup, Murtabak, Naan, Otak-otak, Pad Kra Pao, Palak Paneer, Pancakes, Pisang Goreng, Prawn Mee, Roti Canai, Som Tam, Spaghetti Carbonara, Sup Tulang, Takoyaki, Tandoori Chicken, Teh Tarik, Thai Green Curry, Thosai, Tteokbokki, Vietnamese Fresh Spring Rolls, Yang Chow Fried Rice
+### Supported, ready to sign off (54)
+Aglio Olio, Ais Kacang, Ayam Masak Merah, Bak Kut Teh, Banana Leaf Rice, Banh Mi, Beef Rendang, Beef Steak, Caesar Salad, Cendol, Chana Masala, Cheesecake, Chicken Chop, Chicken Tikka Masala, Club Sandwich, Cream of Mushroom Soup, Falafel, Fish Ball Noodle Soup, Fish Head Curry, French Fries, Gado-gado, Hainanese Chicken Rice, Har Gow, Hot Dog, Hummus, Korean Fried Chicken, Lasagna, Mac and Cheese, Mango Sticky Rice, Mee Goreng Mamak, Mee Rebus, Miso Soup, Murtabak, Naan, Nasi Briyani, Nasi Lemak, Otak-otak, Pad Kra Pao, Palak Paneer, Pancakes, Pisang Goreng, Prawn Mee, Roti Canai, Som Tam, Spaghetti Carbonara, Sup Tulang, Takoyaki, Tandoori Chicken, Teh Tarik, Thai Green Curry, Thosai, Tteokbokki, Vietnamese Fresh Spring Rolls, Yang Chow Fried Rice
