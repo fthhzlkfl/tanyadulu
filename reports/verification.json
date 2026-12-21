@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-14 15:21 UTC",
- "seconds": 241,
+ "generated_at": "2026-12-21 06:57 UTC",
+ "seconds": 154,
  "stats": {
-  "ai_calls": 21,
-  "cached": 87,
+  "ai_calls": 12,
+  "cached": 96,
   "errors": 0
  },
  "results": [
@@ -136,7 +136,7 @@
      "tag": "peanut",
      "item": "peanut sauce (kuah kacang)",
      "verdict": "supported",
-     "quote": "Malaysian peanut sauce has more herbs like coriander"
+     "quote": "What makes typical Malaysian satay sauce special is the mix of spices like lemongrass, galangal, dried chilies, and roasted peanuts"
     },
     {
      "id": 2,
@@ -144,7 +144,7 @@
      "tag": "chicken",
      "item": "chicken skewers",
      "verdict": "supported",
-     "quote": "Malaysian chicken satay"
+     "quote": "500g chicken breast meat"
     },
     {
      "id": 3,
@@ -152,15 +152,15 @@
      "tag": "beef",
      "item": "beef or mutton skewers",
      "verdict": "supported",
-     "quote": "satay or sate refers to grilled skewers of meat, which can be beef, chicken, pork, or seafood."
+     "quote": "satay or sate refers to grilled skewers of meat, which can be beef, chicken, pork, or seafood"
     },
     {
      "id": 4,
      "kind": "may contain",
      "tag": "mutton",
      "item": "mutton skewers",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "satay or sate refers to grilled skewers of meat, which can be beef, chicken, pork, or seafood"
     },
     {
      "id": 5,
@@ -175,17 +175,22 @@
     {
      "tag": "fish",
      "item": "fish sauce",
-     "quote": "1 tablespoon fish sauce"
+     "quote": "Add peanuts, coconut milk, coconut sugar, tamarind, water, fish sauce, soy sauce, and salt."
     },
     {
      "tag": "wheat",
      "item": "soy sauce",
-     "quote": "2 tablespoon low-sodium soy sauce"
+     "quote": "Add peanuts, coconut milk, coconut sugar, tamarind, water, fish sauce, soy sauce, and salt."
     },
     {
      "tag": "soy",
      "item": "soy sauce",
-     "quote": "2 tablespoon low-sodium soy sauce"
+     "quote": "Add peanuts, coconut milk, coconut sugar, tamarind, water, fish sauce, soy sauce, and salt."
+    },
+    {
+     "tag": "pork",
+     "item": "pork",
+     "quote": "satay or sate refers to grilled skewers of meat, which can be beef, chicken, pork, or seafood"
     }
    ],
    "invented_quotes": 0,
@@ -742,8 +747,8 @@
     },
     {
      "url": "https://beyondnorm.com/2017/10/23/klang-bak-kut-teh-recipe/",
-     "ok": true,
-     "error": ""
+     "ok": false,
+     "error": "HTTP 403"
     }
    ],
    "sources_ok": true,
@@ -754,7 +759,7 @@
      "tag": "pork",
      "item": "pork ribs and pork broth",
      "verdict": "supported",
-     "quote": "1 kg pork ribs"
+     "quote": "2 kg pork belly\n 1 kg pork ribs"
     },
     {
      "id": 2,
@@ -770,7 +775,7 @@
      "tag": "wheat",
      "item": "soy sauce and you tiao (fried dough)",
      "verdict": "supported",
-     "quote": "5 sticks youtiao (fried Chinese bread sticks)"
+     "quote": "5 sticks youtiao (fried Chinese bread sticks), to serve"
     },
     {
      "id": 4,
@@ -1424,7 +1429,7 @@
      "tag": "dairy",
      "item": "ghee",
      "verdict": "supported",
-     "quote": "pour 2 tsp ghee around over the dosa"
+     "quote": "ghee / clarified butter , for roasting"
     }
    ],
    "missing": [],
@@ -1854,19 +1859,19 @@
      "tag": "dairy",
      "item": "condensed milk",
      "verdict": "supported",
-     "quote": "topped with red/adzuki beans, \"a Chinese grape-like fruit\", syrup, and condensed or evaporated milk"
+     "quote": "A final topping of evaporated milk, condensed milk, or coconut milk is drizzled over the mountain of ice"
     },
     {
      "id": 2,
      "kind": "may contain",
      "tag": "peanut",
      "item": "crushed peanuts",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "roasted peanuts"
     }
    ],
    "missing": [],
-   "invented_quotes": 1,
+   "invented_quotes": 0,
    "status": "supported"
   },
   {
@@ -2497,7 +2502,7 @@
      "tag": "pork",
      "item": "minced pork",
      "verdict": "supported",
-     "quote": "Its standard filling consists primarily of ground pork"
+     "quote": "standard filling consists primarily of ground pork"
     },
     {
      "id": 2,
@@ -2537,7 +2542,7 @@
      "tag": "soy",
      "item": "soy sauce",
      "verdict": "supported",
-     "quote": "soy sauce"
+     "quote": "seasonings of Chinese rice wine (e.g. Shaoxing rice wine), soy sauce"
     },
     {
      "id": 7,
@@ -2550,6 +2555,11 @@
    ],
    "missing": [
     {
+     "tag": "lard",
+     "item": "pork fat",
+     "quote": "steamed with pork fat"
+    },
+    {
      "tag": "alcohol",
      "item": "Chinese rice wine",
      "quote": "seasonings of Chinese rice wine (e.g. Shaoxing rice wine)"
@@ -2557,7 +2567,7 @@
     {
      "tag": "chicken",
      "item": "chicken stock",
-     "quote": "soy sauce, sesame oil and chicken stock"
+     "quote": "chicken stock"
     }
    ],
    "invented_quotes": 0,
@@ -3268,7 +3278,7 @@
      "tag": "chicken",
      "item": "chicken",
      "verdict": "supported",
-     "quote": "Tandoori chicken is a dish made from roasted chicken"
+     "quote": "roasted chicken"
     },
     {
      "id": 2,
@@ -3276,7 +3286,7 @@
      "tag": "dairy",
      "item": "yoghurt marinade",
      "verdict": "supported",
-     "quote": "meat marinated in yogurt"
+     "quote": "marinated in a mixture of dahi (yogurt)"
     }
    ],
    "missing": [],
@@ -3345,8 +3355,8 @@
      "kind": "contains",
      "tag": "wheat",
      "item": "wheat pastry",
-     "verdict": "not_mentioned",
-     "quote": ""
+     "verdict": "supported",
+     "quote": "prepared with an all-purpose flour (locally known as maida)"
     },
     {
      "id": 2,
@@ -3354,7 +3364,7 @@
      "tag": "mutton",
      "item": "minced mutton",
      "verdict": "supported",
-     "quote": "minced beef or mutton mixed with tail fat"
+     "quote": "minced beef or mutton"
     },
     {
      "id": 3,
@@ -3377,17 +3387,22 @@
     {
      "tag": "peanut",
      "item": "peanuts",
-     "quote": "with a filling of cooked diced potato, peanuts, and sometimes raisins."
+     "quote": "filling of cooked diced potato, peanuts, and sometimes raisins."
     },
     {
      "tag": "tree_nut",
      "item": "almonds, pistachios, walnuts",
-     "quote": "stuffed with minced meat, almonds, pistachios, walnuts, and spices"
+     "quote": "small pie stuffed with minced meat, almonds, pistachios, walnuts, and spices"
     },
     {
      "tag": "fish",
      "item": "fish like tuna",
-     "quote": "They are filled with a mixture including fish like tuna and onions."
+     "quote": "filled with a mixture including fish like tuna and onions."
+    },
+    {
+     "tag": "pork",
+     "item": "pork",
+     "quote": "They are filled with chicken, beef, pork, lamb or vegetables"
     },
     {
      "tag": "beef",
@@ -5106,7 +5121,7 @@
      "tag": "wheat",
      "item": "batter",
      "verdict": "supported",
-     "quote": "A light batter is made of iced water, eggs, and soft wheat flour"
+     "quote": "soft wheat flour (cake, pastry or all-purpose flour)"
     },
     {
      "id": 2,
@@ -5149,25 +5164,9 @@
      "quote": "tentsuyu sauce (roughly three parts dashi, one part mirin, and one part shōyu)"
     }
    ],
-   "missing": [
-    {
-     "tag": "mollusc",
-     "item": "squid",
-     "quote": "Kakiage is a type of tempura made with mixed vegetable strips, such as onion, carrot, and burdock, and sometimes including shrimp or squid"
-    },
-    {
-     "tag": "sesame",
-     "item": "sesame oil",
-     "quote": "tempura was traditionally cooked using sesame oil. Many specialty shops still use sesame oil"
-    },
-    {
-     "tag": "meat",
-     "item": "seafood",
-     "quote": "Tempura (天（てん）ぷら or 天（てん）麩（ぷ）羅（ら）; [tempɯɾa]) is a Japanese dish that usually consists of seafood and vegetables"
-    }
-   ],
+   "missing": [],
    "invented_quotes": 0,
-   "status": "possible_gap"
+   "status": "unsupported"
   },
   {
    "id": "takoyaki",

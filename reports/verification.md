@@ -1,12 +1,12 @@
-## AutoVerify report, 2026-12-14 15:21 UTC
+## AutoVerify report, 2026-12-21 06:57 UTC
 
-108 dishes checked. 193 of 227 "usually contains" claims are supported by a quote from the source. Dashboard: https://tanyadulu-sable.vercel.app/verify.html
+108 dishes checked. 194 of 227 "usually contains" claims are supported by a quote from the source. Dashboard: https://tanyadulu-sable.vercel.app/verify.html
 
 | Status | Dishes |
 | --- | --- |
 | Conflict | 2 |
-| Possible gap | 37 |
-| Unsupported | 15 |
+| Possible gap | 36 |
+| Unsupported | 16 |
 | Supported | 54 |
 
 ### Review checklist
@@ -40,13 +40,12 @@ Tick a dish after checking its flags and fixing `src/data/dishes.json` (or setti
 - [ ] **Rojak Buah** (Possible gap): source names wheat: you tiao ("1 dough fritter (you char kueh)"); source names soy: beancurd puffs ("2 cups beancurd puffs")
 - [ ] **Roti John** (Possible gap): source names mutton: minced lamb ("minced lamb")
 - [ ] **Salmon Sushi** (Possible gap): not in sources: soy sauce; source names shellfish: imitation crab meat ("imitation crab meat (surimi)"); source names mollusc: squid ("squid, eel, yellowtail, salmon, tuna"); source names meat: meat ("combined with a variety of ingredients (ねた, neta), such as seafood, vegetables, or meat")
-- [ ] **Samosa** (Possible gap): not in sources: wheat pastry; source names peanut: peanuts ("with a filling of cooked diced potato, peanuts, and sometimes raisins."); source names tree_nut: almonds, pistachios, walnuts ("stuffed with minced meat, almonds, pistachios, walnuts, and spices"); source names fish: fish like tuna ("They are filled with a mixture including fish like tuna and onions."); source names beef: beef ("Fillings include beef, chicken, and lamb")
-- [ ] **Satay** (Possible gap): source names fish: fish sauce ("1 tablespoon fish sauce"); source names wheat: soy sauce ("2 tablespoon low-sodium soy sauce"); source names soy: soy sauce ("2 tablespoon low-sodium soy sauce")
-- [ ] **Siu Mai** (Possible gap): source names alcohol: Chinese rice wine ("seasonings of Chinese rice wine (e.g. Shaoxing rice wine)"); source names chicken: chicken stock ("soy sauce, sesame oil and chicken stock")
+- [ ] **Samosa** (Possible gap): source names peanut: peanuts ("filling of cooked diced potato, peanuts, and sometimes raisins."); source names tree_nut: almonds, pistachios, walnuts ("small pie stuffed with minced meat, almonds, pistachios, walnuts, and spices"); source names fish: fish like tuna ("filled with a mixture including fish like tuna and onions."); source names pork: pork ("They are filled with chicken, beef, pork, lamb or vegetables"); source names beef: beef ("Fillings include beef, chicken, and lamb")
+- [ ] **Satay** (Possible gap): source names fish: fish sauce ("Add peanuts, coconut milk, coconut sugar, tamarind, water, fish sauce, soy sauce, and salt."); source names wheat: soy sauce ("Add peanuts, coconut milk, coconut sugar, tamarind, water, fish sauce, soy sauce, and salt."); source names soy: soy sauce ("Add peanuts, coconut milk, coconut sugar, tamarind, water, fish sauce, soy sauce, and salt."); source names pork: pork ("satay or sate refers to grilled skewers of meat, which can be beef, chicken, pork, or seafood")
+- [ ] **Siu Mai** (Possible gap): source names lard: pork fat ("steamed with pork fat"); source names alcohol: Chinese rice wine ("seasonings of Chinese rice wine (e.g. Shaoxing rice wine)"); source names chicken: chicken stock ("chicken stock")
 - [ ] **Spaghetti Bolognese** (Possible gap): not in sources: spaghetti; source names egg: eggs ("tagliatelle made with eggs")
 - [ ] **Sweet and Sour Pork** (Possible gap): source names soy: soy sauce ("The meat is cut into bite-sized chunks and often marinated in soy sauce"); source names alcohol: rice wine ("often marinated in soy sauce, rice wine, or light seasoning")
 - [ ] **Tacos** (Possible gap): source names shellfish: shrimp ("Grilled or fried shrimp are used"); source names fish: fish ("indigenous people living in the lake region of the Valley of Mexico traditionally ate tacos filled with small fish."); source names egg: eggs ("soft corn or flour tortilla filled with meat, eggs, or cheese"); source names pork: pork ("including beef, pork, chicken"); source names lard: lard ("metal bowl filled with lard is typically used as a deep-fryer"); source names mutton: goat ("made with goat or beef roasted or stewed with spices")
-- [ ] **Tempura** (Possible gap): not in sources: prawns (ebi); source names mollusc: squid ("Kakiage is a type of tempura made with mixed vegetable strips, such as onion, carrot, and burdock, and sometimes including shrimp or squid"); source names sesame: sesame oil ("tempura was traditionally cooked using sesame oil. Many specialty shops still use sesame oil"); source names meat: seafood ("Tempura (天（てん）ぷら or 天（てん）麩（ぷ）羅（ら）; [tempɯɾa]) is a Japanese dish that usually consists of seafood and vegetables")
 - [ ] **Tom Yum Goong** (Possible gap): source names pork: pork ("pork, chicken, and seafood"); source names chicken: chicken ("pork, chicken, and seafood"); source names meat: pork ("pork, chicken, and seafood")
 - [ ] **Vadai** (Possible gap): source names dairy: yogurt ("They are then garnished with dahi (yogurt)"); source names wheat: wheat ("a vada made from a flour made from bajri, jowar, wheat, rice"); source names meat: minced meat ("Keema vada, a vada made from minced meat")
 - [ ] **Wonton Mee** (Possible gap): source names fish: Anchovy Broth ("4 Cups Anchovy Broth"); unreachable: https://rasamalaysia.com/wonton-noodles/ (HTTP 403)
@@ -65,6 +64,7 @@ Tick a dish after checking its flags and fixing `src/data/dishes.json` (or setti
 - [ ] **Pan Mee** (Unsupported): not in sources: anchovy broth and fried anchovies
 - [ ] **Pepperoni Pizza** (Unsupported): not in sources: pizza crust; not in sources: mozzarella; not in sources: pepperoni (beef at halal chains)
 - [ ] **Soto Ayam** (Unsupported): not in sources: chicken and chicken broth; unreachable: https://rasamalaysia.com/soto-ayam-recipe/ (HTTP 403)
+- [ ] **Tempura** (Unsupported): not in sources: prawns (ebi)
 - [ ] **Teriyaki Chicken Don** (Unsupported): not in sources: teriyaki sauce (soy sauce)
 
 ### Supported, ready to sign off (54)

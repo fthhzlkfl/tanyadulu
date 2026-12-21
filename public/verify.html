@@ -56,16 +56,16 @@ footer { margin-top:32px; color:var(--ink-2); font-size:.9rem; }
 <body>
 <main>
   <h1>TanyaDulu data check</h1>
-  <p class="lead">AutoVerify checked every dish against its sources on 2026-12-14 15:21 UTC. AI answers count only when their quote is found in the source.</p>
+  <p class="lead">AutoVerify checked every dish against its sources on 2026-12-21 06:57 UTC. AI answers count only when their quote is found in the source.</p>
   <hr class="rule">
-  <div class="tiles" role="group" aria-label="Filter by status"><button class="tile s-conflict" data-filter="conflict" aria-pressed="false"><b>2</b><span>Conflict</span></button><button class="tile s-possible_gap" data-filter="possible_gap" aria-pressed="false"><b>37</b><span>Possible gap</span></button><button class="tile s-unsupported" data-filter="unsupported" aria-pressed="false"><b>15</b><span>Unsupported</span></button><button class="tile s-no_source" data-filter="no_source" aria-pressed="false"><b>0</b><span>No source</span></button><button class="tile s-supported" data-filter="supported" aria-pressed="false"><b>54</b><span>Supported</span></button></div>
+  <div class="tiles" role="group" aria-label="Filter by status"><button class="tile s-conflict" data-filter="conflict" aria-pressed="false"><b>2</b><span>Conflict</span></button><button class="tile s-possible_gap" data-filter="possible_gap" aria-pressed="false"><b>36</b><span>Possible gap</span></button><button class="tile s-unsupported" data-filter="unsupported" aria-pressed="false"><b>16</b><span>Unsupported</span></button><button class="tile s-no_source" data-filter="no_source" aria-pressed="false"><b>0</b><span>No source</span></button><button class="tile s-supported" data-filter="supported" aria-pressed="false"><b>54</b><span>Supported</span></button></div>
   <ul class="facts">
     <li><b>108</b> dishes</li>
-    <li><b>85%</b> of "usually contains" claims supported (193/227)</li>
+    <li><b>85%</b> of "usually contains" claims supported (194/227)</li>
     <li><b>2</b> contradicted</li>
     <li><b>74</b> possible missing allergens</li>
-    <li><b>13</b> of 141 sources unreachable</li>
-    <li><b>33</b> AI quotes rejected</li>
+    <li><b>14</b> of 141 sources unreachable</li>
+    <li><b>32</b> AI quotes rejected</li>
   </ul>
   <section aria-label="Dishes">
 <details class="dish" data-status="conflict">
@@ -350,21 +350,21 @@ footer { margin-top:32px; color:var(--ink-2); font-size:.9rem; }
 </details>
 <details class="dish" data-status="possible_gap">
   <summary><span class="badge s-possible_gap">Possible gap</span>
-    <span class="dname">Samosa</span><span class="meta">Indian · 3/4 claims supported</span></summary>
+    <span class="dname">Samosa</span><span class="meta">Indian · 4/4 claims supported</span></summary>
   <div class="body">
     
-    <h4>Allergens the source names but the data misses</h4><ul class="missing"><li><b>peanut</b>: peanuts <q>with a filling of cooked diced potato, peanuts, and sometimes raisins.</q></li><li><b>tree_nut</b>: almonds, pistachios, walnuts <q>stuffed with minced meat, almonds, pistachios, walnuts, and spices</q></li><li><b>fish</b>: fish like tuna <q>They are filled with a mixture including fish like tuna and onions.</q></li><li><b>beef</b>: beef <q>Fillings include beef, chicken, and lamb</q></li></ul>
-    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>wheat pastry<small>wheat</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr><tr><td>may contain</td><td>minced mutton<small>mutton</small></td><td><span class="pill v-supported">Supported</span><q>minced beef or mutton mixed with tail fat</q></td></tr><tr><td>may contain</td><td>minced chicken<small>chicken</small></td><td><span class="pill v-supported">Supported</span><q>Fillings include beef, chicken, and lamb</q></td></tr><tr><td>may contain</td><td>ghee in the pastry<small>dairy</small></td><td><span class="pill v-supported">Supported</span><q>samosa prepared from meat, ghee, onion, and so on</q></td></tr></tbody></table>
+    <h4>Allergens the source names but the data misses</h4><ul class="missing"><li><b>peanut</b>: peanuts <q>filling of cooked diced potato, peanuts, and sometimes raisins.</q></li><li><b>tree_nut</b>: almonds, pistachios, walnuts <q>small pie stuffed with minced meat, almonds, pistachios, walnuts, and spices</q></li><li><b>fish</b>: fish like tuna <q>filled with a mixture including fish like tuna and onions.</q></li><li><b>pork</b>: pork <q>They are filled with chicken, beef, pork, lamb or vegetables</q></li><li><b>beef</b>: beef <q>Fillings include beef, chicken, and lamb</q></li></ul>
+    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>wheat pastry<small>wheat</small></td><td><span class="pill v-supported">Supported</span><q>prepared with an all-purpose flour (locally known as maida)</q></td></tr><tr><td>may contain</td><td>minced mutton<small>mutton</small></td><td><span class="pill v-supported">Supported</span><q>minced beef or mutton</q></td></tr><tr><td>may contain</td><td>minced chicken<small>chicken</small></td><td><span class="pill v-supported">Supported</span><q>Fillings include beef, chicken, and lamb</q></td></tr><tr><td>may contain</td><td>ghee in the pastry<small>dairy</small></td><td><span class="pill v-supported">Supported</span><q>samosa prepared from meat, ghee, onion, and so on</q></td></tr></tbody></table>
     <h4>Sources</h4><ul class="srcs"><li class="ok"><a href="https://en.wikipedia.org/wiki/Samosa" rel="noopener" target="_blank">en.wikipedia.org/wiki/Samosa</a></li></ul>
   </div>
 </details>
 <details class="dish" data-status="possible_gap">
   <summary><span class="badge s-possible_gap">Possible gap</span>
-    <span class="dname">Satay</span><span class="meta">Malay · 4/5 claims supported</span></summary>
+    <span class="dname">Satay</span><span class="meta">Malay · 5/5 claims supported</span></summary>
   <div class="body">
     
-    <h4>Allergens the source names but the data misses</h4><ul class="missing"><li><b>fish</b>: fish sauce <q>1 tablespoon fish sauce</q></li><li><b>wheat</b>: soy sauce <q>2 tablespoon low-sodium soy sauce</q></li><li><b>soy</b>: soy sauce <q>2 tablespoon low-sodium soy sauce</q></li></ul>
-    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>peanut sauce (kuah kacang)<small>peanut</small></td><td><span class="pill v-supported">Supported</span><q>Malaysian peanut sauce has more herbs like coriander</q></td></tr><tr><td>contains</td><td>chicken skewers<small>chicken</small></td><td><span class="pill v-supported">Supported</span><q>Malaysian chicken satay</q></td></tr><tr><td>may contain</td><td>beef or mutton skewers<small>beef</small></td><td><span class="pill v-supported">Supported</span><q>satay or sate refers to grilled skewers of meat, which can be beef, chicken, pork, or seafood.</q></td></tr><tr><td>may contain</td><td>mutton skewers<small>mutton</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr><tr><td>may contain</td><td>belacan (shrimp paste)<small>shellfish</small></td><td><span class="pill v-supported">Supported</span><q>Belacan is a Malaysian fermented shrimp paste.</q></td></tr></tbody></table>
+    <h4>Allergens the source names but the data misses</h4><ul class="missing"><li><b>fish</b>: fish sauce <q>Add peanuts, coconut milk, coconut sugar, tamarind, water, fish sauce, soy sauce, and salt.</q></li><li><b>wheat</b>: soy sauce <q>Add peanuts, coconut milk, coconut sugar, tamarind, water, fish sauce, soy sauce, and salt.</q></li><li><b>soy</b>: soy sauce <q>Add peanuts, coconut milk, coconut sugar, tamarind, water, fish sauce, soy sauce, and salt.</q></li><li><b>pork</b>: pork <q>satay or sate refers to grilled skewers of meat, which can be beef, chicken, pork, or seafood</q></li></ul>
+    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>peanut sauce (kuah kacang)<small>peanut</small></td><td><span class="pill v-supported">Supported</span><q>What makes typical Malaysian satay sauce special is the mix of spices like lemongrass, galangal, dried chilies, and roasted peanuts</q></td></tr><tr><td>contains</td><td>chicken skewers<small>chicken</small></td><td><span class="pill v-supported">Supported</span><q>500g chicken breast meat</q></td></tr><tr><td>may contain</td><td>beef or mutton skewers<small>beef</small></td><td><span class="pill v-supported">Supported</span><q>satay or sate refers to grilled skewers of meat, which can be beef, chicken, pork, or seafood</q></td></tr><tr><td>may contain</td><td>mutton skewers<small>mutton</small></td><td><span class="pill v-supported">Supported</span><q>satay or sate refers to grilled skewers of meat, which can be beef, chicken, pork, or seafood</q></td></tr><tr><td>may contain</td><td>belacan (shrimp paste)<small>shellfish</small></td><td><span class="pill v-supported">Supported</span><q>Belacan is a Malaysian fermented shrimp paste.</q></td></tr></tbody></table>
     <h4>Sources</h4><ul class="srcs"><li class="ok"><a href="https://www.elmundoeats.com/malaysian-satay-peanut-sauce/" rel="noopener" target="_blank">www.elmundoeats.com/malaysian-satay-peanut-sauce/</a></li><li class="ok"><a href="https://tasteasianfood.com/chicken-satay-with-peanut-sauce/" rel="noopener" target="_blank">tasteasianfood.com/chicken-satay-with-peanut-sauce/</a></li></ul>
   </div>
 </details>
@@ -373,8 +373,8 @@ footer { margin-top:32px; color:var(--ink-2); font-size:.9rem; }
     <span class="dname">Siu Mai</span><span class="meta">Chinese · 5/7 claims supported</span></summary>
   <div class="body">
     
-    <h4>Allergens the source names but the data misses</h4><ul class="missing"><li><b>alcohol</b>: Chinese rice wine <q>seasonings of Chinese rice wine (e.g. Shaoxing rice wine)</q></li><li><b>chicken</b>: chicken stock <q>soy sauce, sesame oil and chicken stock</q></li></ul>
-    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>minced pork<small>pork</small></td><td><span class="pill v-supported">Supported</span><q>Its standard filling consists primarily of ground pork</q></td></tr><tr><td>contains</td><td>prawns<small>shellfish</small></td><td><span class="pill v-supported">Supported</span><q>small whole or chopped shrimp</q></td></tr><tr><td>contains</td><td>wheat wrapper<small>wheat</small></td><td><span class="pill v-supported">Supported</span><q>The outer covering is made of a thin sheet of lye water dough</q></td></tr><tr><td>may contain</td><td>egg in the wrapper<small>egg</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr><tr><td>may contain</td><td>oyster sauce<small>mollusc</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr><tr><td>may contain</td><td>soy sauce<small>soy</small></td><td><span class="pill v-supported">Supported</span><q>soy sauce</q></td></tr><tr><td>may contain</td><td>sesame oil<small>sesame</small></td><td><span class="pill v-supported">Supported</span><q>sesame oil</q></td></tr></tbody></table>
+    <h4>Allergens the source names but the data misses</h4><ul class="missing"><li><b>lard</b>: pork fat <q>steamed with pork fat</q></li><li><b>alcohol</b>: Chinese rice wine <q>seasonings of Chinese rice wine (e.g. Shaoxing rice wine)</q></li><li><b>chicken</b>: chicken stock <q>chicken stock</q></li></ul>
+    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>minced pork<small>pork</small></td><td><span class="pill v-supported">Supported</span><q>standard filling consists primarily of ground pork</q></td></tr><tr><td>contains</td><td>prawns<small>shellfish</small></td><td><span class="pill v-supported">Supported</span><q>small whole or chopped shrimp</q></td></tr><tr><td>contains</td><td>wheat wrapper<small>wheat</small></td><td><span class="pill v-supported">Supported</span><q>The outer covering is made of a thin sheet of lye water dough</q></td></tr><tr><td>may contain</td><td>egg in the wrapper<small>egg</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr><tr><td>may contain</td><td>oyster sauce<small>mollusc</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr><tr><td>may contain</td><td>soy sauce<small>soy</small></td><td><span class="pill v-supported">Supported</span><q>seasonings of Chinese rice wine (e.g. Shaoxing rice wine), soy sauce</q></td></tr><tr><td>may contain</td><td>sesame oil<small>sesame</small></td><td><span class="pill v-supported">Supported</span><q>sesame oil</q></td></tr></tbody></table>
     <h4>Sources</h4><ul class="srcs"><li class="ok"><a href="https://en.wikipedia.org/wiki/Shumai" rel="noopener" target="_blank">en.wikipedia.org/wiki/Shumai</a></li></ul>
   </div>
 </details>
@@ -406,16 +406,6 @@ footer { margin-top:32px; color:var(--ink-2); font-size:.9rem; }
     <h4>Allergens the source names but the data misses</h4><ul class="missing"><li><b>shellfish</b>: shrimp <q>Grilled or fried shrimp are used</q></li><li><b>fish</b>: fish <q>indigenous people living in the lake region of the Valley of Mexico traditionally ate tacos filled with small fish.</q></li><li><b>egg</b>: eggs <q>soft corn or flour tortilla filled with meat, eggs, or cheese</q></li><li><b>pork</b>: pork <q>including beef, pork, chicken</q></li><li><b>lard</b>: lard <q>metal bowl filled with lard is typically used as a deep-fryer</q></li><li><b>mutton</b>: goat <q>made with goat or beef roasted or stewed with spices</q></li></ul>
     <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>meat filling (usually beef or chicken)<small>meat</small></td><td><span class="pill v-supported">Supported</span><q>including beef, pork, chicken, seafood, beans, vegetables, and cheese</q></td></tr><tr><td>may contain</td><td>beef<small>beef</small></td><td><span class="pill v-supported">Supported</span><q>including beef, pork, chicken, seafood</q></td></tr><tr><td>may contain</td><td>chicken<small>chicken</small></td><td><span class="pill v-supported">Supported</span><q>including beef, pork, chicken, seafood</q></td></tr><tr><td>may contain</td><td>flour tortillas<small>wheat</small></td><td><span class="pill v-supported">Supported</span><q>small hand-sized corn- or wheat-based tortilla</q></td></tr><tr><td>may contain</td><td>cheese and sour cream<small>dairy</small></td><td><span class="pill v-supported">Supported</span><q>cheese, and garnished with various condiments, such as salsa, guacamole, or sour cream</q></td></tr></tbody></table>
     <h4>Sources</h4><ul class="srcs"><li class="ok"><a href="https://en.wikipedia.org/wiki/Taco" rel="noopener" target="_blank">en.wikipedia.org/wiki/Taco</a></li></ul>
-  </div>
-</details>
-<details class="dish" data-status="possible_gap">
-  <summary><span class="badge s-possible_gap">Possible gap</span>
-    <span class="dname">Tempura</span><span class="meta">Japanese · 5/6 claims supported</span></summary>
-  <div class="body">
-    
-    <h4>Allergens the source names but the data misses</h4><ul class="missing"><li><b>mollusc</b>: squid <q>Kakiage is a type of tempura made with mixed vegetable strips, such as onion, carrot, and burdock, and sometimes including shrimp or squid</q></li><li><b>sesame</b>: sesame oil <q>tempura was traditionally cooked using sesame oil. Many specialty shops still use sesame oil</q></li><li><b>meat</b>: seafood <q>Tempura (天（てん）ぷら or 天（てん）麩（ぷ）羅（ら）; [tempɯɾa]) is a Japanese dish that usually consists of seafood and vegetables</q></li></ul>
-    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>batter<small>wheat</small></td><td><span class="pill v-supported">Supported</span><q>A light batter is made of iced water, eggs, and soft wheat flour</q></td></tr><tr><td>contains</td><td>prawns (ebi)<small>shellfish</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr><tr><td>may contain</td><td>egg in the batter<small>egg</small></td><td><span class="pill v-supported">Supported</span><q>A light batter is made of iced water, eggs, and soft wheat flour</q></td></tr><tr><td>may contain</td><td>tentsuyu dipping sauce<small>soy</small></td><td><span class="pill v-supported">Supported</span><q>The most common sauce is tentsuyu sauce</q></td></tr><tr><td>may contain</td><td>dashi in the dipping sauce<small>fish</small></td><td><span class="pill v-supported">Supported</span><q>tentsuyu sauce (roughly three parts dashi, one part mirin, and one part shōyu)</q></td></tr><tr><td>may contain</td><td>mirin in the dipping sauce<small>alcohol</small></td><td><span class="pill v-supported">Supported</span><q>tentsuyu sauce (roughly three parts dashi, one part mirin, and one part shōyu)</q></td></tr></tbody></table>
-    <h4>Sources</h4><ul class="srcs"><li class="ok"><a href="https://en.wikipedia.org/wiki/Tempura" rel="noopener" target="_blank">en.wikipedia.org/wiki/Tempura</a></li></ul>
   </div>
 </details>
 <details class="dish" data-status="possible_gap">
@@ -600,6 +590,16 @@ footer { margin-top:32px; color:var(--ink-2); font-size:.9rem; }
 </details>
 <details class="dish" data-status="unsupported">
   <summary><span class="badge s-unsupported">Unsupported</span>
+    <span class="dname">Tempura</span><span class="meta">Japanese · 5/6 claims supported</span></summary>
+  <div class="body">
+    
+    
+    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>batter<small>wheat</small></td><td><span class="pill v-supported">Supported</span><q>soft wheat flour (cake, pastry or all-purpose flour)</q></td></tr><tr><td>contains</td><td>prawns (ebi)<small>shellfish</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr><tr><td>may contain</td><td>egg in the batter<small>egg</small></td><td><span class="pill v-supported">Supported</span><q>A light batter is made of iced water, eggs, and soft wheat flour</q></td></tr><tr><td>may contain</td><td>tentsuyu dipping sauce<small>soy</small></td><td><span class="pill v-supported">Supported</span><q>The most common sauce is tentsuyu sauce</q></td></tr><tr><td>may contain</td><td>dashi in the dipping sauce<small>fish</small></td><td><span class="pill v-supported">Supported</span><q>tentsuyu sauce (roughly three parts dashi, one part mirin, and one part shōyu)</q></td></tr><tr><td>may contain</td><td>mirin in the dipping sauce<small>alcohol</small></td><td><span class="pill v-supported">Supported</span><q>tentsuyu sauce (roughly three parts dashi, one part mirin, and one part shōyu)</q></td></tr></tbody></table>
+    <h4>Sources</h4><ul class="srcs"><li class="ok"><a href="https://en.wikipedia.org/wiki/Tempura" rel="noopener" target="_blank">en.wikipedia.org/wiki/Tempura</a></li></ul>
+  </div>
+</details>
+<details class="dish" data-status="unsupported">
+  <summary><span class="badge s-unsupported">Unsupported</span>
     <span class="dname">Teriyaki Chicken Don</span><span class="meta">Japanese · 4/5 claims supported</span></summary>
   <div class="body">
     
@@ -620,11 +620,11 @@ footer { margin-top:32px; color:var(--ink-2); font-size:.9rem; }
 </details>
 <details class="dish" data-status="supported">
   <summary><span class="badge s-supported">Supported</span>
-    <span class="dname">Ais Kacang</span><span class="meta">Dessert · 1/2 claims supported</span></summary>
+    <span class="dname">Ais Kacang</span><span class="meta">Dessert · 2/2 claims supported</span></summary>
   <div class="body">
     
     
-    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>condensed milk<small>dairy</small></td><td><span class="pill v-supported">Supported</span><q>topped with red/adzuki beans, &quot;a Chinese grape-like fruit&quot;, syrup, and condensed or evaporated milk</q></td></tr><tr><td>may contain</td><td>crushed peanuts<small>peanut</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr></tbody></table>
+    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>condensed milk<small>dairy</small></td><td><span class="pill v-supported">Supported</span><q>A final topping of evaporated milk, condensed milk, or coconut milk is drizzled over the mountain of ice</q></td></tr><tr><td>may contain</td><td>crushed peanuts<small>peanut</small></td><td><span class="pill v-supported">Supported</span><q>roasted peanuts</q></td></tr></tbody></table>
     <h4>Sources</h4><ul class="srcs"><li class="ok"><a href="https://en.wikipedia.org/wiki/Ais_kacang" rel="noopener" target="_blank">en.wikipedia.org/wiki/Ais_kacang</a></li><li class="down"><a href="https://rasamalaysia.com/ice-kacang-abc-malaysian-shaved-ice/" rel="noopener" target="_blank">rasamalaysia.com/ice-kacang-abc-malaysian-shaved-ice/</a> <em>unreachable (HTTP 403)</em></li></ul>
   </div>
 </details>
@@ -644,8 +644,9 @@ footer { margin-top:32px; color:var(--ink-2); font-size:.9rem; }
   <div class="body">
     
     
-    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>pork ribs and pork broth<small>pork</small></td><td><span class="pill v-supported">Supported</span><q>1 kg pork ribs</q></td></tr><tr><td>contains</td><td>soy sauce<small>soy</small></td><td><span class="pill v-supported">Supported</span><q>2 tbsp soy sauce</q></td></tr><tr><td>contains</td><td>soy sauce and you tiao (fried dough)<small>wheat</small></td><td><span class="pill v-supported">Supported</span><q>5 sticks youtiao (fried Chinese bread sticks)</q></td></tr><tr><td>may contain</td><td>cooking wine<small>alcohol</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr></tbody></table>
-    <h4>Sources</h4><ul class="srcs"><li class="ok"><a href="https://www.adamliaw.com/recipe/bak-kut-teh" rel="noopener" target="_blank">www.adamliaw.com/recipe/bak-kut-teh</a></li><li class="ok"><a href="https://beyondnorm.com/2017/10/23/klang-bak-kut-teh-recipe/" rel="noopener" target="_blank">beyondnorm.com/2017/10/23/klang-bak-kut-teh-recipe/</a></li></ul>
+    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>pork ribs and pork broth<small>pork</small></td><td><span class="pill v-supported">Supported</span><q>2 kg pork belly
+ 1 kg pork ribs</q></td></tr><tr><td>contains</td><td>soy sauce<small>soy</small></td><td><span class="pill v-supported">Supported</span><q>2 tbsp soy sauce</q></td></tr><tr><td>contains</td><td>soy sauce and you tiao (fried dough)<small>wheat</small></td><td><span class="pill v-supported">Supported</span><q>5 sticks youtiao (fried Chinese bread sticks), to serve</q></td></tr><tr><td>may contain</td><td>cooking wine<small>alcohol</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr></tbody></table>
+    <h4>Sources</h4><ul class="srcs"><li class="ok"><a href="https://www.adamliaw.com/recipe/bak-kut-teh" rel="noopener" target="_blank">www.adamliaw.com/recipe/bak-kut-teh</a></li><li class="down"><a href="https://beyondnorm.com/2017/10/23/klang-bak-kut-teh-recipe/" rel="noopener" target="_blank">beyondnorm.com/2017/10/23/klang-bak-kut-teh-recipe/</a> <em>unreachable (HTTP 403)</em></li></ul>
   </div>
 </details>
 <details class="dish" data-status="supported">
@@ -1084,7 +1085,7 @@ footer { margin-top:32px; color:var(--ink-2); font-size:.9rem; }
   <div class="body">
     
     
-    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>chicken<small>chicken</small></td><td><span class="pill v-supported">Supported</span><q>Tandoori chicken is a dish made from roasted chicken</q></td></tr><tr><td>contains</td><td>yoghurt marinade<small>dairy</small></td><td><span class="pill v-supported">Supported</span><q>meat marinated in yogurt</q></td></tr></tbody></table>
+    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>chicken<small>chicken</small></td><td><span class="pill v-supported">Supported</span><q>roasted chicken</q></td></tr><tr><td>contains</td><td>yoghurt marinade<small>dairy</small></td><td><span class="pill v-supported">Supported</span><q>marinated in a mixture of dahi (yogurt)</q></td></tr></tbody></table>
     <h4>Sources</h4><ul class="srcs"><li class="ok"><a href="https://en.wikipedia.org/wiki/Tandoori_chicken" rel="noopener" target="_blank">en.wikipedia.org/wiki/Tandoori_chicken</a></li></ul>
   </div>
 </details>
@@ -1114,7 +1115,7 @@ footer { margin-top:32px; color:var(--ink-2); font-size:.9rem; }
   <div class="body">
     
     
-    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>may contain</td><td>ghee<small>dairy</small></td><td><span class="pill v-supported">Supported</span><q>pour 2 tsp ghee around over the dosa</q></td></tr></tbody></table>
+    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>may contain</td><td>ghee<small>dairy</small></td><td><span class="pill v-supported">Supported</span><q>ghee / clarified butter , for roasting</q></td></tr></tbody></table>
     <h4>Sources</h4><ul class="srcs"><li class="ok"><a href="https://www.sbs.com.au/food/recipe/thosai-savoury-indian-pancakes/k254fj9f8" rel="noopener" target="_blank">www.sbs.com.au/food/recipe/thosai-savoury-indian-pancakes/k2</a></li><li class="ok"><a href="https://hebbarskitchen.com/tuppa-dosa-recipe-ghee-dosa-recipe/" rel="noopener" target="_blank">hebbarskitchen.com/tuppa-dosa-recipe-ghee-dosa-recipe/</a></li></ul>
   </div>
 </details>
