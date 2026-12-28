@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21 06:57 UTC",
- "seconds": 154,
+ "generated_at": "2026-12-28 07:47 UTC",
+ "seconds": 139,
  "stats": {
-  "ai_calls": 12,
+  "ai_calls": 11,
   "cached": 96,
   "errors": 0
  },
@@ -491,7 +491,7 @@
      "tag": "fish",
      "item": "anchovies (ikan bilis)",
      "verdict": "supported",
-     "quote": "Most of the time, dried anchovies (ikan teri) are also used to make kampung fried rice"
+     "quote": "dried anchovies (ikan teri)"
     },
     {
      "id": 2,
@@ -499,7 +499,7 @@
      "tag": "shellfish",
      "item": "belacan (shrimp paste)",
      "verdict": "supported",
-     "quote": "Shrimp paste and anchovies, yes we use them, hence the name kampung"
+     "quote": "Shrimp paste"
     },
     {
      "id": 3,
@@ -507,7 +507,7 @@
      "tag": "egg",
      "item": "fried egg",
      "verdict": "supported",
-     "quote": "Toppings : Crispy shallots and a fried egg are often used to top off the dish."
+     "quote": "eggs"
     },
     {
      "id": 4,
@@ -522,12 +522,12 @@
     {
      "tag": "chicken",
      "item": "chicken",
-     "quote": "it often features protein sources such as chicken"
+     "quote": "chicken and eggs"
     },
     {
      "tag": "meat",
      "item": "chicken",
-     "quote": "it often features protein sources such as chicken"
+     "quote": "chicken and eggs"
     }
    ],
    "invented_quotes": 0,
@@ -558,7 +558,7 @@
      "tag": "peanut",
      "item": "crushed peanuts",
      "verdict": "supported",
-     "quote": "3 tbsp roasted peanuts (crushed)"
+     "quote": "roasted peanuts (crushed)"
     },
     {
      "id": 2,
@@ -566,23 +566,12 @@
      "tag": "shellfish",
      "item": "heh ko (prawn paste) in the sauce",
      "verdict": "supported",
-     "quote": "3 tbsp prawn paste (hae kor)"
+     "quote": "prawn paste (hae kor)"
     }
    ],
-   "missing": [
-    {
-     "tag": "wheat",
-     "item": "you tiao",
-     "quote": "1 dough fritter (you char kueh)"
-    },
-    {
-     "tag": "soy",
-     "item": "beancurd puffs",
-     "quote": "2 cups beancurd puffs"
-    }
-   ],
+   "missing": [],
    "invented_quotes": 0,
-   "status": "possible_gap"
+   "status": "supported"
   },
   {
    "id": "char-kway-teow",
@@ -1145,7 +1134,7 @@
      "tag": "wheat",
      "item": "wheat wrapper",
      "verdict": "supported",
-     "quote": "The main component of popiah is a soft, thin wheat flour skin"
+     "quote": "thin wheat flour skin"
     },
     {
      "id": 2,
@@ -1153,7 +1142,7 @@
      "tag": "peanut",
      "item": "crushed peanuts",
      "verdict": "supported",
-     "quote": "100 gr ground roasted peanuts"
+     "quote": "chopped peanuts"
     },
     {
      "id": 3,
@@ -1161,7 +1150,7 @@
      "tag": "egg",
      "item": "shredded omelette",
      "verdict": "supported",
-     "quote": "2 eggs (beaten and made into omelette and cut into long strips)"
+     "quote": "scrambled eggs"
     },
     {
      "id": 4,
@@ -1169,7 +1158,7 @@
      "tag": "soy",
      "item": "sweet sauce",
      "verdict": "supported",
-     "quote": "savory sauce, which may include ingredients like soy sauce"
+     "quote": "Hoisin sauce"
     },
     {
      "id": 5,
@@ -1177,7 +1166,7 @@
      "tag": "shellfish",
      "item": "prawns or dried shrimp",
      "verdict": "supported",
-     "quote": "minced meat (commonly pork, shrimp, crabmeat, etc)"
+     "quote": "shrimp"
     },
     {
      "id": 6,
@@ -1185,7 +1174,7 @@
      "tag": "pork",
      "item": "Chinese sausage or pork",
      "verdict": "supported",
-     "quote": "minced meat (commonly pork, shrimp, crabmeat, etc)"
+     "quote": "minced meat (commonly pork"
     },
     {
      "id": 7,
@@ -1238,8 +1227,8 @@
      "kind": "contains",
      "tag": "pork",
      "item": "pork slices and pork-bone broth",
-     "verdict": "supported",
-     "quote": "Normally, I would use pork broth (with pork ribs and bones)"
+     "verdict": "not_mentioned",
+     "quote": ""
     },
     {
      "id": 3,
@@ -1266,9 +1255,15 @@
      "quote": ""
     }
    ],
-   "missing": [],
-   "invented_quotes": 0,
-   "status": "supported"
+   "missing": [
+    {
+     "tag": "chicken",
+     "item": "chicken",
+     "quote": "Garnish with bean curd puff, chicken and prawns."
+    }
+   ],
+   "invented_quotes": 1,
+   "status": "possible_gap"
   },
   {
    "id": "chee-cheong-fun",
@@ -2104,8 +2099,8 @@
      "kind": "contains",
      "tag": "egg",
      "item": "boiled egg",
-     "verdict": "supported",
-     "quote": "hard-boiled egg"
+     "verdict": "not_mentioned",
+     "quote": ""
     },
     {
      "id": 2,
@@ -2113,15 +2108,15 @@
      "tag": "shellfish",
      "item": "dried shrimp or belacan in the curry and sambal",
      "verdict": "supported",
-     "quote": "containing shrimp and vegetables"
+     "quote": "sayur lodeh containing shrimp"
     },
     {
      "id": 3,
      "kind": "may contain",
      "tag": "soy",
      "item": "tofu and tempeh",
-     "verdict": "supported",
-     "quote": "tempeh, tofu"
+     "verdict": "not_mentioned",
+     "quote": ""
     },
     {
      "id": 4,
@@ -2129,7 +2124,7 @@
      "tag": "peanut",
      "item": "serunding or peanut sauce",
      "verdict": "supported",
-     "quote": "peanut sauce"
+     "quote": "often eaten with peanut sauce"
     }
    ],
    "missing": [
@@ -2141,30 +2136,30 @@
     {
      "tag": "fish",
      "item": "anchovies",
-     "quote": "anchovies and slices of green bird's eye chili"
+     "quote": "sprinkled with anchovies"
     },
     {
      "tag": "wheat",
-     "item": "yellow noodles",
-     "quote": "yellow noodles, fried tofu"
+     "item": "soy sauce",
+     "quote": "sweet soy sauce"
     },
     {
      "tag": "beef",
-     "item": "beef liver",
-     "quote": "beef liver in sambal"
+     "item": "beef",
+     "quote": "sambal goreng ati (beef liver in sambal)"
     },
     {
      "tag": "chicken",
      "item": "chicken",
-     "quote": "opor ayam"
+     "quote": "lontong served in soupy chicken curry"
     },
     {
      "tag": "meat",
      "item": "meat",
-     "quote": "minced meat or abon"
+     "quote": "lontong served in soupy chicken curry"
     }
    ],
-   "invented_quotes": 0,
+   "invented_quotes": 2,
    "status": "possible_gap"
   },
   {
@@ -2396,19 +2391,19 @@
     },
     {
      "url": "https://wensnotes.blogspot.com/2016/03/chef-wan-beef-bone-soup-aka-sup-tulang.html",
-     "ok": true,
-     "error": ""
+     "ok": false,
+     "error": "HTTP 429"
     }
    ],
-   "sources_ok": true,
+   "sources_ok": false,
    "claims": [
     {
      "id": 1,
      "kind": "contains",
      "tag": "beef",
      "item": "beef bones",
-     "verdict": "supported",
-     "quote": "1kg fleshy beef bones"
+     "verdict": "not_mentioned",
+     "quote": ""
     },
     {
      "id": 2,
@@ -2429,7 +2424,7 @@
    ],
    "missing": [],
    "invented_quotes": 0,
-   "status": "supported"
+   "status": "no_source"
   },
   {
    "id": "har-gow",
@@ -6174,7 +6169,7 @@
      "tag": "wheat",
      "item": "pita or wrap",
      "verdict": "supported",
-     "quote": "in a flatbread such as pita, shrak (saj), laffa or lavash."
+     "quote": "served as a sandwich or wrap, in a flatbread such as pita"
     },
     {
      "id": 3,
@@ -6190,7 +6185,7 @@
      "tag": "sesame",
      "item": "tahini sauce",
      "verdict": "supported",
-     "quote": "Tarator sauce is made from garlic, tahini sauce, lemon"
+     "quote": "Tarator sauce is made from garlic, tahini sauce, lemon, and water"
     },
     {
      "id": 5,
@@ -6198,7 +6193,7 @@
      "tag": "egg",
      "item": "garlic mayonnaise",
      "verdict": "supported",
-     "quote": "garlic mayo, tahini sauce"
+     "quote": "garlic mayo"
     },
     {
      "id": 6,
@@ -6206,7 +6201,7 @@
      "tag": "beef",
      "item": "beef or lamb shawarma",
      "verdict": "supported",
-     "quote": "lamb, mutton, veal, beef, chicken, or turkey."
+     "quote": "lamb, mutton, veal, beef, chicken, or turkey"
     },
     {
      "id": 7,
@@ -6433,7 +6428,7 @@
      "tag": "beef",
      "item": "beef",
      "verdict": "supported",
-     "quote": "most often a meat such as beef, chicken, or pork"
+     "quote": "most often a meat such as beef"
     },
     {
      "id": 5,
@@ -6441,7 +6436,7 @@
      "tag": "chicken",
      "item": "chicken",
      "verdict": "supported",
-     "quote": "most often a meat such as beef, chicken, or pork"
+     "quote": "most often a meat such as beef, chicken"
     }
    ],
    "missing": [

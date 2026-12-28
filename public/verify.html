@@ -56,16 +56,16 @@ footer { margin-top:32px; color:var(--ink-2); font-size:.9rem; }
 <body>
 <main>
   <h1>TanyaDulu data check</h1>
-  <p class="lead">AutoVerify checked every dish against its sources on 2026-12-21 06:57 UTC. AI answers count only when their quote is found in the source.</p>
+  <p class="lead">AutoVerify checked every dish against its sources on 2026-12-28 07:47 UTC. AI answers count only when their quote is found in the source.</p>
   <hr class="rule">
-  <div class="tiles" role="group" aria-label="Filter by status"><button class="tile s-conflict" data-filter="conflict" aria-pressed="false"><b>2</b><span>Conflict</span></button><button class="tile s-possible_gap" data-filter="possible_gap" aria-pressed="false"><b>36</b><span>Possible gap</span></button><button class="tile s-unsupported" data-filter="unsupported" aria-pressed="false"><b>16</b><span>Unsupported</span></button><button class="tile s-no_source" data-filter="no_source" aria-pressed="false"><b>0</b><span>No source</span></button><button class="tile s-supported" data-filter="supported" aria-pressed="false"><b>54</b><span>Supported</span></button></div>
+  <div class="tiles" role="group" aria-label="Filter by status"><button class="tile s-conflict" data-filter="conflict" aria-pressed="false"><b>2</b><span>Conflict</span></button><button class="tile s-possible_gap" data-filter="possible_gap" aria-pressed="false"><b>36</b><span>Possible gap</span></button><button class="tile s-unsupported" data-filter="unsupported" aria-pressed="false"><b>16</b><span>Unsupported</span></button><button class="tile s-no_source" data-filter="no_source" aria-pressed="false"><b>1</b><span>No source</span></button><button class="tile s-supported" data-filter="supported" aria-pressed="false"><b>53</b><span>Supported</span></button></div>
   <ul class="facts">
     <li><b>108</b> dishes</li>
-    <li><b>85%</b> of "usually contains" claims supported (194/227)</li>
+    <li><b>85%</b> of "usually contains" claims supported (191/226)</li>
     <li><b>2</b> contradicted</li>
-    <li><b>74</b> possible missing allergens</li>
-    <li><b>14</b> of 141 sources unreachable</li>
-    <li><b>32</b> AI quotes rejected</li>
+    <li><b>73</b> possible missing allergens</li>
+    <li><b>15</b> of 141 sources unreachable</li>
+    <li><b>35</b> AI quotes rejected</li>
   </ul>
   <section aria-label="Dishes">
 <details class="dish" data-status="conflict">
@@ -74,7 +74,7 @@ footer { margin-top:32px; color:var(--ink-2); font-size:.9rem; }
   <div class="body">
     
     
-    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>chicken<small>chicken</small></td><td><span class="pill v-supported">Supported</span><q>it may also be made with chicken</q></td></tr><tr><td>contains</td><td>pita or wrap<small>wheat</small></td><td><span class="pill v-supported">Supported</span><q>in a flatbread such as pita, shrak (saj), laffa or lavash.</q></td></tr><tr><td>may contain</td><td>yoghurt marinade or sauce<small>dairy</small></td><td><span class="pill v-contradicted">Contradicted</span><q>commonly served with tahina sauce instead of yogurt</q></td></tr><tr><td>may contain</td><td>tahini sauce<small>sesame</small></td><td><span class="pill v-supported">Supported</span><q>Tarator sauce is made from garlic, tahini sauce, lemon</q></td></tr><tr><td>may contain</td><td>garlic mayonnaise<small>egg</small></td><td><span class="pill v-supported">Supported</span><q>garlic mayo, tahini sauce</q></td></tr><tr><td>may contain</td><td>beef or lamb shawarma<small>beef</small></td><td><span class="pill v-supported">Supported</span><q>lamb, mutton, veal, beef, chicken, or turkey.</q></td></tr><tr><td>may contain</td><td>lamb shawarma<small>mutton</small></td><td><span class="pill v-supported">Supported</span><q>Traditionally made with lamb or mutton</q></td></tr></tbody></table>
+    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>chicken<small>chicken</small></td><td><span class="pill v-supported">Supported</span><q>it may also be made with chicken</q></td></tr><tr><td>contains</td><td>pita or wrap<small>wheat</small></td><td><span class="pill v-supported">Supported</span><q>served as a sandwich or wrap, in a flatbread such as pita</q></td></tr><tr><td>may contain</td><td>yoghurt marinade or sauce<small>dairy</small></td><td><span class="pill v-contradicted">Contradicted</span><q>commonly served with tahina sauce instead of yogurt</q></td></tr><tr><td>may contain</td><td>tahini sauce<small>sesame</small></td><td><span class="pill v-supported">Supported</span><q>Tarator sauce is made from garlic, tahini sauce, lemon, and water</q></td></tr><tr><td>may contain</td><td>garlic mayonnaise<small>egg</small></td><td><span class="pill v-supported">Supported</span><q>garlic mayo</q></td></tr><tr><td>may contain</td><td>beef or lamb shawarma<small>beef</small></td><td><span class="pill v-supported">Supported</span><q>lamb, mutton, veal, beef, chicken, or turkey</q></td></tr><tr><td>may contain</td><td>lamb shawarma<small>mutton</small></td><td><span class="pill v-supported">Supported</span><q>Traditionally made with lamb or mutton</q></td></tr></tbody></table>
     <h4>Sources</h4><ul class="srcs"><li class="ok"><a href="https://en.wikipedia.org/wiki/Shawarma" rel="noopener" target="_blank">en.wikipedia.org/wiki/Shawarma</a></li></ul>
   </div>
 </details>
@@ -124,7 +124,7 @@ footer { margin-top:32px; color:var(--ink-2); font-size:.9rem; }
   <div class="body">
     
     <h4>Allergens the source names but the data misses</h4><ul class="missing"><li><b>pork</b>: pork <q>most often a meat such as beef, chicken, or pork</q></li></ul>
-    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>meat filling (usually beef or chicken)<small>meat</small></td><td><span class="pill v-supported">Supported</span><q>most often a meat such as beef, chicken, or pork</q></td></tr><tr><td>contains</td><td>flour tortilla<small>wheat</small></td><td><span class="pill v-supported">Supported</span><q>consisting of a flour tortilla wrapped into a sealed cylindrical shape</q></td></tr><tr><td>may contain</td><td>cheese and sour cream<small>dairy</small></td><td><span class="pill v-supported">Supported</span><q>cheese, and condiments such as salsa, pico de gallo, guacamole, or crema.</q></td></tr><tr><td>may contain</td><td>beef<small>beef</small></td><td><span class="pill v-supported">Supported</span><q>most often a meat such as beef, chicken, or pork</q></td></tr><tr><td>may contain</td><td>chicken<small>chicken</small></td><td><span class="pill v-supported">Supported</span><q>most often a meat such as beef, chicken, or pork</q></td></tr></tbody></table>
+    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>meat filling (usually beef or chicken)<small>meat</small></td><td><span class="pill v-supported">Supported</span><q>most often a meat such as beef, chicken, or pork</q></td></tr><tr><td>contains</td><td>flour tortilla<small>wheat</small></td><td><span class="pill v-supported">Supported</span><q>consisting of a flour tortilla wrapped into a sealed cylindrical shape</q></td></tr><tr><td>may contain</td><td>cheese and sour cream<small>dairy</small></td><td><span class="pill v-supported">Supported</span><q>cheese, and condiments such as salsa, pico de gallo, guacamole, or crema.</q></td></tr><tr><td>may contain</td><td>beef<small>beef</small></td><td><span class="pill v-supported">Supported</span><q>most often a meat such as beef</q></td></tr><tr><td>may contain</td><td>chicken<small>chicken</small></td><td><span class="pill v-supported">Supported</span><q>most often a meat such as beef, chicken</q></td></tr></tbody></table>
     <h4>Sources</h4><ul class="srcs"><li class="ok"><a href="https://en.wikipedia.org/wiki/Burrito" rel="noopener" target="_blank">en.wikipedia.org/wiki/Burrito</a></li></ul>
   </div>
 </details>
@@ -240,11 +240,11 @@ footer { margin-top:32px; color:var(--ink-2); font-size:.9rem; }
 </details>
 <details class="dish" data-status="possible_gap">
   <summary><span class="badge s-possible_gap">Possible gap</span>
-    <span class="dname">Lontong</span><span class="meta">Malay · 4/4 claims supported</span></summary>
+    <span class="dname">Lontong</span><span class="meta">Malay · 2/4 claims supported</span></summary>
   <div class="body">
     
-    <h4>Allergens the source names but the data misses</h4><ul class="missing"><li><b>mollusc</b>: dried cuttlefish <q>dried cuttlefish sambal</q></li><li><b>fish</b>: anchovies <q>anchovies and slices of green bird&#x27;s eye chili</q></li><li><b>wheat</b>: yellow noodles <q>yellow noodles, fried tofu</q></li><li><b>beef</b>: beef liver <q>beef liver in sambal</q></li><li><b>chicken</b>: chicken <q>opor ayam</q></li><li><b>meat</b>: meat <q>minced meat or abon</q></li></ul>
-    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>boiled egg<small>egg</small></td><td><span class="pill v-supported">Supported</span><q>hard-boiled egg</q></td></tr><tr><td>may contain</td><td>dried shrimp or belacan in the curry and sambal<small>shellfish</small></td><td><span class="pill v-supported">Supported</span><q>containing shrimp and vegetables</q></td></tr><tr><td>may contain</td><td>tofu and tempeh<small>soy</small></td><td><span class="pill v-supported">Supported</span><q>tempeh, tofu</q></td></tr><tr><td>may contain</td><td>serunding or peanut sauce<small>peanut</small></td><td><span class="pill v-supported">Supported</span><q>peanut sauce</q></td></tr></tbody></table>
+    <h4>Allergens the source names but the data misses</h4><ul class="missing"><li><b>mollusc</b>: dried cuttlefish <q>dried cuttlefish sambal</q></li><li><b>fish</b>: anchovies <q>sprinkled with anchovies</q></li><li><b>wheat</b>: soy sauce <q>sweet soy sauce</q></li><li><b>beef</b>: beef <q>sambal goreng ati (beef liver in sambal)</q></li><li><b>chicken</b>: chicken <q>lontong served in soupy chicken curry</q></li><li><b>meat</b>: meat <q>lontong served in soupy chicken curry</q></li></ul>
+    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>boiled egg<small>egg</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr><tr><td>may contain</td><td>dried shrimp or belacan in the curry and sambal<small>shellfish</small></td><td><span class="pill v-supported">Supported</span><q>sayur lodeh containing shrimp</q></td></tr><tr><td>may contain</td><td>tofu and tempeh<small>soy</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr><tr><td>may contain</td><td>serunding or peanut sauce<small>peanut</small></td><td><span class="pill v-supported">Supported</span><q>often eaten with peanut sauce</q></td></tr></tbody></table>
     <h4>Sources</h4><ul class="srcs"><li class="ok"><a href="https://en.wikipedia.org/wiki/Lontong" rel="noopener" target="_blank">en.wikipedia.org/wiki/Lontong</a></li></ul>
   </div>
 </details>
@@ -273,8 +273,8 @@ footer { margin-top:32px; color:var(--ink-2); font-size:.9rem; }
     <span class="dname">Nasi Goreng Kampung</span><span class="meta">Malay · 3/4 claims supported</span></summary>
   <div class="body">
     
-    <h4>Allergens the source names but the data misses</h4><ul class="missing"><li><b>chicken</b>: chicken <q>it often features protein sources such as chicken</q></li><li><b>meat</b>: chicken <q>it often features protein sources such as chicken</q></li></ul>
-    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>anchovies (ikan bilis)<small>fish</small></td><td><span class="pill v-supported">Supported</span><q>Most of the time, dried anchovies (ikan teri) are also used to make kampung fried rice</q></td></tr><tr><td>contains</td><td>belacan (shrimp paste)<small>shellfish</small></td><td><span class="pill v-supported">Supported</span><q>Shrimp paste and anchovies, yes we use them, hence the name kampung</q></td></tr><tr><td>may contain</td><td>fried egg<small>egg</small></td><td><span class="pill v-supported">Supported</span><q>Toppings : Crispy shallots and a fried egg are often used to top off the dish.</q></td></tr><tr><td>may contain</td><td>kicap (soy sauce)<small>soy</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr></tbody></table>
+    <h4>Allergens the source names but the data misses</h4><ul class="missing"><li><b>chicken</b>: chicken <q>chicken and eggs</q></li><li><b>meat</b>: chicken <q>chicken and eggs</q></li></ul>
+    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>anchovies (ikan bilis)<small>fish</small></td><td><span class="pill v-supported">Supported</span><q>dried anchovies (ikan teri)</q></td></tr><tr><td>contains</td><td>belacan (shrimp paste)<small>shellfish</small></td><td><span class="pill v-supported">Supported</span><q>Shrimp paste</q></td></tr><tr><td>may contain</td><td>fried egg<small>egg</small></td><td><span class="pill v-supported">Supported</span><q>eggs</q></td></tr><tr><td>may contain</td><td>kicap (soy sauce)<small>soy</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr></tbody></table>
     <h4>Sources</h4><ul class="srcs"><li class="ok"><a href="https://whattocooktoday.com/nasi-goreng-kampung.html" rel="noopener" target="_blank">whattocooktoday.com/nasi-goreng-kampung.html</a></li><li class="ok"><a href="https://nomadette.com/nasi-goreng-kampung/" rel="noopener" target="_blank">nomadette.com/nasi-goreng-kampung/</a></li></ul>
   </div>
 </details>
@@ -304,8 +304,18 @@ footer { margin-top:32px; color:var(--ink-2); font-size:.9rem; }
   <div class="body">
     
     <h4>Allergens the source names but the data misses</h4><ul class="missing"><li><b>mollusc</b>: crab meat <q>Add the crab meat lump.</q></li></ul>
-    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>wheat wrapper<small>wheat</small></td><td><span class="pill v-supported">Supported</span><q>The main component of popiah is a soft, thin wheat flour skin</q></td></tr><tr><td>contains</td><td>crushed peanuts<small>peanut</small></td><td><span class="pill v-supported">Supported</span><q>100 gr ground roasted peanuts</q></td></tr><tr><td>contains</td><td>shredded omelette<small>egg</small></td><td><span class="pill v-supported">Supported</span><q>2 eggs (beaten and made into omelette and cut into long strips)</q></td></tr><tr><td>contains</td><td>sweet sauce<small>soy</small></td><td><span class="pill v-supported">Supported</span><q>savory sauce, which may include ingredients like soy sauce</q></td></tr><tr><td>may contain</td><td>prawns or dried shrimp<small>shellfish</small></td><td><span class="pill v-supported">Supported</span><q>minced meat (commonly pork, shrimp, crabmeat, etc)</q></td></tr><tr><td>may contain</td><td>Chinese sausage or pork<small>pork</small></td><td><span class="pill v-supported">Supported</span><q>minced meat (commonly pork, shrimp, crabmeat, etc)</q></td></tr><tr><td>may contain</td><td>lard in the braised filling<small>lard</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr></tbody></table>
+    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>wheat wrapper<small>wheat</small></td><td><span class="pill v-supported">Supported</span><q>thin wheat flour skin</q></td></tr><tr><td>contains</td><td>crushed peanuts<small>peanut</small></td><td><span class="pill v-supported">Supported</span><q>chopped peanuts</q></td></tr><tr><td>contains</td><td>shredded omelette<small>egg</small></td><td><span class="pill v-supported">Supported</span><q>scrambled eggs</q></td></tr><tr><td>contains</td><td>sweet sauce<small>soy</small></td><td><span class="pill v-supported">Supported</span><q>Hoisin sauce</q></td></tr><tr><td>may contain</td><td>prawns or dried shrimp<small>shellfish</small></td><td><span class="pill v-supported">Supported</span><q>shrimp</q></td></tr><tr><td>may contain</td><td>Chinese sausage or pork<small>pork</small></td><td><span class="pill v-supported">Supported</span><q>minced meat (commonly pork</q></td></tr><tr><td>may contain</td><td>lard in the braised filling<small>lard</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr></tbody></table>
     <h4>Sources</h4><ul class="srcs"><li class="ok"><a href="https://whattocooktoday.com/popiah.html" rel="noopener" target="_blank">whattocooktoday.com/popiah.html</a></li><li class="ok"><a href="https://onolicioushawaii.com/popiah-fresh-spring-rolls/" rel="noopener" target="_blank">onolicioushawaii.com/popiah-fresh-spring-rolls/</a></li></ul>
+  </div>
+</details>
+<details class="dish" data-status="possible_gap">
+  <summary><span class="badge s-possible_gap">Possible gap</span>
+    <span class="dname">Prawn Mee</span><span class="meta">Chinese · 3/5 claims supported</span></summary>
+  <div class="body">
+    
+    <h4>Allergens the source names but the data misses</h4><ul class="missing"><li><b>chicken</b>: chicken <q>Garnish with bean curd puff, chicken and prawns.</q></li></ul>
+    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>prawns and prawn broth<small>shellfish</small></td><td><span class="pill v-supported">Supported</span><q>soup which is mainly made from prawn</q></td></tr><tr><td>contains</td><td>pork slices and pork-bone broth<small>pork</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr><tr><td>contains</td><td>yellow noodles<small>wheat</small></td><td><span class="pill v-supported">Supported</span><q>It is a dish serve with yellow mee</q></td></tr><tr><td>contains</td><td>boiled egg<small>egg</small></td><td><span class="pill v-supported">Supported</span><q>It is garnished with hard-boiled egg</q></td></tr><tr><td>may contain</td><td>crispy lard bits<small>lard</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr></tbody></table>
+    <h4>Sources</h4><ul class="srcs"><li class="down"><a href="https://rasamalaysia.com/recipe-penang-hokkien-mee-prawn-noodle/" rel="noopener" target="_blank">rasamalaysia.com/recipe-penang-hokkien-mee-prawn-noodle/</a> <em>unreachable (HTTP 403)</em></li><li class="ok"><a href="https://nyonyalicious.com.au/penang-hokkien-mee-har-mee/" rel="noopener" target="_blank">nyonyalicious.com.au/penang-hokkien-mee-har-mee/</a></li></ul>
   </div>
 </details>
 <details class="dish" data-status="possible_gap">
@@ -316,16 +326,6 @@ footer { margin-top:32px; color:var(--ink-2); font-size:.9rem; }
     <h4>Allergens the source names but the data misses</h4><ul class="missing"><li><b>lard</b>: lard <q>blended with oily chicken or fish broth – and sometimes with tonkotsu or lard</q></li></ul>
     <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>meat or fish broth and sliced meat<small>meat</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr><tr><td>contains</td><td>ramen noodles<small>wheat</small></td><td><span class="pill v-supported">Supported</span><q>It includes Chinese-style alkaline wheat noodles</q></td></tr><tr><td>contains</td><td>marinated egg<small>egg</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr><tr><td>contains</td><td>soy sauce or miso<small>soy</small></td><td><span class="pill v-supported">Supported</span><q>Common flavors are soy sauce and miso</q></td></tr><tr><td>may contain</td><td>pork-bone broth and chashu<small>pork</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr><tr><td>may contain</td><td>chicken broth<small>chicken</small></td><td><span class="pill v-supported">Supported</span><q>ramen soup is generally made from chicken or pork</q></td></tr><tr><td>may contain</td><td>mirin or sake<small>alcohol</small></td><td><span class="pill v-supported">Supported</span><q>This tare is made from cooking alcohols like mirin and sake</q></td></tr><tr><td>may contain</td><td>sesame oil or seeds<small>sesame</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr><tr><td>may contain</td><td>dashi or bonito flakes<small>fish</small></td><td><span class="pill v-supported">Supported</span><q>combined with dashi stock components such as katsuobushi (skipjack tuna flakes)</q></td></tr></tbody></table>
     <h4>Sources</h4><ul class="srcs"><li class="ok"><a href="https://en.wikipedia.org/wiki/Ramen" rel="noopener" target="_blank">en.wikipedia.org/wiki/Ramen</a></li></ul>
-  </div>
-</details>
-<details class="dish" data-status="possible_gap">
-  <summary><span class="badge s-possible_gap">Possible gap</span>
-    <span class="dname">Rojak Buah</span><span class="meta">Malay · 2/2 claims supported</span></summary>
-  <div class="body">
-    
-    <h4>Allergens the source names but the data misses</h4><ul class="missing"><li><b>wheat</b>: you tiao <q>1 dough fritter (you char kueh)</q></li><li><b>soy</b>: beancurd puffs <q>2 cups beancurd puffs</q></li></ul>
-    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>crushed peanuts<small>peanut</small></td><td><span class="pill v-supported">Supported</span><q>3 tbsp roasted peanuts (crushed)</q></td></tr><tr><td>contains</td><td>heh ko (prawn paste) in the sauce<small>shellfish</small></td><td><span class="pill v-supported">Supported</span><q>3 tbsp prawn paste (hae kor)</q></td></tr></tbody></table>
-    <h4>Sources</h4><ul class="srcs"><li class="ok"><a href="https://makansutra.com/singapore-rojak-recipe/" rel="noopener" target="_blank">makansutra.com/singapore-rojak-recipe/</a></li><li class="ok"><a href="https://whattocooktoday.com/chinese-rojak.html" rel="noopener" target="_blank">whattocooktoday.com/chinese-rojak.html</a></li></ul>
   </div>
 </details>
 <details class="dish" data-status="possible_gap">
@@ -606,6 +606,16 @@ footer { margin-top:32px; color:var(--ink-2); font-size:.9rem; }
     
     <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>chicken<small>chicken</small></td><td><span class="pill v-supported">Supported</span><q>chicken</q></td></tr><tr><td>contains</td><td>teriyaki sauce (soy sauce)<small>soy</small></td><td><span class="pill v-supported">Supported</span><q>soy sauce</q></td></tr><tr><td>contains</td><td>teriyaki sauce (soy sauce)<small>wheat</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr><tr><td>may contain</td><td>mirin and sake<small>alcohol</small></td><td><span class="pill v-supported">Supported</span><q>mirin, and sugar</q></td></tr><tr><td>may contain</td><td>sesame seeds<small>sesame</small></td><td><span class="pill v-supported">Supported</span><q>sesame</q></td></tr></tbody></table>
     <h4>Sources</h4><ul class="srcs"><li class="ok"><a href="https://en.wikipedia.org/wiki/Teriyaki" rel="noopener" target="_blank">en.wikipedia.org/wiki/Teriyaki</a></li></ul>
+  </div>
+</details>
+<details class="dish" data-status="no_source">
+  <summary><span class="badge s-no_source">No source</span>
+    <span class="dname">Sup Tulang</span><span class="meta">Malay · 0/3 claims supported</span></summary>
+  <div class="body">
+    
+    
+    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>beef bones<small>beef</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr><tr><td>may contain</td><td>mutton bones<small>mutton</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr><tr><td>may contain</td><td>ghee<small>dairy</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr></tbody></table>
+    <h4>Sources</h4><ul class="srcs"><li class="down"><a href="https://eresources.nlb.gov.sg/infopedia/articles/SIP_1822_2011-07-19.html" rel="noopener" target="_blank">eresources.nlb.gov.sg/infopedia/articles/SIP_1822_2011-07-19</a> <em>unreachable (HTTP 202)</em></li><li class="down"><a href="https://wensnotes.blogspot.com/2016/03/chef-wan-beef-bone-soup-aka-sup-tulang.html" rel="noopener" target="_blank">wensnotes.blogspot.com/2016/03/chef-wan-beef-bone-soup-aka-s</a> <em>unreachable (HTTP 429)</em></li></ul>
   </div>
 </details>
 <details class="dish" data-status="supported">
@@ -1021,12 +1031,12 @@ footer { margin-top:32px; color:var(--ink-2); font-size:.9rem; }
 </details>
 <details class="dish" data-status="supported">
   <summary><span class="badge s-supported">Supported</span>
-    <span class="dname">Prawn Mee</span><span class="meta">Chinese · 4/5 claims supported</span></summary>
+    <span class="dname">Rojak Buah</span><span class="meta">Malay · 2/2 claims supported</span></summary>
   <div class="body">
     
     
-    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>prawns and prawn broth<small>shellfish</small></td><td><span class="pill v-supported">Supported</span><q>soup which is mainly made from prawn</q></td></tr><tr><td>contains</td><td>pork slices and pork-bone broth<small>pork</small></td><td><span class="pill v-supported">Supported</span><q>Normally, I would use pork broth (with pork ribs and bones)</q></td></tr><tr><td>contains</td><td>yellow noodles<small>wheat</small></td><td><span class="pill v-supported">Supported</span><q>It is a dish serve with yellow mee</q></td></tr><tr><td>contains</td><td>boiled egg<small>egg</small></td><td><span class="pill v-supported">Supported</span><q>It is garnished with hard-boiled egg</q></td></tr><tr><td>may contain</td><td>crispy lard bits<small>lard</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr></tbody></table>
-    <h4>Sources</h4><ul class="srcs"><li class="down"><a href="https://rasamalaysia.com/recipe-penang-hokkien-mee-prawn-noodle/" rel="noopener" target="_blank">rasamalaysia.com/recipe-penang-hokkien-mee-prawn-noodle/</a> <em>unreachable (HTTP 403)</em></li><li class="ok"><a href="https://nyonyalicious.com.au/penang-hokkien-mee-har-mee/" rel="noopener" target="_blank">nyonyalicious.com.au/penang-hokkien-mee-har-mee/</a></li></ul>
+    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>crushed peanuts<small>peanut</small></td><td><span class="pill v-supported">Supported</span><q>roasted peanuts (crushed)</q></td></tr><tr><td>contains</td><td>heh ko (prawn paste) in the sauce<small>shellfish</small></td><td><span class="pill v-supported">Supported</span><q>prawn paste (hae kor)</q></td></tr></tbody></table>
+    <h4>Sources</h4><ul class="srcs"><li class="ok"><a href="https://makansutra.com/singapore-rojak-recipe/" rel="noopener" target="_blank">makansutra.com/singapore-rojak-recipe/</a></li><li class="ok"><a href="https://whattocooktoday.com/chinese-rojak.html" rel="noopener" target="_blank">whattocooktoday.com/chinese-rojak.html</a></li></ul>
   </div>
 </details>
 <details class="dish" data-status="supported">
@@ -1057,16 +1067,6 @@ footer { margin-top:32px; color:var(--ink-2); font-size:.9rem; }
     
     <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>spaghetti<small>wheat</small></td><td><span class="pill v-supported">Supported</span><q>Spaghetti is the most common pasta</q></td></tr><tr><td>contains</td><td>egg yolks<small>egg</small></td><td><span class="pill v-supported">Supported</span><q>some others only the yolk</q></td></tr><tr><td>contains</td><td>parmesan or cream<small>dairy</small></td><td><span class="pill v-supported">Supported</span><q>Some variations use Parmesan</q></td></tr><tr><td>may contain</td><td>bacon or pancetta<small>pork</small></td><td><span class="pill v-supported">Supported</span><q>some variations use pancetta</q></td></tr><tr><td>may contain</td><td>beef bacon<small>beef</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr></tbody></table>
     <h4>Sources</h4><ul class="srcs"><li class="ok"><a href="https://en.wikipedia.org/wiki/Carbonara" rel="noopener" target="_blank">en.wikipedia.org/wiki/Carbonara</a></li></ul>
-  </div>
-</details>
-<details class="dish" data-status="supported">
-  <summary><span class="badge s-supported">Supported</span>
-    <span class="dname">Sup Tulang</span><span class="meta">Malay · 1/3 claims supported</span></summary>
-  <div class="body">
-    
-    
-    <table><thead><tr><th>Claim</th><th>Ingredient</th><th>Source says</th></tr></thead><tbody><tr><td>contains</td><td>beef bones<small>beef</small></td><td><span class="pill v-supported">Supported</span><q>1kg fleshy beef bones</q></td></tr><tr><td>may contain</td><td>mutton bones<small>mutton</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr><tr><td>may contain</td><td>ghee<small>dairy</small></td><td><span class="pill v-not_mentioned">Not mentioned</span></td></tr></tbody></table>
-    <h4>Sources</h4><ul class="srcs"><li class="down"><a href="https://eresources.nlb.gov.sg/infopedia/articles/SIP_1822_2011-07-19.html" rel="noopener" target="_blank">eresources.nlb.gov.sg/infopedia/articles/SIP_1822_2011-07-19</a> <em>unreachable (HTTP 202)</em></li><li class="ok"><a href="https://wensnotes.blogspot.com/2016/03/chef-wan-beef-bone-soup-aka-sup-tulang.html" rel="noopener" target="_blank">wensnotes.blogspot.com/2016/03/chef-wan-beef-bone-soup-aka-s</a></li></ul>
   </div>
 </details>
 <details class="dish" data-status="supported">

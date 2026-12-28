@@ -1,13 +1,14 @@
-## AutoVerify report, 2026-12-21 06:57 UTC
+## AutoVerify report, 2026-12-28 07:47 UTC
 
-108 dishes checked. 194 of 227 "usually contains" claims are supported by a quote from the source. Dashboard: https://tanyadulu-sable.vercel.app/verify.html
+108 dishes checked. 191 of 226 "usually contains" claims are supported by a quote from the source. Dashboard: https://tanyadulu-sable.vercel.app/verify.html
 
 | Status | Dishes |
 | --- | --- |
 | Conflict | 2 |
 | Possible gap | 36 |
 | Unsupported | 16 |
-| Supported | 54 |
+| No source | 1 |
+| Supported | 53 |
 
 ### Review checklist
 Tick a dish after checking its flags and fixing `src/data/dishes.json` (or setting `"verified": true`).
@@ -29,15 +30,15 @@ Tick a dish after checking its flags and fixing `src/data/dishes.json` (or setti
 - [ ] **Ikan Bakar** (Possible gap): source names tree_nut: candlenut ("candlenut"); source names dairy: margarine ("margarine")
 - [ ] **Japchae** (Possible gap): not in sources: sesame oil and seeds; not in sources: soy sauce; source names pork: pork ("Both beef and pork are commonly used for japchae.")
 - [ ] **Kimchi Fried Rice** (Possible gap): source names beef: beef ("however, beef, chicken, bacon, ham, canned tuna, or shrimp can be used."); source names chicken: chicken ("however, beef, chicken, bacon, ham, canned tuna, or shrimp can be used.")
-- [ ] **Lontong** (Possible gap): source names mollusc: dried cuttlefish ("dried cuttlefish sambal"); source names fish: anchovies ("anchovies and slices of green bird's eye chili"); source names wheat: yellow noodles ("yellow noodles, fried tofu"); source names beef: beef liver ("beef liver in sambal"); source names chicken: chicken ("opor ayam"); source names meat: meat ("minced meat or abon")
+- [ ] **Lontong** (Possible gap): not in sources: boiled egg; source names mollusc: dried cuttlefish ("dried cuttlefish sambal"); source names fish: anchovies ("sprinkled with anchovies"); source names wheat: soy sauce ("sweet soy sauce"); source names beef: beef ("sambal goreng ati (beef liver in sambal)"); source names chicken: chicken ("lontong served in soupy chicken curry")
 - [ ] **Nachos** (Possible gap): not in sources: cheese and sour cream; source names chicken: chicken ("often including meats (such as ground beef or grilled chicken)")
 - [ ] **Nasi Dagang** (Possible gap): source names meat: Tuna ("Tuna is the standard choice of fish")
-- [ ] **Nasi Goreng Kampung** (Possible gap): source names chicken: chicken ("it often features protein sources such as chicken"); source names meat: chicken ("it often features protein sources such as chicken")
+- [ ] **Nasi Goreng Kampung** (Possible gap): source names chicken: chicken ("chicken and eggs"); source names meat: chicken ("chicken and eggs")
 - [ ] **Pad Thai** (Possible gap): source names mollusc: squid ("It may also contain fresh shrimp, crab, squid, or other fish or meat."); source names meat: meat ("It may also contain fresh shrimp, crab, squid, or other fish or meat.")
 - [ ] **Pho** (Possible gap): not in sources: beef and beef broth; source names egg: poached chicken egg ("Trứng tái: Poached chicken egg (served in a separate bowl)")
 - [ ] **Popiah** (Possible gap): source names mollusc: crab meat ("Add the crab meat lump.")
+- [ ] **Prawn Mee** (Possible gap): not in sources: pork slices and pork-bone broth; source names chicken: chicken ("Garnish with bean curd puff, chicken and prawns."); unreachable: https://rasamalaysia.com/recipe-penang-hokkien-mee-prawn-noodle/ (HTTP 403)
 - [ ] **Ramen** (Possible gap): not in sources: meat or fish broth and sliced meat; not in sources: marinated egg; source names lard: lard ("blended with oily chicken or fish broth – and sometimes with tonkotsu or lard")
-- [ ] **Rojak Buah** (Possible gap): source names wheat: you tiao ("1 dough fritter (you char kueh)"); source names soy: beancurd puffs ("2 cups beancurd puffs")
 - [ ] **Roti John** (Possible gap): source names mutton: minced lamb ("minced lamb")
 - [ ] **Salmon Sushi** (Possible gap): not in sources: soy sauce; source names shellfish: imitation crab meat ("imitation crab meat (surimi)"); source names mollusc: squid ("squid, eel, yellowtail, salmon, tuna"); source names meat: meat ("combined with a variety of ingredients (ねた, neta), such as seafood, vegetables, or meat")
 - [ ] **Samosa** (Possible gap): source names peanut: peanuts ("filling of cooked diced potato, peanuts, and sometimes raisins."); source names tree_nut: almonds, pistachios, walnuts ("small pie stuffed with minced meat, almonds, pistachios, walnuts, and spices"); source names fish: fish like tuna ("filled with a mixture including fish like tuna and onions."); source names pork: pork ("They are filled with chicken, beef, pork, lamb or vegetables"); source names beef: beef ("Fillings include beef, chicken, and lamb")
@@ -66,6 +67,7 @@ Tick a dish after checking its flags and fixing `src/data/dishes.json` (or setti
 - [ ] **Soto Ayam** (Unsupported): not in sources: chicken and chicken broth; unreachable: https://rasamalaysia.com/soto-ayam-recipe/ (HTTP 403)
 - [ ] **Tempura** (Unsupported): not in sources: prawns (ebi)
 - [ ] **Teriyaki Chicken Don** (Unsupported): not in sources: teriyaki sauce (soy sauce)
+- [ ] **Sup Tulang** (No source): unreachable: https://eresources.nlb.gov.sg/infopedia/articles/SIP_1822_2011-07-19.html (HTTP 202); unreachable: https://wensnotes.blogspot.com/2016/03/chef-wan-beef-bone-soup-aka-sup-tulang.html (HTTP 429)
 
-### Supported, ready to sign off (54)
-Aglio Olio, Ais Kacang, Ayam Masak Merah, Bak Kut Teh, Banana Leaf Rice, Banh Mi, Beef Rendang, Beef Steak, Caesar Salad, Cendol, Chana Masala, Cheesecake, Chicken Chop, Chicken Tikka Masala, Club Sandwich, Cream of Mushroom Soup, Falafel, Fish Ball Noodle Soup, Fish Head Curry, French Fries, Gado-gado, Hainanese Chicken Rice, Har Gow, Hot Dog, Hummus, Korean Fried Chicken, Lasagna, Mac and Cheese, Mango Sticky Rice, Mee Goreng Mamak, Mee Rebus, Miso Soup, Murtabak, Naan, Nasi Briyani, Nasi Lemak, Otak-otak, Pad Kra Pao, Palak Paneer, Pancakes, Pisang Goreng, Prawn Mee, Roti Canai, Som Tam, Spaghetti Carbonara, Sup Tulang, Takoyaki, Tandoori Chicken, Teh Tarik, Thai Green Curry, Thosai, Tteokbokki, Vietnamese Fresh Spring Rolls, Yang Chow Fried Rice
+### Supported, ready to sign off (53)
+Aglio Olio, Ais Kacang, Ayam Masak Merah, Bak Kut Teh, Banana Leaf Rice, Banh Mi, Beef Rendang, Beef Steak, Caesar Salad, Cendol, Chana Masala, Cheesecake, Chicken Chop, Chicken Tikka Masala, Club Sandwich, Cream of Mushroom Soup, Falafel, Fish Ball Noodle Soup, Fish Head Curry, French Fries, Gado-gado, Hainanese Chicken Rice, Har Gow, Hot Dog, Hummus, Korean Fried Chicken, Lasagna, Mac and Cheese, Mango Sticky Rice, Mee Goreng Mamak, Mee Rebus, Miso Soup, Murtabak, Naan, Nasi Briyani, Nasi Lemak, Otak-otak, Pad Kra Pao, Palak Paneer, Pancakes, Pisang Goreng, Rojak Buah, Roti Canai, Som Tam, Spaghetti Carbonara, Takoyaki, Tandoori Chicken, Teh Tarik, Thai Green Curry, Thosai, Tteokbokki, Vietnamese Fresh Spring Rolls, Yang Chow Fried Rice
